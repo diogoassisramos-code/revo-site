@@ -1,0 +1,136 @@
+---
+layout: null
+permalink: /ebook
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{% include gtm-head.html %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Material gratuito — Revo</title>
+<meta name="description" content="Receba o material gratuito para alavancar suas vendas e estruturar seu negócio. Para nutricionistas, consultores de treino e dieta, personal trainers e educadores físicos.">
+<meta name="theme-color" content="#04453d">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Material gratuito — alavanque suas vendas e estruture seu negócio">
+<meta property="og:image" content="/assets/og-revo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/tabler-subset.css?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
+<style>
+.eb{min-height:100svh;background:var(--mint-100);text-align:center;display:grid;place-items:center;padding:56px 16px}
+.eb-in{max-width:760px;width:100%;display:flex;flex-direction:column;align-items:center;gap:40px}
+.eb h1{font-size:clamp(30px,5vw,56px);line-height:1.08;letter-spacing:-.035em;font-weight:500;margin:18px auto 28px;text-wrap:balance}
+.eb h1 .l{display:block}
+.eb h1 .eb-mb{display:none}
+.eb h1 em{font-style:normal;color:var(--green)}
+.eb .sub{font-size:17px;line-height:1.5;color:var(--ink-2);margin:0;max-width:30em;margin:0 auto;text-wrap:balance}
+.eb-for{list-style:none;padding:0;margin:0 auto;max-width:640px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.eb-for li{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;background:rgba(255,255,255,.7);border:1px solid rgba(4,69,61,.18);color:var(--green);font-size:14px;font-weight:500;letter-spacing:-.005em}
+.eb-for .ti{font-size:18px;color:var(--mint-700)}
+.eb-logo{display:block;margin:0 auto 28px}
+.eb-form{width:100%;max-width:440px;box-sizing:border-box;text-align:left;background:#fff;border-radius:var(--r-lg);padding:32px;box-shadow:0 30px 70px rgba(2,33,40,.10)}
+.eb-form h2{font-size:20px;font-weight:500;margin:0 0 6px;text-align:center;text-wrap:balance}
+.eb-hint{font-size:14px;color:var(--ink-3);margin:0 0 22px;text-align:center}
+.eb-form label{display:block;font-size:13px;color:var(--ink-2);margin:0 0 14px}
+.eb-form input,.eb-form select{display:block;width:100%;box-sizing:border-box;margin-top:6px;height:46px;padding:0 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.eb-form input:focus,.eb-form select:focus{outline:2px solid var(--mint-400);border-color:transparent}
+.eb-form button{width:100%;height:50px;margin-top:8px;border:0;border-radius:999px;background:var(--green);color:#fff;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.eb-form button:hover{background:var(--ink)}
+.eb-form button:disabled{opacity:.6;cursor:wait}
+.eb-err{color:#b42318;font-size:13px;margin:10px 0 0;text-align:center}
+.eb-form small{display:block;margin-top:12px;font-size:12px;color:var(--ink-3);text-align:center}
+.eb-ok{text-align:center}
+.eb-ok h2{margin-bottom:8px}
+@media (max-width:600px){
+  .eb{padding:32px 16px}
+  .eb-in{gap:28px}
+  .eb-logo{margin-bottom:20px}
+  .eb h1 .eb-dk{display:none}
+  .eb h1 .eb-mb{display:inline}
+  .eb h1{font-size:min(32px,calc((100vw - 32px)/12.4));line-height:1.12;margin:16px auto 22px}
+  .eb-for{gap:8px}
+  .eb-for li{flex:1 1 auto;justify-content:center;padding:9px 11px;font-size:13px}
+  .eb-for .ti{font-size:16px}
+  .eb-form{padding:24px}
+}
+</style>
+</head>
+<body>
+{% include gtm-body.html %}
+<main class="eb">
+  <div class="eb-in">
+    <div>
+      <a href="/"><img class="eb-logo" src="/assets/revo-wordmark.svg" alt="Revo" height="22"></a>
+      <span class="eyebrow"><i class="mk"></i>Conteúdo exclusivo</span>
+      <h1><span class="l"><span class="eb-dk">Receba o material</span><span class="eb-mb">Material</span> gratuito para</span> <em class="l">alavancar suas vendas</em> <span class="l">e estruturar seu negócio</span></h1>
+      <ul class="eb-for" aria-label="Para quem é">
+        <li><i class="ti ti-salad" aria-hidden="true"></i>Nutricionistas</li>
+        <li><i class="ti ti-barbell" aria-hidden="true"></i>Consultores de treino</li>
+        <li><i class="ti ti-clipboard-list" aria-hidden="true"></i>Consultores de dieta</li>
+        <li><i class="ti ti-stretching" aria-hidden="true"></i>Personal trainers</li>
+        <li><i class="ti ti-users-group" aria-hidden="true"></i>Educadores físicos</li>
+      </ul>
+    </div>
+
+    <form class="eb-form" id="eb-form" novalidate>
+      <h2>Preencha o formulário para receber</h2>
+      <p class="eb-hint">É gratuito e chega direto no seu e&#8209;mail.</p>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>WhatsApp<input name="whatsapp" type="tel" inputmode="numeric" required autocomplete="tel" placeholder="(11) 99999-9999" pattern="\(\d{2}\) \d{4,5}-\d{4}" title="DDD + número"></label>
+      <label>Tipo da operação (opcional)
+        <select name="profissao">
+          <option value="">Selecione</option>
+          <option>Nutricionista</option>
+          <option>Consultoria treino</option>
+          <option>Consultoria treino + dieta</option>
+          <option>Personal / educador físico</option>
+          <option>Outros</option>
+        </select>
+      </label>
+      <button type="submit">Quero o material</button>
+      <p class="eb-err" id="eb-err" role="alert" hidden></p>
+      <small>Sem spam. Seus dados ficam seguros.</small>
+    </form>
+  </div>
+</main>
+<script>
+// TODO: definir o endpoint que recebe os leads (CRM / RD / planilha).
+const EBOOK_ENDPOINT = '';
+const form = document.getElementById('eb-form');
+const err = document.getElementById('eb-err');
+const tel = form.whatsapp;
+tel.addEventListener('input', () => {
+  const d = tel.value.replace(/\D/g, '').slice(0, 11);
+  tel.value = d.length > 6 ? `(${d.slice(0,2)}) ${d.slice(2, d.length - 4)}-${d.slice(-4)}`
+            : d.length > 2 ? `(${d.slice(0,2)}) ${d.slice(2)}` : d;
+});
+const utm = Object.fromEntries([...new URLSearchParams(location.search)].filter(([k]) => k.startsWith('utm_')));
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  err.hidden = true;
+  if (!form.reportValidity()) return;
+  const btn = form.querySelector('button');
+  const data = {...Object.fromEntries(new FormData(form)), ...utm, origem: 'lp-ebook'};
+  btn.disabled = true; btn.textContent = 'Enviando…';
+  try {
+    if (EBOOK_ENDPOINT) {
+      const r = await fetch(EBOOK_ENDPOINT, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)});
+      if (!r.ok) throw new Error(r.status);
+    }
+  } catch {
+    btn.disabled = false; btn.textContent = 'Quero o material';
+    err.textContent = 'Não foi possível enviar agora. Tente novamente em instantes.';
+    err.hidden = false;
+    return;
+  }
+  (window.dataLayer = window.dataLayer || []).push({event: 'ebook_lead', profissao: data.profissao || 'nao_informado'});
+  form.innerHTML = '<div class="eb-ok"><h2>Pronto! 🎉</h2><p class="sub">O material vai chegar em <b></b>. Confira sua caixa de entrada (e o spam).</p></div>';
+  form.querySelector('b').textContent = data.email;
+});
+</script>
+</body>
+</html>
