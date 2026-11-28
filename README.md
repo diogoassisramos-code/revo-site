@@ -22,6 +22,15 @@ Os mockups do painel e do app são as telas reais do Figma "Revo - Screen", refe
 - **Ícones, logo e ilustrações**: exportados do Figma para `assets/mockups/painel/` e `assets/mockups/app/` (um subdiretório por tela).
 - **Imagens do menu** (360×216, mostradas em 120×72): no "Para você", `assets/tela-alunos-menu.jpg` e `assets/tela-cobranca-menu.jpg` são recortes dos mockups `alunos` e `cobranca`; no "Para o aluno", `assets/foto-app-menu.jpg` é um recorte da `foto-app.jpg`. Mudou o mockup, refaça o recorte no mesmo tamanho.
 
+## Lançamento (contador e popup de inscrição na home)
+
+O hero da home mostra um contador até o lançamento e o botão "Inscrever no lançamento", que abre um popup com nome, principal rede social, e-mail, WhatsApp e nº de alunos/clientes. O popup também abre direto pelo link `revofit.app/#lancamento` (bio, anúncio, WhatsApp).
+
+- **Tudo no `_config.yml`, bloco `lancamento:`**: data e hora (`data`), texto da data (`quando`), nome na agenda (`titulo`) e `ativo` (`false` tira contador e popup e volta o hero ao normal).
+- **Planilha**: as inscrições vão para a planilha "Leads pré lista" por um Apps Script. O código e o passo a passo estão em `.github/scripts/lancamento-planilha.gs`: cole na planilha (Extensões > Apps Script), implante como App da Web e coloque a URL (termina em `/exec`) em `lancamento.planilha_url`. Cada linha leva data, os 5 campos, UTMs da visita e a página. Sem a URL, o envio abre o e-mail do visitante com os dados para `contato_email`.
+- **GTM**: abrir o popup dispara `popup_lancamento`; enviar dispara `lead_form` com `form_id: lancamento`.
+- **Arquivos**: `_includes/lancamento/contador.html` e `popup.html`; estilos e comportamento no `assets/site.css` e `assets/site.js` (blocos "lançamento").
+
 ## Publicar um artigo
 
 1. Copie `_modelo-artigo.md` para `_posts/AAAA-MM-DD-palavra-chave.md`.

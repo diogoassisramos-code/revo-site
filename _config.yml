@@ -88,5 +88,18 @@ mostrar_confirmar: false
 form_action: ""
 contato_email: suporte@revo.app
 
+# Lançamento: contador no hero da home + popup de inscrição (botão "Inscrever no lançamento").
+# O popup também abre pelo link revofit.app/#lancamento (bom para bio, anúncio e WhatsApp).
+lancamento:
+  ativo: true                          # false tira o contador e o popup e volta o hero ao normal
+  data: "2026-12-05T19:00:00-03:00"    # dia e hora do lançamento (19h de Brasília = -03:00)
+  quando: "05/12 às 19h"               # como a data aparece no site
+  titulo: "Lançamento Revo"            # nome do evento no botão "Adicionar à agenda"
+  duracao_min: 60
+  # URL do App da Web do Apps Script que grava na planilha "Leads pré lista"
+  # (código e passo a passo em .github/scripts/lancamento-planilha.gs). Termina em /exec.
+  # Vazio = o envio abre o e-mail do visitante com os dados para contato_email.
+  planilha_url: ""
+
 include:
   - .well-known

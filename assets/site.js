@@ -128,6 +128,123 @@
     });
   });
 
+  // lançamento: UTMs da primeira visita da sessão, para saber de onde veio cada inscrição
+  var UTMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var utm = {};
+  try {
+    var q = new URLSearchParams(location.search), temUtm = false;
+    UTMS.forEach(function (k) { utm[k] = q.get(k) || ''; if (utm[k]) temUtm = true; });
+    if (temUtm) sessionStorage.setItem('revo_utm', JSON.stringify(utm));
+    else utm = JSON.parse(sessionStorage.getItem('revo_utm') || '{}');
+  } catch (err) { /* sem sessionStorage: usa só a URL atual */ }
+
+  // lançamento: contador regressivo no hero ([data-lanc-data] com a data em ISO, do _config.yml)
+  var dois = function (n) { return n < 10 ? '0' + n : String(n); };
+  document.querySelectorAll('.launch[data-lanc-data]').forEach(function (box) {
+    var alvo = new Date(box.getAttribute('data-lanc-data')).getTime();
+    if (isNaN(alvo)) return;
+    var out = {}, timer;
+    box.querySelectorAll('[data-cd]').forEach(function (el) { out[el.getAttribute('data-cd')] = el; });
+    var tick = function () {
+      var falta = Math.max(0, alvo - Date.now()), s = Math.floor(falta / 1000);
+      var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
+      Object.keys(v).forEach(function (k) { if (out[k] && out[k].textContent !== dois(v[k])) out[k].textContent = dois(v[k]); });
+      if (!falta) { box.classList.add('live'); clearInterval(timer); }
+    };
+    tick();
+    timer = setInterval(tick, 1000);
+  });
+
+  // lançamento: popup de inscrição (<dialog id="lancamento">)
+  // Abre pelos botões [data-lanc-open] e pelo link /#lancamento. Envia para a planilha (data-planilha,
+  // App da Web do Apps Script); sem ela, abre o e-mail do visitante com os dados.
+  var dlg = document.getElementById('lancamento');
+  if (dlg && typeof dlg.showModal === 'function') {
+    var lf = dlg.querySelector('form'), wa = lf.querySelector('[name="whatsapp"]');
+    window.dataLayer = window.dataLayer || [];
+    var abrir = function () {
+      if (dlg.open) return;
+      dlg.showModal();
+      window.dataLayer.push({ event: 'popup_lancamento' });
+    };
+    var fechar = function () { dlg.close(); };
+    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"]').forEach(function (b) {
+      b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+    });
+    dlg.querySelectorAll('[data-lanc-close]').forEach(function (b) { b.addEventListener('click', fechar); });
+    // clique no fundo escuro fecha (só se o clique começou e terminou fora da caixa)
+    var downFora = false;
+    dlg.addEventListener('mousedown', function (e) { downFora = e.target === dlg; });
+    dlg.addEventListener('click', function (e) { if (downFora && e.target === dlg) fechar(); downFora = false; });
+    dlg.addEventListener('close', function () {
+      if (location.hash === '#lancamento') history.replaceState(null, '', location.pathname + location.search);
+    });
+    if (location.hash === '#lancamento') abrir();
+    window.addEventListener('hashchange', function () { if (location.hash === '#lancamento') abrir(); });
+
+    // WhatsApp: máscara (11) 91234-5678 e mínimo de 10 dígitos com DDD. Número com +DDI de fora fica livre.
+    var waOk = function () {
+      var d = wa.value.replace(/\D/g, ''), fora = /^\s*\+(?!\s*55)/.test(wa.value);
+      wa.setCustomValidity(!wa.value || (fora ? d.length >= 8 : d.length >= 10) ? '' : 'Informe o WhatsApp com DDD.');
+    };
+    wa.addEventListener('input', function () {
+      if (!/^\s*\+(?!\s*55)/.test(wa.value)) {
+        var d = wa.value.replace(/\D/g, '');
+        if (d.length > 11 && d.indexOf('55') === 0) d = d.slice(2);
+        d = d.slice(0, 11);
+        var f = d.length <= 2 ? (d ? '(' + d : '')
+          : d.length <= 6 ? '(' + d.slice(0, 2) + ') ' + d.slice(2)
+          : d.length <= 10 ? '(' + d.slice(0, 2) + ') ' + d.slice(2, 6) + '-' + d.slice(6)
+          : '(' + d.slice(0, 2) + ') ' + d.slice(2, 7) + '-' + d.slice(7);
+        if (f !== wa.value) wa.value = f;
+      }
+      waOk();
+    });
+
+    var sucesso = function (nome) {
+      var n = (nome || '').trim().split(/\s+/)[0];
+      dlg.querySelector('[data-lanc-nome]').textContent = n ? ', ' + n : '';
+      var ini = new Date(dlg.getAttribute('data-lanc-data')), dur = parseInt(dlg.getAttribute('data-duracao'), 10) || 60;
+      var ag = dlg.querySelector('[data-lanc-agenda]');
+      if (isNaN(ini.getTime())) { ag.hidden = true; } else {
+        var z = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
+        ag.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(dlg.getAttribute('data-titulo') || 'Lançamento Revo') +
+          '&dates=' + z(ini) + '/' + z(new Date(ini.getTime() + dur * 60000)) + '&details=' + encodeURIComponent(location.origin + '/');
+      }
+      dlg.classList.add('ok');
+      dlg.querySelector('.lanc-ok [data-lanc-close]').focus();
+    };
+
+    lf.addEventListener('submit', function (e) {
+      e.preventDefault();
+      waOk();
+      if (!lf.reportValidity() || lf.classList.contains('sending')) return;
+      lf.classList.remove('erro');
+      var campos = {};
+      lf.querySelectorAll('input, select').forEach(function (el) { if (el.name) campos[el.name] = el.value.trim(); });
+      if (campos._site) { sucesso(campos.nome); return; } // robô (campo escondido preenchido): finge que deu certo
+      delete campos._site;
+      UTMS.forEach(function (k) { campos[k] = utm[k] || ''; });
+      campos.pagina = location.origin + location.pathname;
+      window.dataLayer.push({ event: 'lead_form', form_id: 'lancamento' });
+
+      var url = lf.getAttribute('data-planilha');
+      if (!url) { // sem planilha configurada: abre o e-mail já preenchido
+        var linhas = Object.keys(campos).filter(function (k) { return campos[k]; }).map(function (k) { return k + ': ' + campos[k]; });
+        window.location.href = 'mailto:' + lf.getAttribute('data-email') + '?subject=' + encodeURIComponent('Inscrição no lançamento') + '&body=' + encodeURIComponent(linhas.join('\n'));
+        lf.classList.add('sent');
+        return;
+      }
+      var corpo = new URLSearchParams();
+      Object.keys(campos).forEach(function (k) { corpo.append(k, campos[k]); });
+      lf.classList.add('sending');
+      // no-cors: o Apps Script não devolve CORS; o envio chega na planilha mesmo sem lermos a resposta
+      fetch(url, { method: 'POST', mode: 'no-cors', body: corpo })
+        .then(function () { lf.classList.remove('sending'); sucesso(campos.nome); },
+              function () { lf.classList.remove('sending'); lf.classList.add('erro'); });
+    });
+  }
+
   // calculadora "A conta da escala" (LP consultores)
   document.querySelectorAll('[data-calc]').forEach(function (c) {
     var get = function (n) { var el = c.querySelector('[name="' + n + '"]'); return el ? parseFloat(el.value) || 0 : 0; };

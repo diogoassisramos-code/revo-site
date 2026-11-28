@@ -47,10 +47,18 @@
     <span class="eyebrow reveal"><i class="mk"></i>Plataforma para consultores fitness</span>
     <h1 class="display h-hero" data-split>Entregue treino, dieta e protocolo. <br class="d"><em>Receba todo mês sem cobrar ninguém.</em></h1>
     <p class="lead hero-sub reveal" data-d="1">O app de gestão da sua consultoria: seus alunos recebem tudo num lugar só, pagam de forma recorrente e você escala sem correr atrás de pagamento.</p>
+    {%- if site.lancamento.ativo %}
+    {% include lancamento/contador.html %}
+    <div class="hero-ctas reveal" data-d="3">
+      <button class="wave" type="button" data-lanc-open aria-haspopup="dialog" aria-controls="lancamento"><span class="btn lg">Inscrever no lançamento <i class="tri"></i></span></button>
+      <a class="mlink" href="/cadastro">Começar grátis <i class="tri"></i></a>
+    </div>
+    {%- else %}
     <div class="hero-ctas reveal" data-d="2">
       <a class="wave" href="/cadastro"><span class="btn lg">Começar grátis <i class="tri"></i></span></a>
       <a class="mlink" href="#como-funciona">Ver como funciona <i class="tri"></i></a>
     </div>
+    {%- endif %}
     <div class="hero-micro reveal" data-d="3"><span>Grátis até 5 alunos</span><span>Sem cartão pra começar</span><span>Cancele quando quiser</span></div>
   </div>
   <a class="hero-scroll" href="#manifesto" aria-label="Rolar"><i class="ti ti-arrow-down"></i></a>
@@ -385,6 +393,7 @@
 
 })();
 </script>
+{% if site.lancamento.ativo %}{% include lancamento/popup.html %}{% endif %}
 <script src="/assets/site.js?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

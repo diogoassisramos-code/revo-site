@@ -1,0 +1,15 @@
+{%- comment -%}
+  Contador regressivo do lançamento (hero da home). Data em lancamento.data no _config.yml.
+  O assets/site.js atualiza os números a cada segundo; quando chega a hora, mostra "ao vivo".
+{%- endcomment -%}
+{%- assign l = site.lancamento -%}
+<div class="launch reveal" data-d="2" data-lanc-data="{{ l.data }}">
+  <span class="launch-lbl"><i class="dot"></i><span class="antes">Lançamento ao vivo · {{ l.quando }}</span><span class="agora">O lançamento está no ar</span></span>
+  <div class="cd" aria-hidden="true">
+    <div class="cd-u"><b data-cd="d">00</b><span>dias</span></div>
+    <div class="cd-u"><b data-cd="h">00</b><span>horas</span></div>
+    <div class="cd-u"><b data-cd="m">00</b><span>min</span></div>
+    <div class="cd-u"><b data-cd="s">00</b><span>seg</span></div>
+  </div>
+  <span class="sr">Lançamento em {{ l.data | date: "%-d/%-m/%Y" }}, às {{ l.data | date: "%-H" }}h, horário de Brasília.</span>
+</div>
