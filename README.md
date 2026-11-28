@@ -33,7 +33,7 @@ O hero da home mostra um contador até o lançamento e o botão "Inscrever no la
 
 ## Ebook (`/ebook/`)
 
-LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para anúncio e bio. O formulário (nome, e-mail, WhatsApp, tipo da operação) grava na planilha **[LEADS] - EBOOK** pelo mesmo Apps Script e a mesma `planilha_url` (os IDs das duas planilhas ficam no topo do script). O botão "Baixar o ebook (PDF)" só aparece quando o Apps Script confirma que gravou.
+LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para anúncio e bio. O formulário (nome, e-mail, WhatsApp, tipo da operação) grava na planilha **[LEADS] - EBOOK** pelo mesmo código de Apps Script, implantado com a URL em `ebook_planilha_url` (os IDs das duas planilhas ficam no topo do script). O botão "Baixar o ebook (PDF)" só aparece quando o Apps Script confirma que gravou.
 
 - PDF e capa: `assets/ebook/`. Ebook novo: troque o PDF (mesmo nome) e gere a capa de novo (`pdftoppm -f 1 -l 1 -jpeg -scale-to-x 720 -scale-to-y -1 arquivo.pdf capa`).
 - O `robots.txt` bloqueia `/assets/ebook/` para o PDF não aparecer no Google sem passar pelo formulário.
