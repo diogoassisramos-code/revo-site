@@ -1,0 +1,54 @@
+{%- comment -%}
+  Popup de inscrição no lançamento. Abre pelos botões [data-lanc-open] e pelo link /#lancamento.
+  Envio: para planilha_url do _config.yml (Apps Script que grava na planilha "Leads pré lista").
+  Sem a URL, abre o e-mail do visitante com os dados para contato_email.
+  Todo envio dispara "lead_form" (form_id: lancamento) no dataLayer; abrir o popup dispara "popup_lancamento".
+{%- endcomment -%}
+{%- assign l = site.lancamento -%}
+<dialog id="lancamento" class="lanc-modal" autofocus aria-labelledby="lanc-tit" data-lanc-data="{{ l.data }}" data-titulo="{{ l.titulo }}" data-duracao="{{ l.duracao_min | default: 60 }}">
+  <div class="lanc-in">
+    <button class="lanc-x" type="button" data-lanc-close aria-label="Fechar"></button>
+
+    <div class="lanc-top">
+      <span class="eyebrow"><i class="mk"></i><span>Lançamento · <span class="nw">{{ l.quando }}</span></span></span>
+      <h2 id="lanc-tit" class="display h-md">Garanta seu lugar no lançamento.</h2>
+      <p>Deixe seus dados e a gente te avisa antes de começar.</p>
+    </div>
+
+    <form class="pg-form lanc-form" data-planilha="{{ site.planilha_url }}" data-email="{{ site.contato_email }}">
+      <label>Nome<input name="nome" type="text" placeholder="Seu nome" autocomplete="name" required maxlength="120"></label>
+      <label>Principal rede social<input name="rede_social" type="text" placeholder="@seuperfil" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="160"></label>
+      <label>E-mail<input name="email" type="email" placeholder="voce@email.com" autocomplete="email" required maxlength="160"></label>
+      <label>WhatsApp<input name="whatsapp" type="tel" inputmode="tel" placeholder="(11) 91234-5678" autocomplete="tel-national" required maxlength="24"></label>
+      <label class="full">Número de alunos/clientes
+        <select name="alunos" required>
+          <option value="" disabled selected>Selecione</option>
+          <option>Ainda não tenho</option>
+          <option>1 a 10</option>
+          <option>11 a 30</option>
+          <option>31 a 50</option>
+          <option>51 a 100</option>
+          <option>Mais de 100</option>
+        </select>
+      </label>
+      <input type="hidden" name="formulario" value="lancamento">
+      <input class="lanc-hp" name="_site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="send">
+        <button class="btn lg" type="submit"><span class="t">Quero me inscrever</span><span class="t-env">Enviando...</span> <i class="tri"></i></button>
+        <span class="note">Sem spam. Seus dados ficam só com a Revo.</span>
+      </div>
+      <p class="lanc-erro" role="alert">Não conseguimos enviar agora. Confira sua conexão e tente de novo.</p>
+      <p class="msg" role="status">Abrimos o seu e-mail com os dados preenchidos. É só enviar.</p>
+    </form>
+
+    <div class="lanc-ok" role="status">
+      <span class="ic"><i class="ti ti-circle-check"></i></span>
+      <h2 class="display h-md">Inscrição feita<span data-lanc-nome></span>!</h2>
+      <p>Te esperamos no dia {{ l.quando }} (horário de Brasília). A gente te avisa antes de começar.</p>
+      <div class="acts">
+        <a class="btn lg" data-lanc-agenda href="#" target="_blank" rel="noopener"><i class="ti ti-calendar-event"></i>Adicionar à agenda</a>
+        <button class="btn lg outline" type="button" data-lanc-close>Fechar</button>
+      </div>
+    </div>
+  </div>
+</dialog>

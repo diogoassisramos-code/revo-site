@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /assets/ebook/
 
 Sitemap: https://revofit.app/sitemap.xml
