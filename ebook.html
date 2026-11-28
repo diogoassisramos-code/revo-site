@@ -123,8 +123,8 @@ permalink: /ebook/
   </div>
 </main>
 <script>
-// Envio para a planilha "Leads pré lista" (aba Ebook) pelo Apps Script em planilha_url no _config.yml.
-// Depois do envio, a tela libera o download do PDF (assets/ebook/).
+// Envio para a planilha "[LEADS] - EBOOK" pelo Apps Script em planilha_url no _config.yml.
+// O download do PDF (assets/ebook/) só é liberado quando o Apps Script confirma que gravou ({"ok":true}).
 const ENDPOINT = {{ site.planilha_url | jsonify }};
 const PDF = '/assets/ebook/a-consultoria-online-que-fatura-todo-mes.pdf';
 const LANCAMENTO = {% if site.lancamento.ativo %}{{ site.lancamento.quando | jsonify }}{% else %}''{% endif %};
@@ -160,11 +160,17 @@ form.addEventListener('submit', async (e) => {
   const btn = form.querySelector('button');
   btn.disabled = true; btn.textContent = 'Enviando...';
   try {
-    // no-cors: o Apps Script não devolve CORS; o envio chega na planilha mesmo sem lermos a resposta
-    if (ENDPOINT) await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(data) });
-  } catch {
+    if (!ENDPOINT) throw new Error('planilha_url vazio no _config.yml');
+    const ctrl = new AbortController();
+    const limite = setTimeout(() => ctrl.abort(), 20000);
+    const r = await fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams(data), signal: ctrl.signal });
+    const j = await r.json();
+    clearTimeout(limite);
+    if (!j || j.ok !== true) throw new Error((j && j.erro) || 'resposta sem ok');
+  } catch (e2) {
+    console.error('Lead do ebook não gravado:', e2.message);
     btn.disabled = false; btn.textContent = 'Quero o material';
-    err.textContent = 'Não foi possível enviar agora. Confira sua conexão e tente de novo.';
+    err.textContent = 'Não conseguimos registrar seus dados agora. Tente de novo em instantes.';
     err.hidden = false;
     return;
   }
