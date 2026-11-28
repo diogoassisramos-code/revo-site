@@ -1,6 +1,6 @@
 {%- comment -%}
   Popup de inscrição no lançamento. Abre pelos botões [data-lanc-open] e pelo link /#lancamento.
-  Envio: para lancamento.planilha_url (Apps Script que grava na planilha "Leads pré lista").
+  Envio: para planilha_url do _config.yml (Apps Script que grava na planilha "Leads pré lista").
   Sem a URL, abre o e-mail do visitante com os dados para contato_email.
   Todo envio dispara "lead_form" (form_id: lancamento) no dataLayer; abrir o popup dispara "popup_lancamento".
 {%- endcomment -%}
@@ -15,7 +15,7 @@
       <p>Deixe seus dados e a gente te avisa antes de começar.</p>
     </div>
 
-    <form class="pg-form lanc-form" data-planilha="{{ l.planilha_url }}" data-email="{{ site.contato_email }}">
+    <form class="pg-form lanc-form" data-planilha="{{ site.planilha_url }}" data-email="{{ site.contato_email }}">
       <label>Nome<input name="nome" type="text" placeholder="Seu nome" autocomplete="name" required maxlength="120"></label>
       <label>Principal rede social<input name="rede_social" type="text" placeholder="@seuperfil" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="160"></label>
       <label>E-mail<input name="email" type="email" placeholder="voce@email.com" autocomplete="email" required maxlength="160"></label>
@@ -31,6 +31,7 @@
           <option>Mais de 100</option>
         </select>
       </label>
+      <input type="hidden" name="formulario" value="lancamento">
       <input class="lanc-hp" name="_site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="send">
         <button class="btn lg" type="submit"><span class="t">Quero me inscrever</span><span class="t-env">Enviando...</span> <i class="tri"></i></button>

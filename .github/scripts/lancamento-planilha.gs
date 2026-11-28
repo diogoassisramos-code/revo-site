@@ -1,8 +1,9 @@
 /**
- * Revo: inscrições do lançamento -> planilha "Leads pré lista".
+ * Revo: leads do site -> planilha "Leads pré lista".
  *
- * Recebe o popup "Inscrever no lançamento" da home (assets/site.js) e grava uma linha por inscrição:
- * data, nome, rede social, e-mail, WhatsApp, nº de alunos/clientes, UTMs e página.
+ * Grava uma linha por envio, numa aba por formulário (campo "formulario" enviado pelo site):
+ *  - lancamento: popup "Inscrever no lançamento" da home (assets/site.js), aba "Página1"
+ *  - ebook: formulário da página /ebook (ebook.html), aba "Ebook" (criada sozinha)
  *
  * Como instalar (uma vez):
  *  1. Abra a planilha "Leads pré lista" > Extensões > Apps Script.
@@ -12,26 +13,17 @@
  *       Quem pode acessar: Qualquer pessoa
  *     Clique em Implantar e autorize com a sua conta Google. O aviso "o Google não verificou este app"
  *     é normal em script próprio: Avançado > Acessar (não seguro) > Permitir.
- *  4. Copie a URL do App da Web (termina em /exec) e cole em lancamento.planilha_url no _config.yml.
- *  5. Teste: abra a URL no navegador; deve aparecer "ok". Depois faça uma inscrição pelo site.
+ *  4. Copie a URL do App da Web (termina em /exec) e cole em planilha_url no _config.yml.
+ *  5. Teste: abra a URL no navegador; deve aparecer "ok". Depois faça um envio pelo site.
  *
  * Mudou este código? Implantar > Gerenciar implantações > lápis > Versão: Nova versão > Implantar.
  * A URL continua a mesma.
  *
- * O cabeçalho (linha 1) é criado na primeira inscrição. Pode reordenar as colunas na planilha;
+ * O cabeçalho (linha 1) de cada aba é criado no primeiro envio. Pode reordenar as colunas na planilha;
  * só não renomeie os títulos, porque é por eles que o script sabe onde gravar cada campo.
  */
 
-const ABA = 'Página1'; // aba das inscrições (se não existir, usa a primeira aba da planilha)
-
-// [título da coluna na planilha, nome do campo enviado pelo site]
-const COLUNAS = [
-  ['Data', '_data'],
-  ['Nome', 'nome'],
-  ['Principal rede social', 'rede_social'],
-  ['E-mail', 'email'],
-  ['WhatsApp', 'whatsapp'],
-  ['Nº de alunos/clientes', 'alunos'],
+const UTM = [
   ['utm_source', 'utm_source'],
   ['utm_medium', 'utm_medium'],
   ['utm_campaign', 'utm_campaign'],
@@ -40,15 +32,44 @@ const COLUNAS = [
   ['Página', 'pagina'],
 ];
 
+// formulário -> aba e colunas ([título da coluna na planilha, nome do campo enviado pelo site])
+const FORMULARIOS = {
+  lancamento: {
+    aba: 'Página1', // se não existir, usa a primeira aba da planilha
+    colunas: [
+      ['Data', '_data'],
+      ['Nome', 'nome'],
+      ['Principal rede social', 'rede_social'],
+      ['E-mail', 'email'],
+      ['WhatsApp', 'whatsapp'],
+      ['Nº de alunos/clientes', 'alunos'],
+      ...UTM,
+    ],
+  },
+  ebook: {
+    aba: 'Ebook', // criada no primeiro envio
+    colunas: [
+      ['Data', '_data'],
+      ['Nome', 'nome'],
+      ['E-mail', 'email'],
+      ['WhatsApp', 'whatsapp'],
+      ['Tipo da operação', 'profissao'],
+      ...UTM,
+    ],
+  },
+};
+
 function doPost(e) {
   const p = (e && e.parameter) || {};
   if (p._site) return resposta_('ok'); // campo escondido preenchido: robô
   if (!p.email && !p.whatsapp) return resposta_('vazio');
+  const form = FORMULARIOS[p.formulario] || FORMULARIOS.lancamento;
+  const COLUNAS = form.colunas;
 
   const lock = LockService.getScriptLock();
   lock.waitLock(20000); // duas inscrições ao mesmo tempo não se sobrescrevem
   try {
-    const sh = aba_();
+    const sh = aba_(form.aba, p.formulario === 'ebook');
     let cab = sh.getLastRow() ? sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String) : [];
     if (!cab.some(Boolean)) {
       cab = COLUNAS.map((c) => c[0]);
@@ -80,9 +101,9 @@ function doGet() {
   return resposta_('ok');
 }
 
-function aba_() {
+function aba_(nome, criar) {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  return ss.getSheetByName(ABA) || ss.getSheets()[0];
+  return ss.getSheetByName(nome) || (criar ? ss.insertSheet(nome) : ss.getSheets()[0]);
 }
 
 // texto puro: limita o tamanho e impede que vire fórmula (=, +, -, @ no começo)
