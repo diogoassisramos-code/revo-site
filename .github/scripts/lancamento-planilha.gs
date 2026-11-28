@@ -1,9 +1,12 @@
 /**
- * Revo: leads do site -> planilha "Leads pré lista".
+ * Revo: leads do site -> planilhas do Google.
  *
- * Grava uma linha por envio, numa aba por formulário (campo "formulario" enviado pelo site):
- *  - lancamento: popup "Inscrever no lançamento" da home (assets/site.js), aba "Página1"
- *  - ebook: formulário da página /ebook (ebook.html), aba "Ebook" (criada sozinha)
+ * Grava uma linha por envio, na planilha do formulário (campo "formulario" enviado pelo site):
+ *  - lancamento: popup "Inscrever no lançamento" do hero da home (assets/site.js)
+ *      -> planilha "Leads pré lista", aba "Página1"
+ *  - ebook: formulário da página /ebook (ebook.html)
+ *      -> planilha "[LEADS] - EBOOK", aba "Página1"
+ * As planilhas são abertas pelo ID (FORMULARIOS, abaixo); a conta que implanta precisa poder editar as duas.
  *
  * Como instalar (uma vez):
  *  1. Abra a planilha "Leads pré lista" > Extensões > Apps Script.
@@ -11,10 +14,10 @@
  *  3. Implantar > Nova implantação > engrenagem "Selecionar tipo" > App da Web.
  *       Executar como: Eu
  *       Quem pode acessar: Qualquer pessoa
- *     Clique em Implantar e autorize com a sua conta Google. O aviso "o Google não verificou este app"
+ *     Clique em Implantar e autorize com a sua conta Google (pede acesso às planilhas). O aviso "o Google não verificou este app"
  *     é normal em script próprio: Avançado > Acessar (não seguro) > Permitir.
  *  4. Copie a URL do App da Web (termina em /exec) e cole em planilha_url no _config.yml.
- *  5. Teste: abra a URL no navegador; deve aparecer "ok". Depois faça um envio pelo site.
+ *  5. Teste: abra a URL no navegador; deve aparecer {"ok":true}. Depois faça um envio pelo site.
  *
  * Mudou este código? Implantar > Gerenciar implantações > lápis > Versão: Nova versão > Implantar.
  * A URL continua a mesma.
@@ -32,9 +35,11 @@ const UTM = [
   ['Página', 'pagina'],
 ];
 
-// formulário -> aba e colunas ([título da coluna na planilha, nome do campo enviado pelo site])
+// formulário -> planilha (ID na URL do Google Sheets), aba e colunas
+// colunas: [título da coluna na planilha, nome do campo enviado pelo site]
 const FORMULARIOS = {
   lancamento: {
+    planilha: '1If_zPbfl0csS2lXn4fpEYwKoFosAb7GPKqNxj6sLicI', // Leads pré lista
     aba: 'Página1', // se não existir, usa a primeira aba da planilha
     colunas: [
       ['Data', '_data'],
@@ -47,7 +52,8 @@ const FORMULARIOS = {
     ],
   },
   ebook: {
-    aba: 'Ebook', // criada no primeiro envio
+    planilha: '1_frMQFrdRzTL8xLVTTXSyynDQcwFFg20jbvAd1oxuMk', // [LEADS] - EBOOK
+    aba: 'Página1', // se não existir, usa a primeira aba da planilha
     colunas: [
       ['Data', '_data'],
       ['Nome', 'nome'],
@@ -59,17 +65,27 @@ const FORMULARIOS = {
   },
 };
 
+// Responde {"ok":true} só depois de gravar a linha; o site mostra sucesso apenas com essa resposta.
 function doPost(e) {
-  const p = (e && e.parameter) || {};
-  if (p._site) return resposta_('ok'); // campo escondido preenchido: robô
-  if (!p.email && !p.whatsapp) return resposta_('vazio');
+  try {
+    const p = (e && e.parameter) || {};
+    if (p._site) return resposta_({ ok: true }); // campo escondido preenchido: robô
+    if (!p.email && !p.whatsapp) return resposta_({ ok: false, erro: 'vazio' });
+    gravar_(p);
+    return resposta_({ ok: true });
+  } catch (err) {
+    return resposta_({ ok: false, erro: String(err) });
+  }
+}
+
+function gravar_(p) {
   const form = FORMULARIOS[p.formulario] || FORMULARIOS.lancamento;
   const COLUNAS = form.colunas;
 
   const lock = LockService.getScriptLock();
   lock.waitLock(20000); // duas inscrições ao mesmo tempo não se sobrescrevem
   try {
-    const sh = aba_(form.aba, p.formulario === 'ebook');
+    const sh = aba_(form.planilha, form.aba);
     let cab = sh.getLastRow() ? sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map(String) : [];
     if (!cab.some(Boolean)) {
       cab = COLUNAS.map((c) => c[0]);
@@ -93,17 +109,16 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
-  return resposta_('ok');
 }
 
-// abrir a URL do App da Web no navegador mostra "ok": serve para testar a implantação
+// abrir a URL do App da Web no navegador mostra {"ok":true}: serve para testar a implantação
 function doGet() {
-  return resposta_('ok');
+  return resposta_({ ok: true });
 }
 
-function aba_(nome, criar) {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
-  return ss.getSheetByName(nome) || (criar ? ss.insertSheet(nome) : ss.getSheets()[0]);
+function aba_(id, nome) {
+  const ss = SpreadsheetApp.openById(id);
+  return ss.getSheetByName(nome) || ss.getSheets()[0];
 }
 
 // texto puro: limita o tamanho e impede que vire fórmula (=, +, -, @ no começo)
@@ -112,6 +127,6 @@ function texto_(v) {
   return /^[=+\-@]/.test(s) ? "'" + s : s;
 }
 
-function resposta_(t) {
-  return ContentService.createTextOutput(t).setMimeType(ContentService.MimeType.TEXT);
+function resposta_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }

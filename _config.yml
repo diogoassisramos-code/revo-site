@@ -97,11 +97,11 @@ lancamento:
   titulo: "Lançamento Revo"            # nome do evento no botão "Adicionar à agenda"
   duracao_min: 60
 
-# Planilha "Leads pré lista": URL do App da Web do Apps Script que grava as inscrições do
-# lançamento (aba Página1) e os leads do ebook em /ebook (aba Ebook). Termina em /exec.
-# Código e passo a passo em .github/scripts/lancamento-planilha.gs.
-# Vazio = lançamento abre o e-mail do visitante com os dados; ebook libera o download sem gravar.
-planilha_url: ""
+# URLs do App da Web do Apps Script que grava os leads (terminam em /exec).
+# Código e passo a passo em .github/scripts/lancamento-planilha.gs (o mesmo código nas duas planilhas).
+# Vazio = nada é gravado e o formulário mostra erro em vez de sucesso.
+planilha_url: "https://script.google.com/macros/s/AKfycbxTgHmJb-laKT3VzohGoJKnn8run-jfa-Qqk2hkmy4EZMfGvZKCEqwKNy9haS-yl3Wk/exec"        # pré lista (popup do hero) -> Leads pré lista
+ebook_planilha_url: "https://script.google.com/macros/s/AKfycbyLEozOx8hTXBxaVRvVKzGUIRkNQIMO58cvTdGb6166Q-zoCRD0ad5__9-_VAdxGsZ5kg/exec"  # /ebook -> [LEADS] - EBOOK
 
 include:
   - .well-known
