@@ -1,8 +1,8 @@
 {%- comment -%}
   Popup de inscrição no lançamento. Abre pelos botões [data-lanc-open] e pelo link /#lancamento.
   Envio: para planilha_url do _config.yml (Apps Script que grava na planilha "Leads pré lista").
-  Sem a URL, abre o e-mail do visitante com os dados para contato_email.
-  Todo envio dispara "lead_form" (form_id: lancamento) no dataLayer; abrir o popup dispara "popup_lancamento".
+  A tela de sucesso só aparece quando o Apps Script confirma que gravou a linha ({"ok":true});
+  sem a URL, sem resposta ou com erro, aparece a mensagem de erro. Inscrição confirmada dispara "lead_form" (form_id: lancamento) no dataLayer; abrir o popup dispara "popup_lancamento".
 {%- endcomment -%}
 {%- assign l = site.lancamento -%}
 <dialog id="lancamento" class="lanc-modal" autofocus aria-labelledby="lanc-tit" data-lanc-data="{{ l.data }}" data-titulo="{{ l.titulo }}" data-duracao="{{ l.duracao_min | default: 60 }}">
@@ -15,7 +15,7 @@
       <p>Deixe seus dados e a gente te avisa antes de começar.</p>
     </div>
 
-    <form class="pg-form lanc-form" data-planilha="{{ site.planilha_url }}" data-email="{{ site.contato_email }}">
+    <form class="pg-form lanc-form" data-planilha="{{ site.planilha_url }}">
       <label>Nome<input name="nome" type="text" placeholder="Seu nome" autocomplete="name" required maxlength="120"></label>
       <label>Principal rede social<input name="rede_social" type="text" placeholder="@seuperfil" autocomplete="off" autocapitalize="off" spellcheck="false" required maxlength="160"></label>
       <label>E-mail<input name="email" type="email" placeholder="voce@email.com" autocomplete="email" required maxlength="160"></label>
@@ -37,8 +37,7 @@
         <button class="btn lg" type="submit"><span class="t">Quero me inscrever</span><span class="t-env">Enviando...</span> <i class="tri"></i></button>
         <span class="note">Sem spam. Seus dados ficam só com a Revo.</span>
       </div>
-      <p class="lanc-erro" role="alert">Não conseguimos enviar agora. Confira sua conexão e tente de novo.</p>
-      <p class="msg" role="status">Abrimos o seu e-mail com os dados preenchidos. É só enviar.</p>
+      <p class="lanc-erro" role="alert">Não conseguimos registrar sua inscrição agora. Tente de novo em instantes.</p>
     </form>
 
     <div class="lanc-ok" role="status">

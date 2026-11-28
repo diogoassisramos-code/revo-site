@@ -14,7 +14,7 @@
  *     Clique em Implantar e autorize com a sua conta Google. O aviso "o Google não verificou este app"
  *     é normal em script próprio: Avançado > Acessar (não seguro) > Permitir.
  *  4. Copie a URL do App da Web (termina em /exec) e cole em planilha_url no _config.yml.
- *  5. Teste: abra a URL no navegador; deve aparecer "ok". Depois faça um envio pelo site.
+ *  5. Teste: abra a URL no navegador; deve aparecer {"ok":true}. Depois faça um envio pelo site.
  *
  * Mudou este código? Implantar > Gerenciar implantações > lápis > Versão: Nova versão > Implantar.
  * A URL continua a mesma.
@@ -59,10 +59,20 @@ const FORMULARIOS = {
   },
 };
 
+// Responde {"ok":true} só depois de gravar a linha; o site mostra sucesso apenas com essa resposta.
 function doPost(e) {
-  const p = (e && e.parameter) || {};
-  if (p._site) return resposta_('ok'); // campo escondido preenchido: robô
-  if (!p.email && !p.whatsapp) return resposta_('vazio');
+  try {
+    const p = (e && e.parameter) || {};
+    if (p._site) return resposta_({ ok: true }); // campo escondido preenchido: robô
+    if (!p.email && !p.whatsapp) return resposta_({ ok: false, erro: 'vazio' });
+    gravar_(p);
+    return resposta_({ ok: true });
+  } catch (err) {
+    return resposta_({ ok: false, erro: String(err) });
+  }
+}
+
+function gravar_(p) {
   const form = FORMULARIOS[p.formulario] || FORMULARIOS.lancamento;
   const COLUNAS = form.colunas;
 
@@ -93,12 +103,11 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
-  return resposta_('ok');
 }
 
-// abrir a URL do App da Web no navegador mostra "ok": serve para testar a implantação
+// abrir a URL do App da Web no navegador mostra {"ok":true}: serve para testar a implantação
 function doGet() {
-  return resposta_('ok');
+  return resposta_({ ok: true });
 }
 
 function aba_(nome, criar) {
@@ -112,6 +121,6 @@ function texto_(v) {
   return /^[=+\-@]/.test(s) ? "'" + s : s;
 }
 
-function resposta_(t) {
-  return ContentService.createTextOutput(t).setMimeType(ContentService.MimeType.TEXT);
+function resposta_(obj) {
+  return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }

@@ -226,22 +226,29 @@
       delete campos._site;
       UTMS.forEach(function (k) { campos[k] = utm[k] || ''; });
       campos.pagina = location.origin + location.pathname;
-      window.dataLayer.push({ event: 'lead_form', form_id: 'lancamento' });
 
+      var falhou = function (motivo) {
+        lf.classList.remove('sending'); lf.classList.add('erro');
+        if (window.console) console.error('Inscrição no lançamento não gravada:', motivo);
+      };
       var url = lf.getAttribute('data-planilha');
-      if (!url) { // sem planilha configurada: abre o e-mail já preenchido
-        var linhas = Object.keys(campos).filter(function (k) { return campos[k]; }).map(function (k) { return k + ': ' + campos[k]; });
-        window.location.href = 'mailto:' + lf.getAttribute('data-email') + '?subject=' + encodeURIComponent('Inscrição no lançamento') + '&body=' + encodeURIComponent(linhas.join('\n'));
-        lf.classList.add('sent');
-        return;
-      }
+      if (!url) { falhou('planilha_url vazio no _config.yml'); return; }
       var corpo = new URLSearchParams();
       Object.keys(campos).forEach(function (k) { corpo.append(k, campos[k]); });
       lf.classList.add('sending');
-      // no-cors: o Apps Script não devolve CORS; o envio chega na planilha mesmo sem lermos a resposta
-      fetch(url, { method: 'POST', mode: 'no-cors', body: corpo })
-        .then(function () { lf.classList.remove('sending'); sucesso(campos.nome); },
-              function () { lf.classList.remove('sending'); lf.classList.add('erro'); });
+      // O Apps Script responde {"ok":true} só depois de gravar a linha na planilha.
+      // Sucesso na tela só com essa confirmação; qualquer outra resposta, erro de rede ou demora vira erro.
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var limite = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
+      fetch(url, { method: 'POST', body: corpo, signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          clearTimeout(limite);
+          if (!j || j.ok !== true) { falhou(j && j.erro || 'resposta sem ok'); return; }
+          lf.classList.remove('sending');
+          window.dataLayer.push({ event: 'lead_form', form_id: 'lancamento' });
+          sucesso(campos.nome);
+        }, function (err) { clearTimeout(limite); falhou(err && err.message); });
     });
   }
 

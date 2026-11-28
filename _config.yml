@@ -100,7 +100,7 @@ lancamento:
 # Planilha "Leads pré lista": URL do App da Web do Apps Script que grava as inscrições do
 # lançamento (aba Página1) e os leads do ebook em /ebook (aba Ebook). Termina em /exec.
 # Código e passo a passo em .github/scripts/lancamento-planilha.gs.
-# Vazio = lançamento abre o e-mail do visitante com os dados; ebook libera o download sem gravar.
+# Vazio = nada é gravado: o popup do lançamento mostra erro e o ebook libera o download sem gravar.
 planilha_url: ""
 
 include:
