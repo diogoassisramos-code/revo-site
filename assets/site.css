@@ -443,6 +443,121 @@ html:has(.lanc-modal[open]){overflow:hidden}
 .ios-home{position:absolute;left:0;top:922px;width:440px;height:34px;background:#fff}
 .ios-home::after{content:"";position:absolute;left:150px;top:21px;width:140px;height:5px;border-radius:2.5px;background:#022128}
 
+/* ---- home: demonstração animada ([data-demo] na .dash-stage) ----
+   O painel sai do Resumo, abre a montagem de treino (.dm-builder), escolhe exercícios, escreve a instrução e envia;
+   o celular recebe a notificação (.ios-push) e abre o treino (.ios-view).
+   Aqui ficam só os estados: quem liga e desliga as classes é o roteiro do assets/site.js. Textos em _data/demo.yml.
+   Sem JS ou com "reduzir movimento" fica a tela parada de sempre (Resumo + Hoje). */
+[data-demo] .dk-content{transition:opacity .35s var(--ease)}
+[data-demo] .dm-builder{position:absolute;left:0;top:76px;width:1192px;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .35s var(--ease),transform .5s var(--ease),visibility 0s .5s}
+[data-demo][data-dm-view="treino"] .dk-content{opacity:0}
+[data-demo][data-dm-view="treino"] .dm-builder{opacity:1;visibility:visible;transform:none;transition-delay:.15s,.15s,0s}
+.dk-row.dm-hov{background:#f4f8f7;border-radius:14px}
+/* cursor: --x/--y em px do desenho (1440 de largura), --t = duração do trajeto */
+.dm-cur{position:absolute;left:0;top:0;z-index:5;width:30px;height:30px;margin:-4px 0 0 -5px;pointer-events:none;opacity:0;transform:translate(var(--x,700px),var(--y,1130px));transition:transform var(--t,.8s) cubic-bezier(.45,.05,.2,1),opacity .3s var(--ease)}
+.dm-cur.on{opacity:1}
+.dm-cur svg{display:block;width:30px;height:30px;filter:drop-shadow(0 2px 3px rgba(2,33,40,.3));transform-origin:5px 4px;transition:transform .12s var(--ease)}
+.dm-cur.dn svg{transform:scale(.84)}
+.dm-cur::before{content:"";position:absolute;left:-13px;top:-14px;width:36px;height:36px;border-radius:50%;background:rgba(124,211,187,.6);opacity:0;transform:scale(.3)}
+.dm-cur.rp::before{animation:dm-clique .45s var(--ease)}
+@keyframes dm-clique{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(1.3)}}
+@keyframes dm-pisca{50%{opacity:0}}
+/* montagem de treino */
+.dm-acts{display:flex;align-items:center;gap:8px}
+.dm-send{min-width:214px;transition:background .25s var(--ease),color .25s var(--ease),transform .15s var(--ease)}
+.dm-send .ti{font-size:18px}
+.dm-send .ti-check,.dm-send .b{display:none}
+.dm-send.dn{transform:scale(.97)}
+.dm-send.ok{background:#04453d;color:#fff}
+.dm-send.ok .ti-send,.dm-send.ok .a{display:none}
+.dm-send.ok .ti-check,.dm-send.ok .b{display:inline}
+.dm-grid{display:grid;grid-template-columns:364px minmax(0,1fr) 274px;gap:16px;align-items:start}
+.dm-lib-b{display:flex;flex-direction:column;gap:12px;padding:16px 20px 8px}
+.dm-lib .dk-input{width:auto}
+.dm-exs{padding:0 8px 8px}
+.dm-ex{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;transition:background .25s var(--ease)}
+.dm-ex .t{flex:1;min-width:0;display:flex;flex-direction:column;white-space:nowrap}
+.dm-ex .t b{font-size:14px;font-weight:500}
+.dm-ex .t small{font-size:13px;color:#3a4845}
+.dm-add{width:36px;height:36px;border-radius:10px;background:#e0ecea;color:#022128;display:flex;align-items:center;justify-content:center;flex:none;transition:background .2s var(--ease)}
+.dm-add .ti{display:none;font-size:18px}
+.dm-ex.on{background:#edfffa}
+.dm-ex.on .dm-add{background:#7cd3bb}
+.dm-ex.on .dm-add img{display:none}
+.dm-ex.on .dm-add .ti{display:block}
+.dm-wk{padding:20px;display:flex;flex-direction:column}
+.dm-wk small,.dm-tot small{font-size:11px;font-weight:500;color:#6b7a77;text-transform:uppercase}
+.dm-wk-h{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.dm-wk-h .t{display:flex;flex-direction:column;gap:4px;white-space:nowrap}
+.dm-wk-h b{font-size:20px;line-height:1.2;letter-spacing:-.2px}
+.dm-cols,.dm-row{display:grid;grid-template-columns:minmax(0,1fr) 48px 76px 64px;gap:8px;align-items:center}
+.dm-cols{margin-top:20px;padding-bottom:8px;border-bottom:1px solid rgba(2,33,40,.08);font-size:11px;font-weight:500;color:#6b7a77;text-transform:uppercase}
+.dm-cols span+span{text-align:center}
+.dm-rows{position:relative;min-height:232px}
+.dm-empty{position:absolute;left:0;right:0;top:12px;bottom:4px;border:1.5px dashed rgba(2,33,40,.16);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#6b7a77;transition:opacity .25s var(--ease)}
+.dm-builder.tem .dm-empty{opacity:0}
+.dm-row{height:0;opacity:0;overflow:hidden;transform:translateY(-6px);transition:height .35s var(--ease),opacity .3s var(--ease),transform .35s var(--ease)}
+.dm-row.on{height:58px;opacity:1;transform:none}
+.dm-row+.dm-row{box-shadow:inset 0 1px 0 rgba(2,33,40,.08)}
+.dm-row .n{display:flex;align-items:center;gap:10px;min-width:0;font-weight:500;white-space:nowrap}
+.dm-row .n i{width:24px;height:24px;border-radius:8px;background:#e3f6f0;color:#2f8f74;font-size:12px;font-style:normal;display:flex;align-items:center;justify-content:center;flex:none}
+.dm-row .f{height:34px;border-radius:10px;background:#f4f8f7;font-size:13px;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.dm-note{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.dm-field{min-height:88px;padding:12px 14px;border-radius:16px;background:#e0ecea;font-size:14px;line-height:1.5;transition:background .2s var(--ease),box-shadow .2s var(--ease)}
+.dm-field .ph{color:#6b7a77}
+.dm-field .caret{display:none;width:1.5px;height:17px;margin-left:1px;background:#022128;vertical-align:-3px}
+.dm-field.foco{background:#fff;box-shadow:inset 0 0 0 1.5px #7cd3bb}
+.dm-field.foco .ph{display:none}
+.dm-field.foco .caret{display:inline-block;animation:dm-pisca 1s steps(1) infinite}
+.dm-who{padding:20px;display:flex;flex-direction:column;gap:16px}
+.dm-who-h{display:flex;align-items:center;gap:12px}
+.dm-who-h .dk-av{margin-top:0}
+.dm-who-h .t{display:flex;flex-direction:column;min-width:0;white-space:nowrap}
+.dm-who-h b{font-size:14px;font-weight:500}
+.dm-who-h small{font-size:13px;color:#3a4845}
+.dm-tot{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dm-tot span{padding:10px 12px;border-radius:10px;background:#f4f8f7;display:flex;flex-direction:column}
+.dm-tot b{font-size:20px;line-height:1.2}
+/* celular: notificação, toque e tela do treino */
+[data-demo] .phone-home{transform-origin:100% 100%;transition:transform .6s var(--ease)}
+[data-demo] .phone-home.dm-foco{transform:scale(1.04)}
+.phone-home.dm-buzz .shell{animation:dm-buzz .5s linear}
+@keyframes dm-buzz{0%,100%{transform:none}15%{transform:translateX(-3px) rotate(-.6deg)}30%{transform:translateX(3px) rotate(.6deg)}45%{transform:translateX(-2px) rotate(-.4deg)}60%{transform:translateX(2px) rotate(.4deg)}80%{transform:translateX(-1px)}}
+@media (max-width:760px){[data-demo] .phone-home.dm-foco{transform:none}}
+.ios-push{position:absolute;left:10px;top:56px;z-index:3;width:420px;padding:14px 16px 14px 14px;border-radius:26px;background:rgba(255,255,255,.97);box-shadow:0 14px 34px rgba(2,33,40,.24);display:flex;align-items:center;gap:12px;opacity:0;transform:translateY(-200px);transition:transform .6s cubic-bezier(.2,.9,.25,1.08),opacity .25s var(--ease)}
+.ios-push.on{opacity:1;transform:none}
+.ios-push.on.dn{transform:scale(.965);transition-duration:.15s}
+.ios-push img{width:44px;height:44px;border-radius:11px;flex:none}
+.ios-push .t{flex:1;min-width:0;display:flex;flex-direction:column;font-size:14px;line-height:19px;white-space:nowrap}
+.ios-push .l{display:flex;justify-content:space-between;font-size:13px;color:#3a4845}
+.ios-push .l b{font-weight:500}
+.ios-push .t>b{font-size:15px;font-weight:600;line-height:21px;overflow:hidden;text-overflow:ellipsis}
+.ios-push .t>span:last-child{color:#3a4845;overflow:hidden;text-overflow:ellipsis}
+.dm-tap{position:absolute;left:240px;top:100px;z-index:4;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(2,33,40,.2);box-shadow:inset 0 0 0 2px rgba(255,255,255,.75);opacity:0;transform:scale(1.5);transition:opacity .25s var(--ease),transform .25s var(--ease)}
+.dm-tap.on{opacity:1;transform:none}
+.dm-tap.on.dn{transform:scale(.78)}
+.ios-view{position:absolute;left:0;top:62px;z-index:1;width:440px;height:780px;overflow:hidden;background:#f4f8f7;opacity:0;visibility:hidden;transform:translateY(28px);transition:opacity .35s var(--ease),transform .5s var(--ease),visibility 0s .5s}
+.ios.dm-open .ios-view{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.ios-view .ios-col{gap:16px;height:100%}
+.ios-hd small.novo{color:#2f8f74;letter-spacing:.04em}
+.ios-nota{padding:16px;border-radius:22px;background:#022128;display:flex;flex-direction:column;gap:12px}
+.ios-nota .q{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.ios-nota .q>span:last-child{display:flex;flex-direction:column}
+.ios-nota .ios-av{width:36px;height:36px;background:#7cd3bb;color:#022128;font-size:12px}
+.ios-nota b{font-size:14px;font-weight:500;line-height:20px;color:#fff}
+.ios-nota small{font-size:12px;line-height:17px;color:#7fb3c2}
+.ios-nota p{font-size:15px;line-height:22px;color:#fff}
+.ios-exs{display:flex;flex-direction:column;gap:8px}
+.ios-exs>small{font-size:11px;font-weight:500;line-height:15px;color:#3a4845}
+.ios-ex{display:flex;align-items:center;gap:12px;padding:10px 14px 10px 10px;border:1px solid rgba(2,33,40,.12);border-radius:18px;background:#fff;opacity:0;transform:translateY(12px);transition:opacity .4s var(--ease),transform .5s var(--ease)}
+.ios.dm-open .ios-ex{opacity:1;transform:none;transition-delay:calc(.2s + var(--i,0) * .07s)}
+.ios-ex .ios-art{width:48px;height:48px;border-radius:14px;color:#2f8f74;font-size:18px}
+.ios-ex .t{flex:1;min-width:0;display:flex;flex-direction:column;white-space:nowrap}
+.ios-ex .t b{font-size:15px;font-weight:500;line-height:21px}
+.ios-ex .t span{font-size:13px;line-height:18px;color:#3a4845}
+.ios-ex>.ti{font-size:18px;color:#6b7a77}
+.ios-view .ios-btn{margin-top:auto}
+
 /* ---- páginas de funcionalidades: as mesmas telas do Figma dentro das molduras dos heros ----
    Painel: <div class="ux ux-fit mk" style="--w:1440;--h:1000"><div class="ux-desk mk"> barra + .dk </div></div>
    (o site.js escala pela --w; --h = altura da janela, com a barra de 52px).

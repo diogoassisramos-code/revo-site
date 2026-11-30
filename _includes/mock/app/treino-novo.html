@@ -1,0 +1,24 @@
+{%- comment -%}
+  App do aluno na demonstração animada da home: a notificação do treino novo e a tela do treino que abre ao tocar nela.
+  Entra dentro de .ios, depois da tela Hoje. Montada com os componentes do app do Figma (.ios-*).
+  Textos em _data/demo.yml; roteiro no assets/site.js.
+{%- endcomment -%}
+{%- assign d = site.data.demo -%}
+{%- assign escolhidos = d.exercicios | where_exp: "e", "e.add" | sort: "add" -%}
+{%- assign series = 0 -%}
+{%- for e in escolhidos -%}{%- assign series = series | plus: e.series -%}{%- endfor -%}
+<div class="ios-view" data-dm="view">
+<div class="ios-col">
+<div class="ios-hd"><span class="tx"><small class="novo">TREINO NOVO</small><b>{{ d.treino }}</b></span><span class="ios-av">{{ d.aluno.iniciais }}</span></div>
+<div class="ios-nota"><span class="q"><span class="ios-av">{{ d.consultor_iniciais }}</span><span><b>{{ d.consultor }}</b><small>Instruções do treino</small></span></span><p>{{ d.nota }}</p></div>
+<div class="ios-exs">
+<small>{{ escolhidos.size }} EXERCÍCIOS · {{ series }} SÉRIES</small>
+{%- for e in escolhidos %}
+<div class="ios-ex" style="--i:{{ forloop.index0 }}"><span class="ios-art"><i class="ti ti-player-play-filled"></i></span><span class="t"><b>{{ e.nome }}</b><span>{{ e.series }} séries · {{ e.reps }} reps · {{ e.descanso }}</span></span><i class="ti ti-chevron-right"></i></div>
+{%- endfor %}
+</div>
+<span class="ios-btn pri">Começar treino</span>
+</div>
+</div>
+<div class="ios-push" data-dm="push"><img src="/assets/revo-icon.svg" width="44" height="44" alt="" loading="lazy"><span class="t"><span class="l"><b>Revo</b><small>agora</small></span><b>{{ d.push_titulo }}</b><span>{{ d.push_texto }}</span></span></div>
+<i class="dm-tap" data-dm="tap"></i>

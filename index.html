@@ -83,23 +83,29 @@
     </div>
     <div class="dash-wrap reveal" data-d="1">
       <!-- Mockups do Figma "Revo - Screen", página "MOCKUPS - SITE": painel "05 · Resumo" e app "Hoje · home · iOS".
-           Estilos em assets/site.css (.dk-* e .ios-*); ícones exportados do Figma em assets/mockups/. -->
-      <div class="dash-stage" data-fit="1440">
-<div class="dash" role="img" aria-label="Painel do consultor no Revo, tela Resumo: alunos ativos, faturamento, saldo disponível, pendências do dia e lista de alunos">
+           Estilos em assets/site.css (.dk-* e .ios-*); ícones exportados do Figma em assets/mockups/.
+           [data-demo] liga a demonstração animada: o cursor abre o primeiro aluno, monta o treino, escreve a instrução e envia;
+           o celular recebe a notificação e abre o treino. Textos em _data/demo.yml, roteiro no assets/site.js, estilos .dm-* no site.css. -->
+      {%- assign demo = site.data.demo %}
+      <div class="dash-stage" data-fit="1440" data-demo>
+<div class="dash" role="img" aria-label="Painel do consultor no Revo: da tela Resumo, o consultor abre uma aluna, monta um treino com exercícios da biblioteca, escreve uma instrução e envia para o app dela">
 {% include mock/painel/chrome.html url="app.revo.app/resumo" %}
 <div class="dk">
 {% include mock/painel/side.html on="resumo" %}
 <div class="dk-main">
 {% include mock/painel/top.html %}
 {% include mock/painel/resumo.html %}
+{% include mock/painel/treino-novo.html %}
 </div>
 </div>
+<span class="dm-cur" data-dm="cur" data-url="app.revo.app/alunos/{{ demo.aluno.slug }}/treino"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M5 3.5v20.2l5.4-4.9 3.5 8 3.5-1.5-3.5-7.9h7.4z" fill="#022128" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
 </div>
 <div class="phone-home">
 <div class="shell">
 <div class="ios-scr" data-fit="440">
-<div class="ios" role="img" aria-label="App do aluno no Revo, tela Hoje: treino do dia, peso atual, aderência e check-in semanal">
-{% include mock/app/hoje.html %}
+<div class="ios" role="img" aria-label="App do aluno no Revo: a tela Hoje recebe a notificação do treino novo e abre o treino enviado pelo consultor">
+{% include mock/app/hoje.html nome=demo.aluno.primeiro iniciais=demo.aluno.iniciais %}
+{% include mock/app/treino-novo.html %}
 </div>
 </div>
 </div>

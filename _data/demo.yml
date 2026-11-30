@@ -1,0 +1,38 @@
+# Demonstração animada da home (seção "Pro consultor"):
+# o consultor abre um aluno, monta o treino, escreve a instrução e envia;
+# o app do aluno recebe a notificação e abre o treino.
+# Os textos daqui aparecem no painel e no celular. Tempos e roteiro: assets/site.js (bloco "demonstração animada").
+
+# Aluno que recebe o treino. Tem que ser o primeiro da lista "Alunos" do Resumo
+# (_includes/mock/painel/resumo.html), que é a linha em que o cursor clica.
+aluno:
+  nome: Ana Paula Souza
+  primeiro: Ana
+  iniciais: AS
+  slug: ana-paula-souza
+  objetivo: Hipertrofia
+
+consultor: Rafael Mendes
+consultor_iniciais: RM
+
+treino: "Treino B · Inferiores"
+
+# Instrução que o consultor digita no painel e que aparece no treino do aluno. Curta: ela é digitada letra a letra.
+nota: "Aqueça 5 min antes e descanse 90s entre as séries."
+
+# Notificação que chega no celular
+push_titulo: "Rafael Mendes enviou um treino novo"
+push_texto: "Treino B · Inferiores já está no seu app."
+
+# Biblioteca de exercícios do painel, na ordem em que aparece.
+# Os que têm "add" entram no treino, na ordem do número (1, 2, 3...), e são os que aparecem no celular.
+exercicios:
+  - { nome: "Agachamento livre", grupo: "Quadríceps e glúteos", series: 4, reps: "8 a 10", descanso: "90s", add: 1 }
+  - { nome: "Leg press 45°", grupo: "Quadríceps", series: 4, reps: "10 a 12", descanso: "90s", add: 2 }
+  - { nome: "Cadeira extensora", grupo: "Quadríceps", series: 3, reps: "12", descanso: "60s" }
+  - { nome: "Stiff com barra", grupo: "Posterior de coxa", series: 3, reps: "10", descanso: "90s", add: 3 }
+  - { nome: "Afundo búlgaro", grupo: "Glúteos", series: 3, reps: "10", descanso: "60s" }
+  - { nome: "Panturrilha em pé", grupo: "Panturrilha", series: 3, reps: "15", descanso: "45s", add: 4 }
+  - { nome: "Mesa flexora", grupo: "Posterior de coxa", series: 3, reps: "12", descanso: "60s" }
+  - { nome: "Elevação pélvica", grupo: "Glúteos", series: 4, reps: "10", descanso: "90s" }
+  - { nome: "Cadeira abdutora", grupo: "Glúteos", series: 3, reps: "15", descanso: "45s" }

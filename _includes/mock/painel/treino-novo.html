@@ -1,0 +1,42 @@
+{%- comment -%}
+  Montagem de treino no painel, usada na demonstração animada da home (fica por cima do Resumo, escondida até o cursor abrir o aluno).
+  Montada com os componentes do painel do Figma (.dk-*); o que é só desta tela usa .dm-*.
+  Textos em _data/demo.yml. Os atributos data-dm* são os pontos em que o roteiro (assets/site.js) clica e escreve.
+{%- endcomment -%}
+{%- assign d = site.data.demo -%}
+{%- assign escolhidos = d.exercicios | where_exp: "e", "e.add" | sort: "add" -%}
+<div class="dk-content dm-builder" data-dm="builder">
+<div class="dk-head">
+<div class="dk-head-t"><span class="dk-eb">Alunos · {{ d.aluno.nome }}</span><span class="dk-h1">Novo treino</span></div>
+<div class="dm-acts"><span class="dk-btn ghost">Salvar como modelo</span><span class="dk-btn pri dm-send" data-dm="send"><i class="ti ti-send"></i><i class="ti ti-check"></i><span class="a">Enviar para o aluno</span><span class="b">Treino enviado</span></span></div>
+</div>
+<div class="dm-grid">
+<div class="dk-card dm-lib">
+<div class="dk-card-h"><span>Biblioteca</span></div>
+<div class="dm-lib-b">
+<span class="dk-input"><img src="/assets/mockups/painel/search-outline.svg" width="18" height="18" alt="" loading="lazy"><span class="ph">Buscar exercício</span></span>
+<div class="dk-chips"><span>Todos</span><span>Superiores</span><span class="on">Inferiores</span><span>Core</span></div>
+</div>
+<div class="dm-exs">
+{%- for e in d.exercicios %}
+<div class="dm-ex"{% if e.add %} data-dm-lib="{{ e.add }}"{% endif %}><span class="fi-pic"><img src="/assets/mockups/painel/ficha/barbell-outline.svg" width="21" height="21" alt="" loading="lazy"></span><span class="t"><b>{{ e.nome }}</b><small>{{ e.grupo }}</small></span><span class="dm-add"><img src="/assets/mockups/painel/add-outline.svg" width="18" height="18" alt="" loading="lazy"><i class="ti ti-check"></i></span></div>
+{%- endfor %}
+</div>
+</div>
+<div class="dk-card dm-wk">
+<div class="dm-wk-h"><span class="t"><small>Nome do treino</small><b>{{ d.treino }}</b></span><span class="dk-badge" data-dm="badge">0 exercícios</span></div>
+<div class="dm-cols"><span>Exercício</span><span>Séries</span><span>Reps</span><span>Descanso</span></div>
+<div class="dm-rows">
+<span class="dm-empty">Adicione exercícios da biblioteca</span>
+{%- for e in escolhidos %}
+<div class="dm-row" data-dm-row="{{ e.add }}" data-s="{{ e.series }}"><span class="n"><i>{{ forloop.index }}</i>{{ e.nome }}</span><span class="f">{{ e.series }}</span><span class="f">{{ e.reps }}</span><span class="f">{{ e.descanso }}</span></div>
+{%- endfor %}
+</div>
+<div class="dm-note"><small>Instruções para o aluno</small><div class="dm-field" data-dm="nota" data-text="{{ d.nota | escape }}"><span class="ph">Escreva uma orientação para este treino</span><span class="tx"></span><i class="caret"></i></div></div>
+</div>
+<div class="dk-card dm-who">
+<div class="dm-who-h"><span class="dk-av">{{ d.aluno.iniciais }}</span><span class="t"><b>{{ d.aluno.nome }}</b><small>{{ d.aluno.objetivo }}</small></span></div>
+<div class="dm-tot"><span><b data-dm="ne">0</b><small>exercícios</small></span><span><b data-dm="ns">0</b><small>séries</small></span></div>
+</div>
+</div>
+</div>

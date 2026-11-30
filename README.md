@@ -22,6 +22,17 @@ Os mockups do painel e do app são as telas reais do Figma "Revo - Screen", refe
 - **Ícones, logo e ilustrações**: exportados do Figma para `assets/mockups/painel/` e `assets/mockups/app/` (um subdiretório por tela).
 - **Imagens do menu** (360×216, mostradas em 120×72): no "Para você", `assets/tela-alunos-menu.jpg` e `assets/tela-cobranca-menu.jpg` são recortes dos mockups `alunos` e `cobranca`; no "Para o aluno", `assets/foto-app-menu.jpg` é um recorte da `foto-app.jpg`. Mudou o mockup, refaça o recorte no mesmo tamanho.
 
+## Demonstração animada (home, seção "Pro consultor")
+
+O painel e o celular da home contam uma história em loop (uns 22 s): o cursor abre a primeira aluna do Resumo, monta um treino com exercícios da biblioteca, escreve a instrução e envia; o celular recebe a notificação e o toque abre o treino.
+
+- **Textos** (aluna, nome do treino, exercícios, instrução, notificação): `_data/demo.yml`. A aluna tem que ser a primeira da lista "Alunos" do Resumo, que é a linha em que o cursor clica; o nome dela também vai para o "Olá" do celular da home.
+- **Telas**: `_includes/mock/painel/treino-novo.html` (montagem de treino) e `_includes/mock/app/treino-novo.html` (notificação e treino no app), montadas com os componentes do painel e do app (`.dk-*` e `.ios-*`).
+- **Roteiro e ritmo**: bloco "demonstração animada" do `assets/site.js`. Cada passo faz uma coisa e devolve quantos ms esperar até o próximo; para acelerar ou segurar um trecho, mude esses números. Os estados visuais são as classes `.dm-*` do `assets/site.css`.
+- **Celular (até 760px)**: o painel não aparece, então roda só a parte do app (notificação, toque, treino).
+- **Quando roda**: só com a seção na tela; saiu da tela, volta ao começo. Com "reduzir movimento" ligado no sistema (ou sem JS), fica a tela parada de antes (Resumo + Hoje).
+- **Desligar**: tire o `data-demo` da `.dash-stage` no `index.html`.
+
 ## Lançamento (contador e popup de inscrição na home)
 
 O hero da home mostra um contador até o lançamento e o botão "Inscrever no lançamento", que abre um popup com nome, principal rede social, e-mail, WhatsApp e nº de alunos/clientes. O popup também abre direto pelo link `revofit.app/#lancamento` (bio, anúncio, WhatsApp).

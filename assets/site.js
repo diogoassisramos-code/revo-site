@@ -108,6 +108,144 @@
     window.addEventListener('resize', dfit);
   }
 
+  // demonstração animada da home (.dash-stage[data-demo], seção "Pro consultor")
+  // Roteiro: Resumo > abre o primeiro aluno > monta o treino > escreve a instrução > envia;
+  // o celular recebe a notificação e o toque abre o treino. Com o painel escondido (celular), roda só a parte do app.
+  // Cada passo faz uma coisa e devolve quantos ms esperar até o próximo: para mudar o ritmo, mude esses números.
+  // Textos em _data/demo.yml; estados (.dm-*) no site.css. Só roda com a seção na tela, e não roda com
+  // "reduzir movimento" (fica a tela parada).
+  var demo = document.querySelector('[data-demo]');
+  if (demo && 'IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var dash = demo.querySelector('.dash'), tela = demo.querySelector('.ios'), fone = demo.querySelector('.phone-home');
+    var dm = function (k) { return demo.querySelector('[data-dm="' + k + '"]'); };
+    var cur = dm('cur'), builder = dm('builder'), nota = dm('nota'), envia = dm('send'), push = dm('push'), toque = dm('tap');
+    var linha = dash.querySelector('.dk-list .dk-row'), url = dash.querySelector('.dash-bar .url'), url0 = url.lastChild.nodeValue;
+    var menu = dash.querySelectorAll('.dk-nav .dk-item'), abas = tela.querySelectorAll('.ios-tab > span');
+    var escolhidos = builder.querySelectorAll('[data-dm-row]');
+    var vez = 0, rodando = false, naTela = false;
+
+    // item ativo do menu lateral ou da barra de abas (o ícone ativo é o arquivo -on.svg)
+    var ativa = function (itens, i) {
+      for (var k = 0; k < itens.length; k++) {
+        var img = itens[k].querySelector('img'), src = img.getAttribute('src').replace(/(-on)?\.svg$/, k === i ? '-on.svg' : '.svg');
+        itens[k].classList.toggle('on', k === i);
+        if (img.getAttribute('src') !== src) img.setAttribute('src', src);
+      }
+    };
+    [menu[1], abas[1]].forEach(function (el) { new Image().src = el.querySelector('img').getAttribute('src').replace('.svg', '-on.svg'); });
+
+    // leva o cursor até um ponto do elemento (ax e ay de 0 a 1), em px do desenho de 1440
+    var vai = function (el, ax, ay, ms) {
+      var d = dash.getBoundingClientRect(), r = el.getBoundingClientRect(), s = d.width / 1440;
+      cur.style.setProperty('--t', ms + 'ms');
+      cur.style.setProperty('--x', ((r.left - d.left + r.width * ax) / s).toFixed(1) + 'px');
+      cur.style.setProperty('--y', ((r.top - d.top + r.height * ay) / s).toFixed(1) + 'px');
+      return ms + 60;
+    };
+    var clica = function () {
+      cur.classList.remove('rp'); void cur.offsetWidth; cur.classList.add('dn', 'rp');
+      setTimeout(function () { cur.classList.remove('dn'); }, 150);
+    };
+    // totais do treino conforme os exercícios entram
+    var conta = function () {
+      var on = builder.querySelectorAll('.dm-row.on'), series = 0;
+      for (var k = 0; k < on.length; k++) series += +on[k].getAttribute('data-s');
+      dm('ne').textContent = on.length; dm('ns').textContent = series;
+      dm('badge').textContent = on.length + (on.length === 1 ? ' exercício' : ' exercícios');
+      builder.classList.toggle('tem', on.length > 0);
+    };
+    // escreve a instrução letra a letra
+    var digita = function (id) {
+      var txt = nota.getAttribute('data-text'), out = nota.querySelector('.tx'), t = 0;
+      for (var n = 1; n <= txt.length; n++) {
+        t += 24 + (n * 37) % 26 + (txt.charAt(n - 1) === ' ' ? 24 : 0);
+        (function (n, t) { setTimeout(function () { if (id === vez) out.textContent = txt.slice(0, n); }, t); })(n, t);
+      }
+      return t + 500;
+    };
+    // volta as telas ao começo (Resumo e Hoje)...
+    var volta = function () {
+      demo.removeAttribute('data-dm-view'); ativa(menu, 0); url.lastChild.nodeValue = url0;
+      tela.classList.remove('dm-open'); ativa(abas, 0);
+      fone.classList.remove('dm-foco', 'dm-buzz'); push.classList.remove('on', 'dn'); toque.classList.remove('on', 'dn');
+      cur.classList.remove('on'); linha.classList.remove('dm-hov');
+    };
+    // ...e desmonta o treino com a tela já escondida, para não aparecer desmontando
+    var limpa = function () {
+      var on = builder.querySelectorAll('.dm-ex.on, .dm-row.on');
+      for (var k = 0; k < on.length; k++) on[k].classList.remove('on');
+      nota.classList.remove('foco'); nota.querySelector('.tx').textContent = ''; envia.classList.remove('ok', 'dn');
+      cur.style.setProperty('--t', '0s'); cur.style.removeProperty('--x'); cur.style.removeProperty('--y');
+      conta();
+    };
+
+    var roteiro = function (id) {
+      var p = [], soApp = getComputedStyle(dash).display === 'none';
+      p.push(function () { return soApp ? 1800 : 1400; });
+      if (!soApp) {
+        // painel: abre o aluno
+        p.push(function () { cur.classList.add('on'); return vai(linha, .6, .5, 950); });
+        p.push(function () { linha.classList.add('dm-hov'); return 380; });
+        p.push(function () { clica(); return 240; });
+        p.push(function () {
+          demo.setAttribute('data-dm-view', 'treino'); ativa(menu, 1); url.lastChild.nodeValue = cur.getAttribute('data-url');
+          linha.classList.remove('dm-hov');
+          return 1000;
+        });
+        // escolhe os exercícios na biblioteca
+        Array.prototype.forEach.call(escolhidos, function (row, k) {
+          var ex = builder.querySelector('[data-dm-lib="' + row.getAttribute('data-dm-row') + '"]');
+          p.push(function () { return vai(ex.querySelector('.dm-add'), .5, .5, k ? 480 : 700); });
+          p.push(function () { clica(); ex.classList.add('on'); row.classList.add('on'); conta(); return 340; });
+        });
+        // escreve a instrução e envia
+        p.push(function () { return vai(nota, .1, .45, 700); });
+        p.push(function () { clica(); nota.classList.add('foco'); return 320; });
+        p.push(function () { return digita(id); });
+        p.push(function () { return vai(envia, .5, .55, 800); });
+        p.push(function () { clica(); envia.classList.add('dn'); return 170; });
+        p.push(function () { envia.classList.remove('dn'); envia.classList.add('ok'); return 650; });
+        p.push(function () { cur.classList.remove('on'); return 150; });
+      }
+      // celular: chega a notificação, o toque abre o treino
+      p.push(function () { push.classList.add('on'); fone.classList.add('dm-foco', 'dm-buzz'); return 1900; });
+      p.push(function () { toque.classList.add('on'); return 420; });
+      p.push(function () { toque.classList.add('dn'); push.classList.add('dn'); return 200; });
+      p.push(function () {
+        toque.classList.remove('on', 'dn'); push.classList.remove('on', 'dn');
+        tela.classList.add('dm-open'); ativa(abas, 1);
+        return 4600;
+      });
+      // recomeça
+      p.push(function () { volta(); return 650; });
+      p.push(function () { limpa(); return 500; });
+      return p;
+    };
+    var toca = function () {
+      if (rodando) return;
+      rodando = true;
+      var id = ++vez, passos = roteiro(id), i = 0;
+      var prox = function () {
+        if (id !== vez) return;
+        if (i === passos.length) { passos = roteiro(id); i = 0; }
+        setTimeout(prox, passos[i++]());
+      };
+      prox();
+    };
+    var para = function () {
+      if (!rodando) return;
+      rodando = false; vez++;
+      volta(); limpa();
+    };
+    // começa com a seção bem à mostra e para (voltando ao começo) quando ela sai da tela ou a aba fica em segundo plano
+    new IntersectionObserver(function (es) {
+      var e = es[es.length - 1];
+      naTela = e.intersectionRatio >= .5 || e.intersectionRect.height >= window.innerHeight * .6;
+      if (naTela) toca(); else if (!e.isIntersecting) para();
+    }, { threshold: [0, .25, .5, .75] }).observe(demo);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) para(); else if (naTela) toca(); });
+  }
+
   // formulários (lista de espera, implantação, sugestão de integração)
   // Com form_action no _config.yml, o envio vai para lá. Sem ele, abre o e-mail já preenchido.
   document.querySelectorAll('form[data-lead]').forEach(function (f) {

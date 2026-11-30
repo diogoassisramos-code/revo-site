@@ -1,11 +1,12 @@
 {%- comment -%}
   Tela "Hoje · home · iOS" do app (conteúdo de .ios), usada na home e nas páginas de funcionalidades.
   marca: troca o "REVO" do topo (mockup de Marca própria).
+  nome e iniciais: aluno do celular (a home usa o aluno da demonstração animada, de _data/demo.yml).
 {%- endcomment -%}
 {% include mock/app/status.html %}
 <div class="ios-body">
 <div class="ios-col">
-<div class="ios-hd"><span class="tx"><small>{{ include.marca | default: "REVO" }}</small><b>Olá, Thiago</b></span><span class="ios-av">VI</span></div>
+<div class="ios-hd"><span class="tx"><small>{{ include.marca | default: "REVO" }}</small><b>Olá, {{ include.nome | default: "Thiago" }}</b></span><span class="ios-av">{{ include.iniciais | default: "VI" }}</span></div>
 <div class="ios-feat">
 <div class="k">SEU TREINO<span class="ios-ic"><img src="/assets/mockups/app/chevron-forward.svg" style="top:29.75%;left:31.32%" alt="" loading="lazy"></span></div>
 <div class="row"><span class="txt"><b>Treino A — Superiores</b><span>5 exercícios · 17 séries</span></span><span class="ios-art"><img src="/assets/mockups/app/anatomy-upper-front.svg" alt="" loading="lazy"></span></div>
