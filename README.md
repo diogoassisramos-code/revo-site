@@ -27,13 +27,13 @@ Os mockups do painel e do app são as telas reais do Figma "Revo - Screen", refe
 O hero da home mostra um contador até o lançamento e o botão "Inscrever no lançamento", que abre um popup com nome, principal rede social, e-mail, WhatsApp e nº de alunos/clientes. O popup também abre direto pelo link `revofit.app/#lancamento` (bio, anúncio, WhatsApp).
 
 - **Tudo no `_config.yml`, bloco `lancamento:`**: data e hora (`data`), texto da data (`quando`), nome na agenda (`titulo`) e `ativo` (`false` tira contador e popup e volta o hero ao normal).
-- **Planilha**: as inscrições vão para a planilha "Leads pré lista" (aba Página1) por um Apps Script. O código e o passo a passo estão em `.github/scripts/lancamento-planilha.gs`: cole na planilha (Extensões > Apps Script), implante como App da Web e coloque a URL (termina em `/exec`) em `planilha_url` no `_config.yml`. Cada linha leva data, os 5 campos, UTMs da visita e a página. A mensagem de sucesso só aparece quando o Apps Script confirma que gravou a linha; sem a URL ou com falha, o popup mostra erro e pede para tentar de novo.
+- **Planilha**: as inscrições vão para a planilha "Leads pré lista" (aba Página1) pelo webhook do Make em `planilha_url` no `_config.yml` (cenário "Revo · Leads do site → Google Sheets"). Cada linha leva data, os 5 campos, UTMs da visita e a página. A mensagem de sucesso só aparece quando o Make confirma que gravou a linha (`{"ok":true}`); sem a URL ou com falha, o popup mostra erro e pede para tentar de novo.
 - **GTM**: abrir o popup dispara `popup_lancamento`; enviar dispara `lead_form` com `form_id: lancamento`.
 - **Arquivos**: `_includes/lancamento/contador.html` e `popup.html`; estilos e comportamento no `assets/site.css` e `assets/site.js` (blocos "lançamento").
 
 ## Ebook (`/ebook/`)
 
-LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para anúncio e bio. O formulário (nome, e-mail, WhatsApp, tipo da operação) grava na planilha **[LEADS] - EBOOK** pelo mesmo código de Apps Script, implantado com a URL em `ebook_planilha_url` (os IDs das duas planilhas ficam no topo do script). O botão "Baixar o ebook (PDF)" só aparece quando o Apps Script confirma que gravou.
+LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para anúncio e bio. O formulário (nome, e-mail, WhatsApp, tipo da operação) grava na planilha **[LEADS] - EBOOK** pelo mesmo webhook do Make (`ebook_planilha_url`); o campo escondido `formulario=ebook` escolhe a planilha no cenário. O botão "Baixar o ebook (PDF)" só aparece quando o Make confirma que gravou.
 
 - PDF e capa: `assets/ebook/`. Ebook novo: troque o PDF (mesmo nome) e gere a capa de novo (`pdftoppm -f 1 -l 1 -jpeg -scale-to-x 720 -scale-to-y -1 arquivo.pdf capa`).
 - O `robots.txt` bloqueia `/assets/ebook/` para o PDF não aparecer no Google sem passar pelo formulário.

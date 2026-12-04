@@ -123,8 +123,8 @@ permalink: /ebook/
   </div>
 </main>
 <script>
-// Envio para a planilha "[LEADS] - EBOOK" pelo Apps Script em ebook_planilha_url no _config.yml.
-// O download do PDF (assets/ebook/) só é liberado quando o Apps Script confirma que gravou ({"ok":true}).
+// Envio para a planilha "[LEADS] - EBOOK" pelo webhook do Make em ebook_planilha_url no _config.yml.
+// O download do PDF (assets/ebook/) só é liberado quando o Make confirma que gravou ({"ok":true}).
 const ENDPOINT = {{ site.ebook_planilha_url | jsonify }};
 const PDF = '/assets/ebook/a-consultoria-online-que-fatura-todo-mes.pdf';
 const LANCAMENTO = {% if site.lancamento.ativo %}{{ site.lancamento.quando | jsonify }}{% else %}''{% endif %};

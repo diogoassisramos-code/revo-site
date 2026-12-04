@@ -1,7 +1,7 @@
 {%- comment -%}
   Popup de inscrição no lançamento. Abre pelos botões [data-lanc-open] e pelo link /#lancamento.
-  Envio: para planilha_url do _config.yml (Apps Script que grava na planilha "Leads pré lista").
-  A tela de sucesso só aparece quando o Apps Script confirma que gravou a linha ({"ok":true});
+  Envio: para planilha_url do _config.yml (webhook do Make que grava na planilha "Leads pré lista").
+  A tela de sucesso só aparece quando o Make confirma que gravou a linha ({"ok":true});
   sem a URL, sem resposta ou com erro, aparece a mensagem de erro. Inscrição confirmada dispara "lead_form" (form_id: lancamento) no dataLayer; abrir o popup dispara "popup_lancamento".
 {%- endcomment -%}
 {%- assign l = site.lancamento -%}

@@ -1,4 +1,5 @@
 /**
+ * OBSOLETO: os leads agora vão pelo webhook do Make (planilha_url / ebook_planilha_url no _config.yml). Mantido só como referência.
  * Revo: leads do site -> planilhas do Google.
  *
  * Grava uma linha por envio, na planilha do formulário (campo "formulario" enviado pelo site):

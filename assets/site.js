@@ -157,7 +157,7 @@
 
   // lançamento: popup de inscrição (<dialog id="lancamento">)
   // Abre pelos botões [data-lanc-open] e pelo link /#lancamento. Envia para a planilha (data-planilha,
-  // App da Web do Apps Script); sem ela, abre o e-mail do visitante com os dados.
+  // webhook do Make); sem ela, abre o e-mail do visitante com os dados.
   var dlg = document.getElementById('lancamento');
   if (dlg && typeof dlg.showModal === 'function') {
     var lf = dlg.querySelector('form'), wa = lf.querySelector('[name="whatsapp"]');
@@ -236,7 +236,7 @@
       var corpo = new URLSearchParams();
       Object.keys(campos).forEach(function (k) { corpo.append(k, campos[k]); });
       lf.classList.add('sending');
-      // O Apps Script responde {"ok":true} só depois de gravar a linha na planilha.
+      // O Make responde {"ok":true} só depois de gravar a linha na planilha.
       // Sucesso na tela só com essa confirmação; qualquer outra resposta, erro de rede ou demora vira erro.
       var ctrl = window.AbortController ? new AbortController() : null;
       var limite = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
