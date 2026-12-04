@@ -1,0 +1,193 @@
+{
+  "name": "Revo · Leads do site → Google Sheets",
+  "flow": [
+    {
+      "id": 1,
+      "module": "gateway:CustomWebHook",
+      "version": 1,
+      "parameters": {
+        "hook": null,
+        "maxResults": 1
+      },
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "name": "Formulários do site"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "mapper": null,
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 3,
+              "module": "google-sheets:addRow",
+              "version": 2,
+              "parameters": {
+                "__IMTCONN__": null
+              },
+              "mapper": {
+                "mode": "map",
+                "spreadsheetId": "1_frMQFrdRzTL8xLVTTXSyynDQcwFFg20jbvAd1oxuMk",
+                "sheetId": "Página1",
+                "tableFirstRow": "A1:Z1",
+                "values": {
+                  "0": "{{formatDate(now; \"DD/MM/YYYY HH:mm:ss\"; \"America/Sao_Paulo\")}}",
+                  "1": "{{1.nome}}",
+                  "2": "{{1.email}}",
+                  "3": "{{1.whatsapp}}",
+                  "4": "{{1.profissao}}",
+                  "5": "{{1.utm_source}}",
+                  "6": "{{1.utm_medium}}",
+                  "7": "{{1.utm_campaign}}",
+                  "8": "{{1.utm_content}}",
+                  "9": "{{1.utm_term}}",
+                  "10": "{{1.pagina}}"
+                },
+                "insertUnformatted": false,
+                "valueInputOption": "RAW",
+                "insertDataOption": "INSERT_ROWS"
+              },
+              "metadata": {
+                "designer": {
+                  "name": "[LEADS] - EBOOK"
+                }
+              },
+              "filter": {
+                "name": "Ebook",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{1.formulario}}",
+                      "o": "text:equal",
+                      "b": "ebook"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "id": 4,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": 200,
+                "body": "{\"ok\":true}",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  }
+                ]
+              },
+              "metadata": {
+                "designer": {
+                  "name": "Responde ok ao site"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "flow": [
+            {
+              "id": 5,
+              "module": "google-sheets:addRow",
+              "version": 2,
+              "parameters": {
+                "__IMTCONN__": null
+              },
+              "mapper": {
+                "mode": "map",
+                "spreadsheetId": "1If_zPbfl0csS2lXn4fpEYwKoFosAb7GPKqNxj6sLicI",
+                "sheetId": "Página1",
+                "tableFirstRow": "A1:Z1",
+                "values": {
+                  "0": "{{formatDate(now; \"DD/MM/YYYY HH:mm:ss\"; \"America/Sao_Paulo\")}}",
+                  "1": "{{1.nome}}",
+                  "2": "{{1.rede_social}}",
+                  "3": "{{1.email}}",
+                  "4": "{{1.whatsapp}}",
+                  "5": "{{1.alunos}}",
+                  "6": "{{1.utm_source}}",
+                  "7": "{{1.utm_medium}}",
+                  "8": "{{1.utm_campaign}}",
+                  "9": "{{1.utm_content}}",
+                  "10": "{{1.utm_term}}",
+                  "11": "{{1.pagina}}"
+                },
+                "insertUnformatted": false,
+                "valueInputOption": "RAW",
+                "insertDataOption": "INSERT_ROWS"
+              },
+              "metadata": {
+                "designer": {
+                  "name": "Leads pré lista"
+                }
+              },
+              "filter": {
+                "name": "Pré lista",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{1.formulario}}",
+                      "o": "text:equal",
+                      "b": "lancamento"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "id": 6,
+              "module": "gateway:WebhookRespond",
+              "version": 1,
+              "parameters": {},
+              "mapper": {
+                "status": 200,
+                "body": "{\"ok\":true}",
+                "headers": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Access-Control-Allow-Origin",
+                    "value": "*"
+                  }
+                ]
+              },
+              "metadata": {
+                "designer": {
+                  "name": "Responde ok ao site"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "sequential": false,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false
+    }
+  }
+}

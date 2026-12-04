@@ -97,11 +97,11 @@ lancamento:
   titulo: "Lançamento Revo"            # nome do evento no botão "Adicionar à agenda"
   duracao_min: 60
 
-# Webhook do Make que grava os leads no Google Sheets (cenário "Revo · Leads do site → Google Sheets").
+# Webhook do Make (conta da Revo) que grava os leads no Google Sheets: cenário em .github/make/leads-site.blueprint.json.
 # O campo "formulario" de cada form decide a planilha: lancamento -> Leads pré lista, ebook -> [LEADS] - EBOOK.
 # O Make responde {"ok":true} só depois de gravar a linha. Vazio = nada é gravado e o formulário mostra erro.
-planilha_url: "https://hook.us2.make.com/y49e8kfxl8s8fc1omg4m4b8uj9l9efjg"        # pré lista (popup do hero) -> Leads pré lista
-ebook_planilha_url: "https://hook.us2.make.com/y49e8kfxl8s8fc1omg4m4b8uj9l9efjg"  # /ebook -> [LEADS] - EBOOK
+planilha_url: ""  # pré lista (popup do hero) -> Leads pré lista
+ebook_planilha_url: ""  # /ebook -> [LEADS] - EBOOK
 
 include:
   - .well-known
