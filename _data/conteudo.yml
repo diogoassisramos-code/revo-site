@@ -1,0 +1,44 @@
+# Conteúdo gratuito da home (seção "Conteúdo"): aulas e dicas do canal da Revo no YouTube.
+# Para trocar ou incluir um vídeo, copie o ID do link do vídeo: o que vem depois de "watch?v=" ou de "/shorts/".
+# A capa vem do próprio YouTube pelo ID. A primeira aula da lista é a que abre no player.
+# Shorts: a capa vertical é a "oardefault"; quando o short não tem uma, o site usa um quadro do vídeo ("oar2")
+# sozinho. Para fixar isso e evitar o pedido que falha, coloque "capa: oar2" no short.
+# O vídeo só carrega quando a pessoa clica (até lá aparece só a capa), e cada clique dispara o evento
+# "conteudo_play" no GTM (video_id e formato).
+canal: https://www.youtube.com/@revofitapp
+aulas:
+  - id: x4ESdQRmxtk
+    titulo: Como conseguir seus primeiros alunos
+    tema: Captação
+  - id: Ti-lWiU30lk
+    titulo: Quanto cobrar por consultoria online em 2027
+    tema: Preço
+  - id: _1jqd6vDA_A
+    titulo: Como criar um Instagram feito para vender
+    tema: Instagram
+  - id: POCZTTIQalg
+    titulo: Como criar conteúdo para nutricionistas, personais e consultoria online
+    tema: Conteúdo
+  - id: mW9CCRYNo1Y
+    titulo: "Mensal, trimestral ou semestral: qual plano vender na consultoria online"
+    tema: Planos
+  - id: 4FYSYGv5hX4
+    titulo: Como transformar contatos em clientes na consultoria online
+    tema: Vendas
+  - id: BSNW4-u7auE
+    titulo: Reels que geram alunos para consultoria online
+    tema: Reels
+shorts:
+  - id: AkBWr8aK9hY
+    titulo: O funil de conteúdo explicado em 20 segundos
+  - id: 67dWbDlvK1Q
+    titulo: O pior plano pra sua consultoria é o mensal
+  - id: lr6gb2EZfEw
+    titulo: Checklist do perfil que vende consultoria
+  - id: jGF8VHnjJCs
+    titulo: Pare de postar o que é creatina
+  - id: 4ETM8s2caVI
+    titulo: A prova social mais forte pra vender consultoria
+    capa: oar2   # este short não tem capa vertical própria no YouTube; usa um quadro do vídeo
+  - id: 2MZg6YWVSYs
+    titulo: Como montar o destaque Comece por aqui

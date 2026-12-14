@@ -1,0 +1,119 @@
+{%- comment -%}
+  Tela "Plano do aluno" do painel (Figma "Revo - Screen", página "Versão revisada pelo Fable",
+  "08 · Montagem do plano"): F03 · Plano · Treino e F06 · Plano · Revisar e enviar, no mesmo lugar.
+  Usada na animação da home (seção "Pro consultor"): o assets/site.js troca as classes e os textos
+  marcados com data-pl-*. Sem JavaScript (ou com movimento reduzido) fica o estado final da F03:
+  Treino A com 5 exercícios e o supino aberto, como no Figma.
+  Ícones exportados do Figma em assets/mockups/painel/plano/.
+{%- endcomment -%}
+{%- assign ic = "/assets/mockups/painel/plano/" -%}
+<div class="dk-content pl">
+<div class="pl-head">
+<div class="pl-head-t">
+<span class="dk-eb">Ana Paula Souza · Consultoria Online Mensal</span>
+<div class="pl-title"><span class="dk-h1">Plano do aluno</span><span class="pl-badge ok"><img src="{{ ic }}checkmark-circle-outline.svg" width="13" height="13" alt="" loading="lazy"><span data-pl-salvo>Rascunho salvo às 14:33</span></span></div>
+<span class="dk-sub">A Ana Paula continua vendo a versão enviada em 12 jun até você enviar de novo.</span>
+</div>
+<div class="pl-acts">
+<span class="pl-btn"><img src="{{ ic }}arrow-back-outline.svg" width="18" height="18" alt="" loading="lazy">Voltar para a ficha</span>
+<span class="pl-btn pri" data-pl-revisar><img src="{{ ic }}send-outline.svg" width="18" height="18" alt="" loading="lazy">Revisar e enviar</span>
+</div>
+</div>
+<div class="pl-etapas">
+<div class="pl-etapa on" data-etapa="treino"><span class="pl-mk"><i>1</i><img src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-et-tx"><b>Treino</b><small data-pl-total>2 treinos · 10 exercícios</small></span></div>
+<div class="pl-etapa done"><span class="pl-mk"><i>2</i><img src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-et-tx"><b>Dieta</b><small>1.873 de 1.900 kcal</small></span></div>
+<div class="pl-etapa done"><span class="pl-mk"><i>3</i><img src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-et-tx"><b>Protocolo</b><small>5 itens em 2 blocos</small></span></div>
+<div class="pl-etapa" data-etapa="revisar"><span class="pl-mk"><i>4</i><img src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-et-tx"><b>Revisar e enviar</b><small>2 avisos, nenhum erro</small></span></div>
+</div>
+<div class="pl-views">
+
+<!-- F03 · Plano · Treino -->
+<div class="pl-corpo" data-view="treino">
+<div class="pl-main">
+<div class="pl-abas">
+<div class="pl-seg"><span class="on">Treino A · Superiores<span class="pl-cont" data-pl-n>5</span></span><span>Treino B · Inferiores<span class="pl-cont">5</span></span></div>
+<span class="pl-btn sm"><img src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy">Novo treino</span>
+</div>
+<div class="pl-card">
+<div class="pl-chead"><span class="pl-tin">Treino A · Superiores</span><span class="pl-pill" data-pl-ntxt>5 exercícios</span><span class="pl-keb"><img src="{{ ic }}ellipsis-vertical-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div>
+<div class="pl-ex aberta" data-ex="supino">
+<div class="pl-ex-top"><img src="{{ ic }}reorder-two-outline.svg" width="18" height="18" alt="" loading="lazy"><span class="pl-num">1</span><span class="pl-exi"><b>Supino reto com barra</b><small>Peito</small></span><span class="pl-exp" data-pl-par>4 × 8-10 · 90 s</span><span class="pl-badge"><img src="{{ ic }}library-outline.svg" width="13" height="13" alt="" loading="lazy">Vídeo da biblioteca</span><span class="pl-chev" data-pl-chev><img class="f" src="{{ ic }}chevron-forward-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="d" src="{{ ic }}chevron-down-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-keb"><img src="{{ ic }}ellipsis-vertical-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div>
+<div class="pl-ex-det"><div><div class="pl-ex-in">
+<div class="pl-fields">
+<span class="pl-field"><span>Séries</span><span class="pl-input">4</span></span>
+<span class="pl-field"><span>Reps</span><span class="pl-input">8-10</span></span>
+<span class="pl-field"><span>Descanso (s)</span><span class="pl-input" data-pl-desc><span data-pl-desc-v>90</span></span></span>
+</div>
+<div class="pl-ex-acts"><span class="pl-btn sm"><img src="{{ ic }}list-outline.svg" width="16" height="16" alt="" loading="lazy">Detalhar séries (aquecimento, válidas…)</span><span class="pl-btn sm"><img src="{{ ic }}videocam-outline.svg" width="16" height="16" alt="" loading="lazy">Trocar vídeo</span></div>
+<span class="pl-field"><span>Observações / como executar</span><span class="pl-ta">Desça a barra controlado (2 s na excêntrica) até tocar levemente o peito. Cotovelos a 45° do tronco.</span></span>
+</div></div></div>
+</div>
+<div class="pl-ex" data-ex="crucifixo"><div class="pl-ex-top"><img src="{{ ic }}reorder-two-outline.svg" width="18" height="18" alt="" loading="lazy"><span class="pl-num">2</span><span class="pl-exi"><b>Crucifixo com halteres</b><small>Peito</small></span><span class="pl-exp">3 × 10-12 · 60 s</span><span class="pl-badge"><img src="{{ ic }}videocam-outline-sm.svg" width="13" height="13" alt="" loading="lazy">Seu vídeo</span><span class="pl-chev"><img class="f" src="{{ ic }}chevron-forward-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-keb"><img src="{{ ic }}ellipsis-vertical-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div></div>
+<div class="pl-exw" data-ex="puxada"><div><div class="pl-ex"><div class="pl-ex-top"><img src="{{ ic }}reorder-two-outline.svg" width="18" height="18" alt="" loading="lazy"><span class="pl-num">3</span><span class="pl-exi"><b>Puxada frontal</b><small>Costas</small></span><span class="pl-exp">4 × 10-12 · 75 s</span><span class="pl-badge"><img src="{{ ic }}videocam-outline-sm.svg" width="13" height="13" alt="" loading="lazy">Vídeo</span><span class="pl-chev"><img class="f" src="{{ ic }}chevron-forward-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-keb"><img src="{{ ic }}ellipsis-vertical-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div></div></div></div>
+<div class="pl-exw" data-ex="remada"><div><div class="pl-ex"><div class="pl-ex-top"><img src="{{ ic }}reorder-two-outline.svg" width="18" height="18" alt="" loading="lazy"><span class="pl-num">4</span><span class="pl-exi"><b>Remada curvada</b><small>Costas</small></span><span class="pl-exp">3 × 8-10 · 90 s</span><span class="pl-badge warn"><img src="{{ ic }}videocam-off-outline.svg" width="13" height="13" alt="" loading="lazy">Sem vídeo</span><span class="pl-chev"><img class="f" src="{{ ic }}chevron-forward-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-keb"><img src="{{ ic }}ellipsis-vertical-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div></div></div></div>
+<div class="pl-exw" data-ex="desenvolvimento"><div><div class="pl-ex"><div class="pl-ex-top"><img src="{{ ic }}reorder-two-outline.svg" width="18" height="18" alt="" loading="lazy"><span class="pl-num">5</span><span class="pl-exi"><b>Desenvolvimento militar</b><small>Ombros</small></span><span class="pl-exp">3 × 10-12 · 60 s</span><span class="pl-badge"><img src="{{ ic }}videocam-outline-sm.svg" width="13" height="13" alt="" loading="lazy">Vídeo</span><span class="pl-chev"><img class="f" src="{{ ic }}chevron-forward-outline.svg" width="16" height="16" alt="" loading="lazy"></span><span class="pl-keb"><img src="{{ ic }}ellipsis-vertical-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div></div></div></div>
+<div class="pl-cfoot"><span class="pl-btn sm"><img src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy">Adicionar da biblioteca</span><span class="pl-btn sm"><img src="{{ ic }}sparkles-outline.svg" width="16" height="16" alt="" loading="lazy">Criar exercício</span></div>
+</div>
+<div class="pl-rodape"><span class="pl-btn"><img src="{{ ic }}bookmark-outline.svg" width="18" height="18" alt="" loading="lazy">Salvar como modelo</span><span class="sp"></span><span class="pl-btn out">Continuar para a dieta<img src="{{ ic }}arrow-forward-outline.svg" width="18" height="18" alt="" loading="lazy"></span></div>
+</div>
+<div class="pl-lat">
+<div class="pl-card pl-lib">
+<div class="pl-lib-h"><span class="dk-eb">Biblioteca de exercícios</span><span class="pl-dest">Adicionando em<span class="pl-badge ok">Treino A · Superiores</span></span></div>
+<span class="pl-in"><img src="/assets/mockups/painel/search-outline.svg" width="18" height="18" alt="" loading="lazy">Buscar exercício…</span>
+<div class="pl-chips"><span class="on">Todos</span><span>Peito</span><span>Costas</span><span>Pernas</span><span>Ombros</span><span>Braços</span></div>
+<div class="pl-libres">
+<div class="pl-li add"><span class="pl-li-t"><b>Supino reto com barra</b><small>Peito</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li"><span class="pl-li-t"><b>Supino inclinado com halteres</b><small>Peito</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li add" data-lib="puxada"><span class="pl-li-t"><b>Puxada frontal</b><small>Costas</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li add" data-lib="remada"><span class="pl-li-t"><b>Remada curvada</b><small>Costas</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li add" data-lib="desenvolvimento"><span class="pl-li-t"><b>Desenvolvimento militar</b><small>Ombros</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li"><span class="pl-li-t"><b>Elevação lateral</b><small>Ombros</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li"><span class="pl-li-t"><b>Rosca direta</b><small>Bíceps</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+<div class="pl-li"><span class="pl-li-t"><b>Tríceps na polia</b><small>Tríceps</small></span><span class="pl-li-a"><img class="mais" src="{{ ic }}add-outline.svg" width="16" height="16" alt="" loading="lazy"><img class="ok" src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy"></span></div>
+</div>
+<div class="pl-libfoot"><span class="pl-btn sm out"><img src="{{ ic }}sparkles-outline.svg" width="16" height="16" alt="" loading="lazy">Criar exercício</span><small>Não achou? Crie o exercício e ele entra direto no Treino A.</small></div>
+</div>
+</div>
+</div>
+
+<!-- F06 · Plano · Revisar e enviar -->
+<div class="pl-corpo" data-view="revisar">
+<div class="pl-main">
+<div class="pl-card pl-mud">
+<div class="pl-mud-h"><b>O que muda para a Ana Paula</b><span>Comparado com a versão enviada em 12 jun.</span></div>
+<div class="pl-parte"><span class="pl-pic"><img src="/assets/mockups/painel/ficha/barbell-outline.svg" width="21" height="21" alt="" loading="lazy"></span><span class="pl-ptx"><span class="pl-pt"><b>Treino</b><span class="pl-badge ok">Alterado</span></span><span>2 treinos · 10 exercícios</span><span class="pl-muds"><span>Treino A: entraram Puxada frontal, Remada curvada e Desenvolvimento militar</span><span>Treino A: descanso do supino de 60 s para 90 s</span></span></span><span class="pl-btn sm">Editar</span></div>
+<div class="pl-parte"><span class="pl-pic"><img src="{{ ic }}restaurant-outline.svg" width="21" height="21" alt="" loading="lazy"></span><span class="pl-ptx"><span class="pl-pt"><b>Dieta</b><span class="pl-badge ok">Alterado</span></span><span>5 refeições · 1.873 de 1.900 kcal</span><span class="pl-muds"><span>Novas refeições: Lanche da tarde e Jantar</span><span>Meta do dia definida em 1.900 kcal</span></span></span><span class="pl-btn sm">Editar</span></div>
+<div class="pl-parte"><span class="pl-pic mut"><img src="{{ ic }}medkit-outline.svg" width="21" height="21" alt="" loading="lazy"></span><span class="pl-ptx"><span class="pl-pt"><b>Protocolo</b><span class="pl-badge mut">Sem alterações</span></span><span>5 itens em 2 blocos</span><span class="pl-muds mut"><span>Igual à versão enviada. Não gera notificação.</span></span></span><span class="pl-btn sm">Editar</span></div>
+</div>
+<div class="pl-card pl-chk">
+<div class="pl-chk-h"><b>Antes de enviar</b><span class="pl-badge warn"><img src="{{ ic }}alert-circle-outline-sm.svg" width="13" height="13" alt="" loading="lazy">2 avisos</span><span class="pl-badge ok"><img src="{{ ic }}checkmark-circle-outline.svg" width="13" height="13" alt="" loading="lazy">Nenhum erro</span></div>
+<span class="pl-ck"><img src="{{ ic }}checkmark-circle-outline-lg.svg" width="18" height="18" alt="" loading="lazy"><span>Todo treino tem nome e pelo menos 1 exercício</span></span>
+<span class="pl-ck"><img src="{{ ic }}checkmark-circle-outline-lg.svg" width="18" height="18" alt="" loading="lazy"><span>Dieta dentro da meta: 1.873 de 1.900 kcal</span></span>
+<span class="pl-ck"><img src="{{ ic }}checkmark-circle-outline-lg.svg" width="18" height="18" alt="" loading="lazy"><span>Todos os itens do protocolo têm dose e horário</span></span>
+<span class="pl-ck"><img src="{{ ic }}alert-circle-outline.svg" width="18" height="18" alt="" loading="lazy"><span>Remada curvada está sem vídeo de execução</span><span class="pl-btn sm">Resolver</span></span>
+<span class="pl-ck"><img src="{{ ic }}alert-circle-outline.svg" width="18" height="18" alt="" loading="lazy"><span>Ômega 3 está sem aviso curto</span><span class="pl-btn sm">Resolver</span></span>
+<small>Aviso não bloqueia o envio. Erro, sim: treino sem nome ou sem exercício, por exemplo.</small>
+</div>
+</div>
+<div class="pl-lat">
+<div class="pl-card pl-envio">
+<span class="dk-eb">O que a Ana Paula recebe</span>
+<div class="pl-not"><span class="pl-not-ic"><img src="/assets/revo-icon.svg" width="36" height="36" alt="" loading="lazy"></span><span class="pl-not-tx"><span class="pl-not-top"><span>Revo</span><small>agora</small></span><b>Seu plano foi atualizado</b><span>Treino e dieta novos do Rafael Mendes. Toque para ver.</span></span></div>
+<div class="pl-dests">
+<span><img src="{{ ic }}barbell-outline-sm.svg" width="16" height="16" alt="" loading="lazy"><b>Treino</b><em>Atualiza no app</em></span>
+<span><img src="{{ ic }}restaurant-outline-sm.svg" width="16" height="16" alt="" loading="lazy"><b>Dieta</b><em>Atualiza no app</em></span>
+<span><img src="{{ ic }}medkit-outline-sm.svg" width="16" height="16" alt="" loading="lazy"><b>Protocolo</b><em class="mut">Fica como está</em></span>
+</div>
+<i class="pl-div"></i>
+<span class="pl-cb"><i></i>Salvar este plano como modelo</span>
+<div class="pl-env-acts">
+<span class="pl-btn pri" data-pl-enviar><span class="pl-env-a"><img src="{{ ic }}send-outline.svg" width="18" height="18" alt="" loading="lazy">Enviar para a Ana Paula</span><span class="pl-env-b"><i class="pl-spin"></i>Enviando…</span><span class="pl-env-c"><img src="{{ ic }}checkmark-outline.svg" width="16" height="16" alt="" loading="lazy">Enviado</span></span>
+<span class="pl-btn"><img src="{{ ic }}phone-portrait-outline.svg" width="18" height="18" alt="" loading="lazy">Ver como aluno antes</span>
+</div>
+<small class="pl-nota"><span class="a">Ela continua vendo a versão de 12 jun até você enviar.</span><span class="b">Enviado agora. A Ana Paula já recebeu no app.</span></small>
+</div>
+</div>
+</div>
+
+</div>
+</div>

@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="medkit-outline">
+<path id="Vector" d="M2.5 3.5H13.5C14.3284 3.5 15 4.17157 15 5V13C15 13.8284 14.3284 14.5 13.5 14.5H2.5C1.67157 14.5 1 13.8284 1 13V5C1 4.17157 1.67157 3.5 2.5 3.5Z" stroke-linejoin="round" stroke="#6B7A77"/>
+<path id="Vector_2" d="M4.5 3.5V2.5C4.5 2.23478 4.60536 1.98043 4.79289 1.79289C4.98043 1.60536 5.23478 1.5 5.5 1.5H10.5C10.7652 1.5 11.0196 1.60536 11.2071 1.79289C11.3946 1.98043 11.5 2.23478 11.5 2.5V3.5M8 6.5V11.5M10.5 9H5.5" stroke-linecap="round" stroke-linejoin="round" stroke="#6B7A77"/>
+</g>
+</svg>

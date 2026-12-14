@@ -81,25 +81,44 @@
         <a class="mlink" href="#funcionalidades">Ver funcionalidades <i class="tri"></i></a>
       </div>
     </div>
-    <div class="dash-wrap reveal" data-d="1">
-      <!-- Mockups do Figma "Revo - Screen", página "MOCKUPS - SITE": painel "05 · Resumo" e app "Hoje · home · iOS".
-           Estilos em assets/site.css (.dk-* e .ios-*); ícones exportados do Figma em assets/mockups/. -->
-      <div class="dash-stage" data-fit="1440">
-<div class="dash" role="img" aria-label="Painel do consultor no Revo, tela Resumo: alunos ativos, faturamento, saldo disponível, pendências do dia e lista de alunos">
-{% include mock/painel/chrome.html url="app.revo.app/resumo" %}
+    <div class="dash-wrap mp reveal" data-d="1" data-mp>
+      <!-- Animação da montagem do plano. Telas do Figma "Revo - Screen": painel da página "Versão revisada pelo Fable"
+           ("08 · Montagem do plano": F03 · Plano · Treino e F06 · Plano · Revisar e enviar) e app "Seu programa · workout-detail · iOS".
+           O consultor monta o Treino A, revisa e envia; o celular ao lado recebe a notificação e o treino.
+           HTML em _includes/mock/painel/plano.html e _includes/mock/app/; estilos e roteiro em assets/site.css e assets/site.js
+           (blocos "animação da montagem do plano"). Sem JavaScript ou com movimento reduzido, fica o treino montado. -->
+      <div class="mp-bar">
+        <ol class="mp-steps" aria-hidden="true">
+          <li data-mp-step="1"><span>01</span>Você monta o treino<i><b></b></i></li>
+          <li data-mp-step="2"><span>02</span>Revisa e envia<i><b></b></i></li>
+          <li data-mp-step="3"><span>03</span>O aluno recebe na hora<i><b></b></i></li>
+        </ol>
+        <button class="mp-play" type="button" data-mp-play aria-label="Pausar animação" hidden><i class="ti ti-player-pause"></i></button>
+      </div>
+      <div class="dash-stage mp-stage" data-fit="1710" role="img" aria-label="Animação do Revo: no painel, o consultor monta o Treino A da aluna Ana Paula com exercícios da biblioteca, ajusta o descanso, revisa e envia. Ao lado, o celular da aluna recebe a notificação e abre o treino atualizado.">
+<div class="dash" aria-hidden="true">
+{% include mock/painel/chrome.html url="app.revo.app/alunos/ana-paula/plano" %}
 <div class="dk">
-{% include mock/painel/side.html on="resumo" %}
+{% include mock/painel/side.html on="alunos" %}
 <div class="dk-main">
 {% include mock/painel/top.html %}
-{% include mock/painel/resumo.html %}
+{% include mock/painel/plano.html %}
 </div>
 </div>
+<span class="mp-cur"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M7 4.5v19.2l5.1-4.9 3.3 7.6 3.6-1.6-3.3-7.4 7.1-.3z" fill="#fff" stroke="#022128" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
 </div>
-<div class="phone-home">
+<div class="phone-home" aria-hidden="true">
 <div class="shell">
 <div class="ios-scr" data-fit="440">
-<div class="ios" role="img" aria-label="App do aluno no Revo, tela Hoje: treino do dia, peso atual, aderência e check-in semanal">
-{% include mock/app/hoje.html %}
+<div class="ios">
+<div class="mp-scr mp-hoje">
+{% include mock/app/hoje.html nome="Ana Paula" iniciais="AS" treino="2 exercícios · 7 séries" %}
+</div>
+<div class="mp-scr mp-prog">
+{% include mock/app/programa.html %}
+</div>
+{% include mock/app/status.html %}
+{% include mock/app/notificacao.html %}
 </div>
 </div>
 </div>
@@ -261,6 +280,58 @@
       <article class="card mint reveal"><span class="eyebrow"><i class="mk"></i>05 — Anamnese</span><i class="ti ti-clipboard-text ic"></i><h3 class="h-sm">Anamnese própria</h3><p>Monte seu questionário com texto, número, escolha ou foto. O aluno responde no primeiro acesso.</p></article>
       <article class="card sage reveal" data-d="1"><span class="eyebrow"><i class="mk"></i>06 — Status</span><i class="ti ti-bell-ringing ic"></i><h3 class="h-sm">Quem está em dia</h3><p>Em dia, pendente ou atrasado: o status de cada aluno no Resumo. Você vê quem atrasou sem abrir extrato nem puxar assunto.</p></article>
       <article class="card ice reveal" data-d="2"><span class="eyebrow"><i class="mk"></i>07 — Protocolo</span><i class="ti ti-pill ic"></i><h3 class="h-sm">Protocolo e suplementos</h3><p>Suplementos, vitaminas e extras com dose, horário e observações. O aluno marca como tomado.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTEÚDO GRATUITO ============ -->
+<!-- Aulas e dicas do canal da Revo no YouTube. Vídeos e textos em _data/conteudo.yml; estilos e comportamento
+     nos blocos "conteúdo gratuito" do assets/site.css e do assets/site.js (o vídeo só carrega no clique). -->
+{%- assign ct = site.data.conteudo -%}
+{%- assign aula1 = ct.aulas | first %}
+<section id="conteudo" class="conteudo" data-ct>
+  <div class="panel" data-nav="dark">
+    <div class="ct-head">
+      <div class="col">
+        <span class="eyebrow inv reveal"><i class="mk"></i>Conteúdo gratuito</span>
+        <h2 class="display h-lg reveal" data-d="1">Além do app, aulas grátis pra alavancar sua consultoria.</h2>
+      </div>
+      <div class="col reveal" data-d="2">
+        <p class="lead">No canal da Revo você aprende o que a faculdade não ensina: como conseguir os primeiros alunos, quanto cobrar, criar conteúdo e montar um Instagram que vende. De graça, sendo cliente da Revo ou não.</p>
+        <div class="ct-ctas">
+          <a class="wave inv" href="{{ ct.canal }}?sub_confirmation=1" target="_blank" rel="noopener"><span class="btn lg mint"><i class="ti ti-brand-youtube"></i>Inscrever no canal <i class="tri"></i></span></a>
+          <a class="mlink" href="/ebook/">Baixar o ebook grátis <i class="tri"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-aulas reveal">
+      <div class="ct-player">
+        <div class="ct-tela" data-ct-tela>
+          <a class="ct-capa" href="https://www.youtube.com/watch?v={{ aula1.id }}" target="_blank" rel="noopener" data-ct-play="{{ aula1.id }}" aria-label="Assistir à aula: {{ aula1.titulo }}">
+            <img src="https://i.ytimg.com/vi/{{ aula1.id }}/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
+            <span class="ct-btn" aria-hidden="true"><i class="ti ti-player-play-filled"></i></span>
+          </a>
+        </div>
+        <div class="ct-meta"><span class="ct-tema" data-ct-tema>Aula completa · {{ aula1.tema }}</span><h3 data-ct-titulo>{{ aula1.titulo }}</h3></div>
+      </div>
+      <ol class="ct-lista" aria-label="Aulas do canal">
+        {%- for a in ct.aulas %}
+        <li><a class="ct-item{% if forloop.first %} on{% endif %}" href="https://www.youtube.com/watch?v={{ a.id }}" target="_blank" rel="noopener" data-ct-aula="{{ a.id }}" data-tema="{{ a.tema }}" data-titulo="{{ a.titulo }}"{% if forloop.first %} aria-current="true"{% endif %}><span class="th"><img src="https://i.ytimg.com/vi/{{ a.id }}/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></span><span class="tx"><span class="ct-tema">{{ a.tema }}</span><b>{{ a.titulo }}</b></span></a></li>
+        {%- endfor %}
+      </ol>
+    </div>
+
+    <div class="ct-shorts">
+      <div class="ct-sh-head reveal">
+        <span class="eyebrow inv"><i class="mk"></i>Dicas em 1 minuto</span>
+        <a class="mlink" href="{{ ct.canal }}/shorts" target="_blank" rel="noopener">Ver todos os shorts <i class="tri"></i></a>
+      </div>
+      <ul class="ct-sh-row reveal" data-d="1">
+        {%- for v in ct.shorts %}
+        <li><a class="ct-short" href="https://www.youtube.com/shorts/{{ v.id }}" target="_blank" rel="noopener" data-ct-short="{{ v.id }}" aria-label="Assistir: {{ v.titulo }}"><span class="th"><img src="https://i.ytimg.com/vi/{{ v.id }}/{{ v.capa | default: 'oardefault' }}.jpg" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="ct-btn sm" aria-hidden="true"><i class="ti ti-player-play-filled"></i></span></span><b>{{ v.titulo }}</b></a></li>
+        {%- endfor %}
+      </ul>
     </div>
   </div>
 </section>
