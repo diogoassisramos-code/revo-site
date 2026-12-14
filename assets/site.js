@@ -109,22 +109,52 @@
   }
 
   // formulários (lista de espera, implantação, sugestão de integração)
-  // Com form_action no _config.yml, o envio vai para lá. Sem ele, abre o e-mail já preenchido.
+  // Com form_action no _config.yml, o envio vai para lá. Sem ele, grava na planilha pelo Apps Script (data-planilha,
+  // planilha_url): entra na "Leads pré lista" com a página na coluna "Página". Se a planilha falhar, abre o e-mail
+  // do visitante já preenchido, para o contato não se perder.
+  var porEmail = function (f) {
+    var linhas = [];
+    f.querySelectorAll('input, select, textarea').forEach(function (el) {
+      if (!el.name || el.type === 'hidden' || el.name.charAt(0) === '_') return;
+      var rot = (el.closest('label') && el.closest('label').firstChild.textContent.trim()) || el.name;
+      linhas.push(rot + ': ' + el.value);
+    });
+    var para = f.getAttribute('data-email'), assunto = f.getAttribute('data-assunto') || 'Contato pelo site';
+    window.location.href = 'mailto:' + para + '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(linhas.join('\n'));
+    f.classList.add('sent');
+  };
   document.querySelectorAll('form[data-lead]').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'lead_form', form_id: f.getAttribute('data-lead') });
-      if (f.getAttribute('action')) return;
+      var gravou = function () { window.dataLayer.push({ event: 'lead_form', form_id: f.getAttribute('data-lead') }); };
+      if (f.getAttribute('action')) { gravou(); return; }
       e.preventDefault();
-      var linhas = [];
-      f.querySelectorAll('input, select, textarea').forEach(function (el) {
-        if (!el.name || el.type === 'hidden' || el.name.charAt(0) === '_') return;
-        var rot = (el.closest('label') && el.closest('label').firstChild.textContent.trim()) || el.name;
-        linhas.push(rot + ': ' + el.value);
-      });
-      var para = f.getAttribute('data-email'), assunto = f.getAttribute('data-assunto') || 'Contato pelo site';
-      window.location.href = 'mailto:' + para + '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(linhas.join('\n'));
-      f.classList.add('sent');
+      var url = f.getAttribute('data-planilha');
+      if (!url) { gravou(); porEmail(f); return; }
+      if (f.classList.contains('sending')) return;
+      var dados = new URLSearchParams();
+      f.querySelectorAll('input, select, textarea').forEach(function (el) { if (el.name) dados.append(el.name, el.value.trim()); });
+      if (dados.get('_site')) { f.classList.add('ok'); return; } // robô (campo escondido preenchido)
+      dados.delete('_site');
+      UTMS.forEach(function (k) { dados.append(k, utm[k] || ''); });
+      f.classList.remove('sent');
+      f.classList.add('sending');
+      var falhou = function (motivo) {
+        f.classList.remove('sending');
+        if (window.console) console.error('Formulário não gravado na planilha, indo por e-mail:', motivo);
+        gravou(); porEmail(f);
+      };
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var limite = setTimeout(function () { if (ctrl) ctrl.abort(); }, 20000);
+      fetch(url, { method: 'POST', body: dados, signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          clearTimeout(limite);
+          if (!j || j.ok !== true) { falhou(j && j.erro || 'resposta sem ok'); return; }
+          f.classList.remove('sending');
+          f.classList.add('ok');
+          gravou();
+        }, function (err) { clearTimeout(limite); falhou(err && err.message); });
     });
   });
 
@@ -156,19 +186,23 @@
   });
 
   // lançamento: popup de inscrição (<dialog id="lancamento">)
-  // Abre pelos botões [data-lanc-open] e pelo link /#lancamento. Envia para a planilha (data-planilha,
+  // Abre pelos botões [data-lanc-open] e pelos links /#lancamento e /#lista-de-espera. No modo lista de espera
+  // (data-modo="lista", lancamento.lista_espera no _config.yml) os links para /cadastro também abrem o popup,
+  // porque o cadastro do app ainda não existe. Envia para a planilha (data-planilha,
   // App da Web do Apps Script); sem ela, abre o e-mail do visitante com os dados.
   var dlg = document.getElementById('lancamento');
   if (dlg && typeof dlg.showModal === 'function') {
+    var lista = dlg.getAttribute('data-modo') === 'lista';
+    var peloLink = function () { return location.hash === '#lancamento' || location.hash === '#lista-de-espera'; };
     var lf = dlg.querySelector('form'), wa = lf.querySelector('[name="whatsapp"]');
     window.dataLayer = window.dataLayer || [];
     var abrir = function () {
       if (dlg.open) return;
       dlg.showModal();
-      window.dataLayer.push({ event: 'popup_lancamento' });
+      window.dataLayer.push({ event: 'popup_lancamento', modo: lista ? 'lista_espera' : 'lancamento' });
     };
     var fechar = function () { dlg.close(); };
-    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"]').forEach(function (b) {
+    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"], a[href="#lista-de-espera"], a[href="/#lista-de-espera"]' + (lista ? ', a[href="/cadastro"]' : '')).forEach(function (b) {
       b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
     });
     dlg.querySelectorAll('[data-lanc-close]').forEach(function (b) { b.addEventListener('click', fechar); });
@@ -177,10 +211,10 @@
     dlg.addEventListener('mousedown', function (e) { downFora = e.target === dlg; });
     dlg.addEventListener('click', function (e) { if (downFora && e.target === dlg) fechar(); downFora = false; });
     dlg.addEventListener('close', function () {
-      if (location.hash === '#lancamento') history.replaceState(null, '', location.pathname + location.search);
+      if (peloLink()) history.replaceState(null, '', location.pathname + location.search);
     });
-    if (location.hash === '#lancamento') abrir();
-    window.addEventListener('hashchange', function () { if (location.hash === '#lancamento') abrir(); });
+    if (peloLink()) abrir();
+    window.addEventListener('hashchange', function () { if (peloLink()) abrir(); });
 
     // WhatsApp: máscara (11) 91234-5678 e mínimo de 10 dígitos com DDD. Número com +DDI de fora fica livre.
     var waOk = function () {
@@ -205,8 +239,8 @@
       var n = (nome || '').trim().split(/\s+/)[0];
       dlg.querySelector('[data-lanc-nome]').textContent = n ? ', ' + n : '';
       var ini = new Date(dlg.getAttribute('data-lanc-data')), dur = parseInt(dlg.getAttribute('data-duracao'), 10) || 60;
-      var ag = dlg.querySelector('[data-lanc-agenda]');
-      if (isNaN(ini.getTime())) { ag.hidden = true; } else {
+      var ag = dlg.querySelector('[data-lanc-agenda]'); // não existe no modo lista de espera
+      if (!ag) { /* sem agenda */ } else if (isNaN(ini.getTime())) { ag.hidden = true; } else {
         var z = function (d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); };
         ag.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(dlg.getAttribute('data-titulo') || 'Lançamento Revo') +
           '&dates=' + z(ini) + '/' + z(new Date(ini.getTime() + dur * 60000)) + '&details=' + encodeURIComponent(location.origin + '/');
@@ -246,7 +280,7 @@
           clearTimeout(limite);
           if (!j || j.ok !== true) { falhou(j && j.erro || 'resposta sem ok'); return; }
           lf.classList.remove('sending');
-          window.dataLayer.push({ event: 'lead_form', form_id: 'lancamento' });
+          window.dataLayer.push({ event: 'lead_form', form_id: 'lancamento', modo: lista ? 'lista_espera' : 'lancamento' });
           sucesso(campos.nome);
         }, function (err) { clearTimeout(limite); falhou(err && err.message); });
     });

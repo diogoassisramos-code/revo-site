@@ -92,6 +92,9 @@ contato_email: suporte@revo.app
 # O popup também abre pelo link revofit.app/#lancamento (bom para bio, anúncio e WhatsApp).
 lancamento:
   ativo: true                          # false tira o contador e o popup e volta o hero ao normal
+  lista_espera: true                   # true: depois do lançamento, o hero e o popup viram "Lista de espera" (sem contador e sem
+                                       # "Adicionar à agenda") e os links para /cadastro abrem o popup. Abriu o cadastro no app?
+                                       # Mude para false e apague o cadastro.html (página que manda /cadastro para a lista).
   data: "2026-12-05T19:00:00-03:00"    # dia e hora do lançamento (19h de Brasília = -03:00)
   quando: "05/12 às 19h"               # como a data aparece no site
   titulo: "Lançamento Revo"            # nome do evento no botão "Adicionar à agenda"
@@ -100,8 +103,14 @@ lancamento:
 # URLs do App da Web do Apps Script que grava os leads (terminam em /exec).
 # Código e passo a passo em .github/scripts/lancamento-planilha.gs (o mesmo código nas duas planilhas).
 # Vazio = nada é gravado e o formulário mostra erro em vez de sucesso.
+# O script da planilha "Leads pré lista" atende os dois formulários: ele grava cada envio na planilha do campo "formulario"
+# (lancamento -> Leads pré lista; ebook -> [LEADS] - EBOOK). As listas de espera das páginas de funcionalidade também
+# usam planilha_url (entram na Leads pré lista, com a página na coluna "Página").
+# O script da planilha do ebook (AKfycbyLEozOx8...) está com acesso restrito e responde 403 a quem não está logado;
+# por isso o ebook usa a mesma URL da pré lista. Para voltar a usar o dele, reimplante com "Quem pode acessar: Qualquer pessoa".
+# O formulário do ebook tenta ebook_planilha_url e, se falhar, planilha_url.
 planilha_url: "https://script.google.com/macros/s/AKfycbxTgHmJb-laKT3VzohGoJKnn8run-jfa-Qqk2hkmy4EZMfGvZKCEqwKNy9haS-yl3Wk/exec"        # pré lista (popup do hero) -> Leads pré lista
-ebook_planilha_url: "https://script.google.com/macros/s/AKfycbyLEozOx8hTXBxaVRvVKzGUIRkNQIMO58cvTdGb6166Q-zoCRD0ad5__9-_VAdxGsZ5kg/exec"  # /ebook -> [LEADS] - EBOOK
+ebook_planilha_url: "https://script.google.com/macros/s/AKfycbxTgHmJb-laKT3VzohGoJKnn8run-jfa-Qqk2hkmy4EZMfGvZKCEqwKNy9haS-yl3Wk/exec"  # /ebook -> [LEADS] - EBOOK
 
 include:
   - .well-known

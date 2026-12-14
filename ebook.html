@@ -123,10 +123,21 @@ permalink: /ebook/
   </div>
 </main>
 <script>
-// Envio para a planilha "[LEADS] - EBOOK" pelo Apps Script em ebook_planilha_url no _config.yml.
-// O download do PDF (assets/ebook/) só é liberado quando o Apps Script confirma que gravou ({"ok":true}).
-const ENDPOINT = {{ site.ebook_planilha_url | jsonify }};
+// Envio para a planilha "[LEADS] - EBOOK" pelo Apps Script (ebook_planilha_url no _config.yml; se ele falhar, planilha_url:
+// os dois scripts gravam na planilha do campo "formulario").
+// O download do PDF (assets/ebook/) só é liberado quando um deles confirma que gravou ({"ok":true}).
+const ENDPOINTS = [...new Set([{{ site.ebook_planilha_url | jsonify }}, {{ site.planilha_url | jsonify }}].filter(Boolean))];
+const enviar = async (url, corpo) => {
+  const ctrl = new AbortController();
+  const limite = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const r = await fetch(url, { method: 'POST', body: corpo, signal: ctrl.signal });
+    const j = await r.json();
+    if (!j || j.ok !== true) throw new Error((j && j.erro) || 'resposta sem ok');
+  } finally { clearTimeout(limite); }
+};
 const PDF = '/assets/ebook/a-consultoria-online-que-fatura-todo-mes.pdf';
+const LISTA = {% if site.lancamento.ativo and site.lancamento.lista_espera %}true{% else %}false{% endif %}; // lista de espera no lugar do lançamento
 const LANCAMENTO = {% if site.lancamento.ativo %}{{ site.lancamento.quando | jsonify }}{% else %}''{% endif %};
 const form = document.getElementById('eb-form');
 const err = document.getElementById('eb-err');
@@ -145,7 +156,8 @@ const pronto = (nome) => {
   const n = (nome || '').trim().split(/\s+/)[0];
   form.innerHTML = '<div class="eb-ok"><h2></h2><p class="sub">Seu material está pronto para baixar.</p>' +
     '<a class="eb-dl" href="' + PDF + '" download target="_blank" rel="noopener"><i class="ti ti-arrow-down" aria-hidden="true"></i>Baixar o ebook (PDF)</a>' +
-    (LANCAMENTO ? '<p class="eb-next">Lançamento da Revo: ' + LANCAMENTO + '. <a href="/#lancamento">Garanta seu lugar</a></p>' : '') + '</div>';
+    (LISTA ? '<p class="eb-next">Quer usar a Revo na sua consultoria? <a href="/#lista-de-espera">Entre na lista de espera</a></p>'
+      : LANCAMENTO ? '<p class="eb-next">Lançamento da Revo: ' + LANCAMENTO + '. <a href="/#lancamento">Garanta seu lugar</a></p>' : '') + '</div>';
   form.querySelector('h2').textContent = n ? `Pronto, ${n}!` : 'Pronto!';
   form.querySelector('.eb-dl').focus();
 };
@@ -159,16 +171,13 @@ form.addEventListener('submit', async (e) => {
   Object.assign(data, utm, { pagina: location.origin + location.pathname });
   const btn = form.querySelector('button');
   btn.disabled = true; btn.textContent = 'Enviando...';
-  try {
-    if (!ENDPOINT) throw new Error('planilha_url vazio no _config.yml');
-    const ctrl = new AbortController();
-    const limite = setTimeout(() => ctrl.abort(), 20000);
-    const r = await fetch(ENDPOINT, { method: 'POST', body: new URLSearchParams(data), signal: ctrl.signal });
-    const j = await r.json();
-    clearTimeout(limite);
-    if (!j || j.ok !== true) throw new Error((j && j.erro) || 'resposta sem ok');
-  } catch (e2) {
-    console.error('Lead do ebook não gravado:', e2.message);
+  let gravou = false, motivo = 'planilha_url vazio no _config.yml';
+  for (const url of ENDPOINTS) {
+    try { await enviar(url, new URLSearchParams(data)); gravou = true; break; }
+    catch (e2) { motivo = e2.message || String(e2); }
+  }
+  if (!gravou) {
+    console.error('Lead do ebook não gravado:', motivo);
     btn.disabled = false; btn.textContent = 'Quero o material';
     err.textContent = 'Não conseguimos registrar seus dados agora. Tente de novo em instantes.';
     err.hidden = false;

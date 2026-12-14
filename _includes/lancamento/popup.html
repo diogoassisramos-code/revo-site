@@ -1,18 +1,27 @@
 {%- comment -%}
   Popup de inscrição no lançamento. Abre pelos botões [data-lanc-open] e pelo link /#lancamento.
+  Com lancamento.lista_espera (_config.yml), vira o popup da lista de espera: outro texto, sem data nem "Adicionar à agenda",
+  e abre também pelo link /#lista-de-espera e pelos links para /cadastro da home.
   Envio: para planilha_url do _config.yml (Apps Script que grava na planilha "Leads pré lista").
   A tela de sucesso só aparece quando o Apps Script confirma que gravou a linha ({"ok":true});
   sem a URL, sem resposta ou com erro, aparece a mensagem de erro. Inscrição confirmada dispara "lead_form" (form_id: lancamento) no dataLayer; abrir o popup dispara "popup_lancamento".
 {%- endcomment -%}
 {%- assign l = site.lancamento -%}
-<dialog id="lancamento" class="lanc-modal" autofocus aria-labelledby="lanc-tit" data-lanc-data="{{ l.data }}" data-titulo="{{ l.titulo }}" data-duracao="{{ l.duracao_min | default: 60 }}">
+{%- assign espera = l.lista_espera -%}
+<dialog id="lancamento" class="lanc-modal" autofocus aria-labelledby="lanc-tit" data-lanc-data="{{ l.data }}" data-titulo="{{ l.titulo }}" data-duracao="{{ l.duracao_min | default: 60 }}"{% if espera %} data-modo="lista"{% endif %}>
   <div class="lanc-in">
     <button class="lanc-x" type="button" data-lanc-close aria-label="Fechar"></button>
 
     <div class="lanc-top">
+      {%- if espera %}
+      <span class="eyebrow"><i class="mk"></i><span>Lista de espera</span></span>
+      <h2 id="lanc-tit" class="display h-md">Entre na lista de espera da Revo.</h2>
+      <p>Deixe seus dados e a gente te chama assim que abrir a sua vaga.</p>
+      {%- else %}
       <span class="eyebrow"><i class="mk"></i><span>Lançamento · <span class="nw">{{ l.quando }}</span></span></span>
       <h2 id="lanc-tit" class="display h-md">Garanta seu lugar no lançamento.</h2>
       <p>Deixe seus dados e a gente te avisa antes de começar.</p>
+      {%- endif %}
     </div>
 
     <form class="pg-form lanc-form" data-planilha="{{ site.planilha_url }}">
@@ -34,7 +43,7 @@
       <input type="hidden" name="formulario" value="lancamento">
       <input class="lanc-hp" name="_site" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="send">
-        <button class="btn lg" type="submit"><span class="t">Quero me inscrever</span><span class="t-env">Enviando...</span> <i class="tri"></i></button>
+        <button class="btn lg" type="submit"><span class="t">{% if espera %}Entrar na lista{% else %}Quero me inscrever{% endif %}</span><span class="t-env">Enviando...</span> <i class="tri"></i></button>
         <span class="note">Sem spam. Seus dados ficam só com a Revo.</span>
       </div>
       <p class="lanc-erro" role="alert">Não conseguimos registrar sua inscrição agora. Tente de novo em instantes.</p>
@@ -42,12 +51,21 @@
 
     <div class="lanc-ok" role="status">
       <span class="ic"><i class="ti ti-circle-check"></i></span>
+      {%- if espera %}
+      <h2 class="display h-md">Você está na lista<span data-lanc-nome></span>!</h2>
+      <p>Assim que abrir a sua vaga, a gente te chama por e-mail e WhatsApp. Enquanto isso, o ebook é seu.</p>
+      <div class="acts">
+        <a class="btn lg" href="/assets/ebook/a-consultoria-online-que-fatura-todo-mes.pdf" download target="_blank" rel="noopener"><i class="ti ti-arrow-down"></i>Baixar o ebook grátis</a>
+        <button class="btn lg outline" type="button" data-lanc-close>Fechar</button>
+      </div>
+      {%- else %}
       <h2 class="display h-md">Inscrição feita<span data-lanc-nome></span>!</h2>
       <p>Te esperamos no dia {{ l.quando }} (horário de Brasília). A gente te avisa antes de começar.</p>
       <div class="acts">
         <a class="btn lg" data-lanc-agenda href="#" target="_blank" rel="noopener"><i class="ti ti-calendar-event"></i>Adicionar à agenda</a>
         <button class="btn lg outline" type="button" data-lanc-close>Fechar</button>
       </div>
+      {%- endif %}
     </div>
   </div>
 </dialog>

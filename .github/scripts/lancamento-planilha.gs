@@ -2,10 +2,15 @@
  * Revo: leads do site -> planilhas do Google.
  *
  * Grava uma linha por envio, na planilha do formulário (campo "formulario" enviado pelo site):
- *  - lancamento: popup "Inscrever no lançamento" do hero da home (assets/site.js)
+ *  - lancamento: popup da lista de espera (antes, "Inscrever no lançamento") do hero da home (assets/site.js)
  *      -> planilha "Leads pré lista", aba "Página1"
  *  - ebook: formulário da página /ebook (ebook.html)
  *      -> planilha "[LEADS] - EBOOK", aba "Página1"
+ *  - qualquer outro (listas de espera das funcionalidades, agendar implantação, sugestão de integração,
+ *    _includes/pg/form.html): também na "Leads pré lista"; a coluna "Formulário" diz qual é e "Página" de onde veio.
+ *
+ * O site usa a URL do script da "Leads pré lista" para os dois formulários (_config.yml), então basta este script
+ * estar implantado com "Quem pode acessar: Qualquer pessoa".
  * As planilhas são abertas pelo ID (FORMULARIOS, abaixo); a conta que implanta precisa poder editar as duas.
  *
  * Como instalar (uma vez):
@@ -49,6 +54,12 @@ const FORMULARIOS = {
       ['WhatsApp', 'whatsapp'],
       ['Nº de alunos/clientes', 'alunos'],
       ...UTM,
+      // listas de espera das páginas de funcionalidade e outros formulários do site
+      ['Formulário', 'formulario'],
+      ['Profissão', 'profissao'],
+      ['Especialidade', 'especialidade'],
+      ['Plataforma atual', 'plataforma'],
+      ['Ferramenta', 'ferramenta'],
     ],
   },
   ebook: {
