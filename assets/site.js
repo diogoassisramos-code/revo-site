@@ -268,4 +268,245 @@
     c.addEventListener('input', calc);
     calc();
   });
+
+  // home: animação da montagem do plano ([data-mp], seção "Pro consultor")
+  // Roteiro (telas do Figma "Versão revisada pelo Fable"): o consultor adiciona 3 exercícios da biblioteca ao Treino A,
+  // muda o descanso do supino de 60 para 90 s, vai para "Revisar e enviar" e envia; o celular ao lado recebe a
+  // notificação e abre o treino. Com o painel escondido (celular, até 760px) roda só a parte do aluno.
+  // Pausa fora da tela e com a aba escondida; o botão [data-mp-play] pausa e continua.
+  // Com movimento reduzido nada anima: fica o estado final que já está no HTML.
+  var mp = document.querySelector('[data-mp]');
+  if (mp && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var q = function (s) { return mp.querySelector(s); };
+    var qa = function (s) { return mp.querySelectorAll(s); };
+    var dash = q('.dash'), cur = q('.mp-cur'), playBtn = q('[data-mp-play]'), desc = q('[data-pl-desc]'), descV = q('[data-pl-desc-v]');
+    var NOVOS = ['puxada', 'remada', 'desenvolvimento'];
+    var FONE = 7200; // parte do aluno: notificação, toque, treino aberto e pausa antes de recomeçar
+    var timers = [], rodando = false, pausado = false, visivel = false, sujo = false, comPainel = null;
+    var at = function (ms, fn) { timers.push(setTimeout(fn, ms)); };
+    var parar = function () { timers.forEach(clearTimeout); timers = []; rodando = false; };
+    var etapa = function (k, cls) { q('.pl-etapa[data-etapa="' + k + '"]').className = 'pl-etapa' + (cls ? ' ' + cls : ''); };
+
+    var setN = function (n) { // exercícios no Treino A (o Treino B já tem 5)
+      q('[data-pl-n]').textContent = n;
+      q('[data-pl-ntxt]').textContent = n + ' exercícios';
+      q('[data-pl-total]').textContent = '2 treinos · ' + (n + 5) + ' exercícios';
+    };
+    var salvar = function () {
+      var b = q('[data-pl-salvo]');
+      b.textContent = 'Salvando…';
+      at(450, function () { b.textContent = 'Rascunho salvo às 14:33'; });
+    };
+    var passo = function (n, dur) { // etapas acima do palco, com a barra enchendo durante dur ms
+      qa('[data-mp-step]').forEach(function (li) {
+        var k = +li.getAttribute('data-mp-step'), bar = li.querySelector('b');
+        bar.style.transform = ''; bar.style.transition = '';
+        li.style.setProperty('--d', (dur || 0) + 'ms');
+        li.classList.toggle('done', k < n);
+        li.classList.toggle('on', k === n);
+      });
+    };
+    // cursor até o centro de um elemento (coordenadas do painel em px do Figma; a ponta da seta fica em 7,4)
+    var ir = function (el) {
+      var d = dash.getBoundingClientRect(), r = el.getBoundingClientRect(), s = d.width / 1440 || 1;
+      cur.style.setProperty('--cx', ((r.left - d.left + r.width / 2) / s - 7) + 'px');
+      cur.style.setProperty('--cy', ((r.top - d.top + r.height / 2) / s - 4) + 'px');
+    };
+    var clicar = function (el) {
+      cur.classList.remove('clk'); void cur.offsetWidth; cur.classList.add('clk');
+      el.classList.add('prs');
+      at(170, function () { el.classList.remove('prs'); });
+    };
+
+    // estado inicial: Treino A com 2 exercícios, supino com 60 s e o celular na tela Hoje (versão de 12 jun)
+    var reset = function () {
+      mp.classList.add('instant');
+      mp.classList.remove('cur-on');
+      mp.setAttribute('data-view', 'treino');
+      mp.setAttribute('data-fone', 'hoje');
+      mp.removeAttribute('data-env');
+      NOVOS.forEach(function (k) {
+        q('.pl-exw[data-ex="' + k + '"]').className = 'pl-exw out';
+        q('.pl-li[data-lib="' + k + '"]').classList.remove('add');
+      });
+      q('.pl-ex[data-ex="supino"]').classList.remove('aberta');
+      desc.classList.remove('foco');
+      descV.textContent = '60';
+      q('[data-pl-par]').textContent = '4 × 8-10 · 60 s';
+      q('[data-pl-salvo]').textContent = 'Rascunho salvo às 14:32';
+      setN(2);
+      etapa('treino', 'on'); etapa('revisar', '');
+      qa('.ios-pg-row').forEach(function (r) { r.classList.remove('novo-on'); });
+      q('[data-mp-desc]').classList.remove('hl');
+      cur.style.setProperty('--cx', '980px'); cur.style.setProperty('--cy', '760px');
+      passo(0);
+      void mp.offsetWidth;
+      mp.classList.remove('instant');
+    };
+
+    var roteiroFone = function () {
+      var not = q('.ios-not');
+      at(0, function () { mp.setAttribute('data-fone', 'notif'); });
+      at(1700, function () { not.classList.add('prs'); });
+      at(1900, function () { not.classList.remove('prs'); mp.setAttribute('data-fone', 'prog'); });
+      at(2600, function () { q('[data-mp-desc]').classList.add('hl'); });
+      qa('.ios-pg-row[data-novo]').forEach(function (r, i) { at(2800 + i * 260, function () { r.classList.add('novo-on'); }); });
+      at(5400, function () { q('[data-mp-desc]').classList.remove('hl'); });
+      return FONE;
+    };
+
+    var roteiroPainel = function () {
+      var lib = function (k) { return q('.pl-li[data-lib="' + k + '"] .pl-li-a'); };
+      var add = function (k, n) {
+        var w = q('.pl-exw[data-ex="' + k + '"]');
+        clicar(lib(k));
+        q('.pl-li[data-lib="' + k + '"]').classList.add('add');
+        w.className = 'pl-exw flash';
+        setN(n); salvar();
+      };
+      var chev = q('[data-pl-chev]'), revisar = q('[data-pl-revisar]'), enviar = q('[data-pl-enviar]');
+      passo(1, 8800);
+      at(250, function () { mp.classList.add('cur-on'); });
+      at(650, function () { ir(lib('puxada')); });
+      at(1500, function () { add('puxada', 3); });
+      at(2200, function () { ir(lib('remada')); });
+      at(3000, function () { add('remada', 4); });
+      at(3700, function () { ir(lib('desenvolvimento')); });
+      at(4500, function () { add('desenvolvimento', 5); });
+      at(5200, function () { ir(chev); });
+      at(6000, function () { clicar(chev); q('.pl-ex[data-ex="supino"]').classList.add('aberta'); });
+      at(6750, function () { ir(desc); });
+      at(7550, function () { clicar(desc); desc.classList.add('foco'); descV.innerHTML = '<span class="sel">60</span>'; });
+      at(8000, function () { descV.textContent = '9'; });
+      at(8200, function () { descV.textContent = '90'; });
+      at(8650, function () { desc.classList.remove('foco'); q('[data-pl-par]').textContent = '4 × 8-10 · 90 s'; salvar(); });
+      at(8900, function () { passo(2, 3700); ir(revisar); });
+      at(9700, function () { clicar(revisar); });
+      at(9900, function () { mp.setAttribute('data-view', 'revisar'); etapa('treino', 'done'); etapa('revisar', 'on'); });
+      at(10700, function () { ir(enviar); });
+      at(11900, function () { clicar(enviar); mp.setAttribute('data-env', 'enviando'); });
+      at(12600, function () {
+        mp.setAttribute('data-env', 'enviado');
+        mp.classList.remove('cur-on');
+        passo(3, FONE - 600);
+        roteiroFone();
+      });
+      return 12600 + FONE;
+    };
+
+    var ciclo = function () {
+      parar();
+      rodando = true; sujo = true;
+      reset();
+      mp.classList.remove('fade');
+      comPainel = dash.offsetWidth > 0;
+      var total;
+      if (comPainel) total = roteiroPainel();
+      else { passo(3, 1400 + FONE - 600); at(1400, roteiroFone); total = 1400 + FONE; }
+      at(total, function () { mp.classList.add('fade'); });
+      at(total + 400, ciclo);
+    };
+    // recomeça do início; se a tela já mudou, apaga e acende de novo para não pular
+    var reiniciar = function () {
+      parar();
+      if (!sujo) { ciclo(); return; }
+      rodando = true;
+      mp.classList.add('fade');
+      at(400, ciclo);
+    };
+    var podeRodar = function () { return visivel && !pausado && !document.hidden; };
+    var talvez = function () { if (podeRodar()) { if (!rodando) reiniciar(); } else if (rodando) parar(); };
+
+    reset();
+    if (playBtn) {
+      playBtn.hidden = false;
+      playBtn.addEventListener('click', function () {
+        pausado = !pausado;
+        mp.classList.toggle('pausado', pausado);
+        playBtn.setAttribute('aria-label', pausado ? 'Continuar animação' : 'Pausar animação');
+        playBtn.querySelector('.ti').className = 'ti ' + (pausado ? 'ti-player-play' : 'ti-player-pause');
+        if (pausado) { // congela também a barra da etapa
+          qa('.mp-steps li.on b').forEach(function (b) { b.style.transform = getComputedStyle(b).transform; b.style.transition = 'none'; });
+        }
+        talvez();
+      });
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { visivel = e.isIntersecting; });
+        talvez();
+      }, { threshold: 0.3 }).observe(q('.mp-stage'));
+    } else { visivel = true; talvez(); }
+    document.addEventListener('visibilitychange', talvez);
+    window.addEventListener('resize', function () { // passou do celular para o painel (ou o contrário): recomeça
+      if (rodando && comPainel !== null && (dash.offsetWidth > 0) !== comPainel) reiniciar();
+    });
+  }
+
+  // home: conteúdo gratuito ([data-ct]). Até o clique só aparece a capa do YouTube; no clique entra o player
+  // (youtube-nocookie) no lugar dela. As aulas da lista tocam no player grande. Cada play vai para o GTM.
+  var ct = document.querySelector('[data-ct]');
+  if (ct) {
+    var tela = ct.querySelector('[data-ct-tela]');
+    var player = function (id, titulo) {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1';
+      f.title = titulo || 'Vídeo da Revo no YouTube';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      return f;
+    };
+    var novaAba = function (e) { return e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0; }; // deixa abrir no YouTube
+    var gtm = function (id, formato) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'conteudo_play', video_id: id, formato: formato });
+    };
+    var tocarAula = function (id, titulo) {
+      tela.innerHTML = '';
+      tela.appendChild(player(id, titulo));
+      gtm(id, 'aula');
+    };
+    var capa = tela && tela.querySelector('[data-ct-play]');
+    if (capa) {
+      capa.addEventListener('click', function (e) {
+        if (novaAba(e)) return;
+        e.preventDefault();
+        var on = ct.querySelector('.ct-item.on');
+        tocarAula(capa.getAttribute('data-ct-play'), on ? on.getAttribute('data-titulo') : '');
+      });
+    }
+    ct.querySelectorAll('[data-ct-aula]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (!tela || novaAba(e)) return;
+        e.preventDefault();
+        ct.querySelectorAll('.ct-item').forEach(function (x) { x.classList.toggle('on', x === a); if (x === a) x.setAttribute('aria-current', 'true'); else x.removeAttribute('aria-current'); });
+        ct.querySelector('[data-ct-tema]').textContent = 'Aula completa · ' + a.getAttribute('data-tema');
+        ct.querySelector('[data-ct-titulo]').textContent = a.getAttribute('data-titulo');
+        tocarAula(a.getAttribute('data-ct-aula'), a.getAttribute('data-titulo'));
+        var r = tela.getBoundingClientRect();
+        if (r.top < 70 || r.bottom > window.innerHeight) tela.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    });
+    // short sem capa vertical: o YouTube devolve uma imagem cinza de 120×90 (ou erro); troca por um quadro do vídeo
+    ct.querySelectorAll('.ct-short img').forEach(function (img) {
+      var trocar = function () { if (img.src.indexOf('/oardefault.jpg') > -1) img.src = img.src.replace('/oardefault.jpg', '/oar2.jpg'); };
+      var conferir = function () { if (img.naturalWidth && img.naturalWidth <= 120) trocar(); };
+      img.addEventListener('error', trocar);
+      img.addEventListener('load', conferir);
+      if (img.complete) conferir();
+    });
+    ct.querySelectorAll('[data-ct-short]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (a.classList.contains('tocando')) { e.preventDefault(); return; }
+        if (novaAba(e)) return;
+        e.preventDefault();
+        a.classList.add('tocando');
+        var th = a.querySelector('.th');
+        th.innerHTML = '';
+        th.appendChild(player(a.getAttribute('data-ct-short'), a.querySelector('b').textContent));
+        gtm(a.getAttribute('data-ct-short'), 'short');
+      });
+    });
+  }
 })();

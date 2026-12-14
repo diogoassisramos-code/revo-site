@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="barbell-outline">
+<path id="Vector" d="M1.5 8H14.5" stroke-linecap="round" stroke-linejoin="round" stroke="#2F8F74"/>
+<path id="Vector_2" d="M12.5 4C12.7761 4 13 4.22386 13 4.5V11.5C13 11.7761 12.7761 12 12.5 12C12.2239 12 12 11.7761 12 11.5V4.5C12 4.22386 12.2239 4 12.5 4Z" stroke-linecap="round" stroke-linejoin="round" stroke="#2F8F74"/>
+<path id="Vector_3" d="M3.5 4C3.77614 4 4 4.22386 4 4.5V11.5C4 11.7761 3.77614 12 3.5 12C3.22386 12 3 11.7761 3 11.5V4.5C3 4.22386 3.22386 4 3.5 4Z" stroke-linecap="round" stroke-linejoin="round" stroke="#2F8F74"/>
+<path id="Vector_4" d="M1.25 6C1.38807 6 1.5 6.11193 1.5 6.25V9.75C1.5 9.88807 1.38807 10 1.25 10C1.11193 10 1 9.88807 1 9.75V6.25C1 6.11193 1.11193 6 1.25 6Z" stroke-linecap="round" stroke-linejoin="round" stroke="#2F8F74"/>
+<path id="Vector_5" d="M14.75 6C14.8881 6 15 6.11193 15 6.25V9.75C15 9.88807 14.8881 10 14.75 10C14.6119 10 14.5 9.88807 14.5 9.75V6.25C14.5 6.11193 14.6119 6 14.75 6Z" stroke-linecap="round" stroke-linejoin="round" stroke="#2F8F74"/>
+</g>
+</svg>

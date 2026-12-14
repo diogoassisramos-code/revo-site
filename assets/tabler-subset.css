@@ -18,6 +18,7 @@
 .ti-brand-google-play:before{content:"\ed25"}
 .ti-brand-instagram:before{content:"\ec20"}
 .ti-brand-whatsapp:before{content:"\ec74"}
+.ti-brand-youtube:before{content:"\ec90"}
 .ti-calculator:before{content:"\eb80"}
 .ti-calendar:before{content:"\ea53"}
 .ti-calendar-check:before{content:"\f824"}
@@ -61,6 +62,7 @@
 .ti-paperclip:before{content:"\eb02"}
 .ti-photo:before{content:"\eb0a"}
 .ti-pill:before{content:"\ec44"}
+.ti-player-pause:before{content:"\ed45"}
 .ti-player-play:before{content:"\ed46"}
 .ti-player-play-filled:before{content:"\f691"}
 .ti-plug:before{content:"\ebd9"}

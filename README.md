@@ -14,13 +14,30 @@ Site da Revo (revofit.app), publicado pelo GitHub Pages a partir da branch `main
 
 Os mockups do painel e do app são as telas reais do Figma "Revo - Screen", refeitas em HTML/CSS no tamanho do Figma (painel com 1440px de largura, app 440×956) e reduzidas para caber na página.
 
-- **Home** (seção "Pro consultor" do `index.html`): página **MOCKUPS - SITE** do Figma, com o painel `05 · Resumo` e o app `Hoje · home · iOS`. A janela do painel mostra 1040px de altura; para mudar o recorte, ajuste `.dash`/`.dash-stage` no CSS.
+- **Home** (seção "Pro consultor" do `index.html`): animação da montagem do plano, com as telas da página **Versão revisada pelo Fable** do Figma ("08 · Montagem do plano": `F03 · Plano · Treino` e `F06 · Plano · Revisar e enviar`) e o app `Seu programa · workout-detail · iOS`. Ver "Animação da montagem do plano" abaixo.
 - **Páginas de funcionalidades e LPs**: cada página usa o mockup indicado em `_data/paginas.yml` (`mockup:`), que é um arquivo em `_includes/mock/`. As telas vêm das páginas "DESKTOP - CONSULTOR" e "MOBILE - USUÁRIO" (V3 iOS claro) do Figma. Anamnese, Equipe multidisciplinar, Médicos, Marca própria, Integrações e Implantação não têm tela no Figma e foram montadas com os mesmos componentes.
 - **Peças comuns** ficam em `_includes/mock/painel/` (barra do navegador, menu lateral com `on=`, topo, Resumo) e `_includes/mock/app/` (status bar, barra de abas com `on=`, indicador, tela Hoje). Mudou o menu ou a barra de abas no Figma, muda num lugar só.
 - **Estilo**: classes `.dk-*` (painel) e `.ios-*` (app) no `assets/site.css`, mais uma seção por tela (marcadores `/* [mock: nome] */`).
 - **Escala**: feita pelo `assets/site.js` (`.ux-fit` com `--w`/`--h` para o painel; `[data-fit]` para o app e a home).
 - **Ícones, logo e ilustrações**: exportados do Figma para `assets/mockups/painel/` e `assets/mockups/app/` (um subdiretório por tela).
 - **Imagens do menu** (360×216, mostradas em 120×72): no "Para você", `assets/tela-alunos-menu.jpg` e `assets/tela-cobranca-menu.jpg` são recortes dos mockups `alunos` e `cobranca`; no "Para o aluno", `assets/foto-app-menu.jpg` é um recorte da `foto-app.jpg`. Mudou o mockup, refaça o recorte no mesmo tamanho.
+
+## Animação da montagem do plano (home, seção "Pro consultor")
+
+O consultor monta o Treino A da Ana Paula no painel (adiciona Puxada frontal, Remada curvada e Desenvolvimento militar pela biblioteca e muda o descanso do supino de 60 para 90 s), vai para "Revisar e enviar" e envia. O celular ao lado recebe a notificação "Seu plano foi atualizado" e abre o treino, com os exercícios novos marcados. O ciclo dura uns 20 s e recomeça. Acima do palco, as etapas (01 Você monta o treino, 02 Revisa e envia, 03 O aluno recebe na hora) acompanham o roteiro, com o botão de pausa.
+
+- **Telas**: `_includes/mock/painel/plano.html` (painel "Plano do aluno", F03 e F06 no mesmo lugar), `_includes/mock/app/programa.html` (tela do treino no app) e `_includes/mock/app/notificacao.html` (banner). A tela Hoje é a de sempre (`mock/app/hoje.html`), com `nome`, `iniciais` e `treino` da Ana Paula. Ícones do Figma em `assets/mockups/painel/plano/` e `assets/mockups/app/programa/`.
+- **Estilo**: bloco "ANIMAÇÃO DA MONTAGEM DO PLANO" do `assets/site.css` (classes `.pl-*` do painel, `.ios-pg-*` e `.ios-not` do app, `.mp-*` do palco). O palco tem 1710×1092 px do Figma (painel de 1440 + celular) e é reduzido pelo `[data-fit]`.
+- **Roteiro**: bloco "animação da montagem do plano" do `assets/site.js`. Os tempos ficam nas chamadas `at(ms, ...)`; os textos que mudam (contagem de exercícios, rascunho, descanso) estão nas funções `reset` e `roteiroPainel`.
+- **Comportamento**: só roda com a seção na tela (pausa fora dela e com a aba escondida). No celular (até 760px) o painel some e roda só a parte do aluno. Com "reduzir movimento" ligado no sistema, ou sem JavaScript, fica o estado final: treino montado e o celular no treino.
+
+## Conteúdo gratuito (home, seção "Conteúdo")
+
+Aulas completas e dicas curtas do canal da Revo no YouTube ([@revofitapp](https://www.youtube.com/@revofitapp)), entre Funcionalidades e Preços, com os botões "Inscrever no canal" e "Baixar o ebook grátis" (`/ebook/`).
+
+- **Vídeos**: `_data/conteudo.yml`. Cada vídeo é o ID do link (o que vem depois de `watch?v=` ou `/shorts/`), o título e, nas aulas, o tema. A primeira aula abre no player; as outras ficam na lista ao lado e tocam no player quando clicadas. A capa vem do próprio YouTube.
+- **Desempenho e privacidade**: até o clique a página só carrega a capa; o player (`youtube-nocookie.com`) entra no lugar dela no clique. Sem JavaScript, os links abrem o vídeo no YouTube.
+- **GTM**: cada play dispara `conteudo_play` (com `video_id` e `formato`: `aula` ou `short`).
 
 ## Lançamento (contador e popup de inscrição na home)
 

@@ -1,0 +1,20 @@
+{%- comment -%}
+  Tela "Seu programa · workout-detail · iOS" do app (Figma "Revo - Screen", MOBILE - USUÁRIO, V3 iOS claro):
+  o Treino A que o aluno recebe. Usada na animação da home. Os exercícios com data-novo ganham o selo
+  "Novo" quando o plano chega (classe .novo-on, posta pelo assets/site.js).
+{%- endcomment -%}
+{% include mock/app/status.html %}
+<div class="ios-pg-body">
+<div class="ios-pg-col">
+<div class="ios-pg-back"><span class="ic"><img src="/assets/mockups/app/programa/chevron-forward.svg" width="9" height="16" alt="" loading="lazy"></span>Seu programa</div>
+<div class="ios-pg-hero"><small>Hoje</small><b>Treino A — Superiores</b><div class="ios-pg-stats"><span><b>5</b><small>exercícios</small></span><span><b>17</b><small>séries</small></span><span><b>~34</b><small>minutos</small></span></div></div>
+<span class="ios-pg-k">EXERCÍCIOS · SIGA A SEQUÊNCIA</span>
+<div class="ios-pg-row"><div><span class="n">1</span><span class="nm"><b>Supino reto com barra</b><small>PEITO</small></span><span class="pr"><b>4×8-10</b><small data-mp-desc>90s</small></span></div></div>
+<div class="ios-pg-row"><div><span class="n">2</span><span class="nm"><b>Crucifixo com halteres</b><small>PEITO</small></span><span class="pr"><b>3×10-12</b><small>60s</small></span></div></div>
+<div class="ios-pg-row" data-novo><div><span class="n">3</span><span class="nm"><b>Puxada frontal</b><small>COSTAS</small></span><span class="pr"><b>4×10-12</b><small>75s</small></span></div><span class="ios-pg-novo">Novo</span></div>
+<div class="ios-pg-row" data-novo><div><span class="n">4</span><span class="nm"><b>Remada curvada</b><small>COSTAS</small></span><span class="pr"><b>3×8-10</b><small>90s</small></span></div><span class="ios-pg-novo">Novo</span></div>
+<div class="ios-pg-row" data-novo><div><span class="n">5</span><span class="nm"><b>Desenvolvimento militar</b><small>OMBROS</small></span><span class="pr"><b>3×10-12</b><small>60s</small></span></div><span class="ios-pg-novo">Novo</span></div>
+</div>
+</div>
+<div class="ios-pg-cta"><span>Iniciar treino</span></div>
+{% include mock/app/indicador.html %}
