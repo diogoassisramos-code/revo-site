@@ -3,6 +3,10 @@
   O assets/site.js atualiza os números a cada segundo; quando chega a hora, mostra "ao vivo".
 {%- endcomment -%}
 {%- assign l = site.lancamento -%}
+{%- if l.lista_espera %}
+{%- comment -%} Lista de espera (lancamento.lista_espera no _config.yml): só o selo, sem contador. {%- endcomment %}
+<div class="launch reveal" data-d="2"><span class="launch-lbl"><i class="dot"></i><span>Lista de espera aberta</span></span></div>
+{%- else %}
 <div class="launch reveal" data-d="2" data-lanc-data="{{ l.data }}">
   <span class="launch-lbl"><i class="dot"></i><span class="antes">Lançamento ao vivo · {{ l.quando }}</span><span class="agora">O lançamento está no ar</span></span>
   <div class="cd" aria-hidden="true">
@@ -13,3 +17,4 @@
   </div>
   <span class="sr">Lançamento em {{ l.data | date: "%-d/%-m/%Y" }}, às {{ l.data | date: "%-H" }}h, horário de Brasília.</span>
 </div>
+{%- endif %}

@@ -1,0 +1,26 @@
+---
+# /cadastro: enquanto o cadastro do app não abre, manda para o popup da lista de espera da home (com os UTMs).
+# Os botões "Começar grátis" e "Assinar" da home já abrem o popup direto (assets/site.js); esta página cobre
+# quem chega pelo link (anúncio, bio, link antigo). Abriu o cadastro no app? Apague este arquivo e mude
+# lancamento.lista_espera para false no _config.yml.
+layout: null
+permalink: /cadastro/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{% include gtm-head.html %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lista de espera | Revo</title>
+<link rel="canonical" href="{{ site.url }}/">
+<meta http-equiv="refresh" content="0; url=/#lista-de-espera">
+<script>location.replace('/' + location.search + '#lista-de-espera');</script>
+</head>
+<body>
+{% include gtm-body.html %}
+<p style="font-family:system-ui,sans-serif;padding:24px">O cadastro da Revo ainda não abriu. <a href="/#lista-de-espera">Entre na lista de espera</a>.</p>
+</body>
+</html>

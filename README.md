@@ -45,12 +45,15 @@ O hero da home mostra um contador até o lançamento e o botão "Inscrever no la
 
 - **Tudo no `_config.yml`, bloco `lancamento:`**: data e hora (`data`), texto da data (`quando`), nome na agenda (`titulo`) e `ativo` (`false` tira contador e popup e volta o hero ao normal).
 - **Planilha**: as inscrições vão para a planilha "Leads pré lista" (aba Página1) por um Apps Script. O código e o passo a passo estão em `.github/scripts/lancamento-planilha.gs`: cole na planilha (Extensões > Apps Script), implante como App da Web e coloque a URL (termina em `/exec`) em `planilha_url` no `_config.yml`. Cada linha leva data, os 5 campos, UTMs da visita e a página. A mensagem de sucesso só aparece quando o Apps Script confirma que gravou a linha; sem a URL ou com falha, o popup mostra erro e pede para tentar de novo.
-- **GTM**: abrir o popup dispara `popup_lancamento`; enviar dispara `lead_form` com `form_id: lancamento`.
+- **GTM**: abrir o popup dispara `popup_lancamento`; enviar dispara `lead_form` com `form_id: lancamento` (os dois com `modo`: `lista_espera` ou `lancamento`).
+- **Lista de espera** (`lista_espera: true` no bloco `lancamento:`): o lançamento já passou, então o hero mostra "Lista de espera aberta" e o botão "Entrar na lista de espera", e o popup vira o da lista (sem data e sem "Adicionar à agenda"; no sucesso, botão para baixar o ebook). Como o cadastro do app ainda não existe, os links da home para `/cadastro` ("Começar grátis", "Assinar", lojas) abrem o popup, o "Entrar" e o "Já tenho conta" somem e o `cadastro.html` manda quem chega em `/cadastro` para `/#lista-de-espera` (com os UTMs). O popup abre também por `revofit.app/#lista-de-espera`. Quando o cadastro abrir: `lista_espera: false` e apague o `cadastro.html`.
 - **Arquivos**: `_includes/lancamento/contador.html` e `popup.html`; estilos e comportamento no `assets/site.css` e `assets/site.js` (blocos "lançamento").
 
 ## Ebook (`/ebook/`)
 
 LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para anúncio e bio. O formulário (nome, e-mail, WhatsApp, tipo da operação) grava na planilha **[LEADS] - EBOOK** pelo mesmo código de Apps Script, implantado com a URL em `ebook_planilha_url` (os IDs das duas planilhas ficam no topo do script). O botão "Baixar o ebook (PDF)" só aparece quando o Apps Script confirma que gravou.
+
+- **Qual script grava**: o script da planilha do ebook está com acesso restrito (responde 403 a quem não está logado), então `ebook_planilha_url` aponta para o mesmo script da "Leads pré lista", que grava pelo campo `formulario` (`ebook` vai para a [LEADS] - EBOOK). O formulário tenta `ebook_planilha_url` e, se falhar, `planilha_url`. Para usar de novo o script do ebook, reimplante com "Quem pode acessar: Qualquer pessoa" e volte a URL dele.
 
 - PDF e capa: `assets/ebook/`. Ebook novo: troque o PDF (mesmo nome) e gere a capa de novo (`pdftoppm -f 1 -l 1 -jpeg -scale-to-x 720 -scale-to-y -1 arquivo.pdf capa`).
 - O `robots.txt` bloqueia `/assets/ebook/` para o PDF não aparecer no Google sem passar pelo formulário.
@@ -104,7 +107,7 @@ São 24 páginas, com o texto do doc "Revo: arquitetura e textos das páginas de
 - Para publicar um item confirmado, apague a linha `confirmar:` dele. Se ele não vai existir, apague o item inteiro.
 - Os itens `[roadmap]` entram com selo "em breve" (`em_breve: true`).
 
-**Formulários** (lista de espera de Marca própria, Equipe e Médicos; Agendar implantação; "Falta alguma integração?"): com `form_action` vazio no `_config.yml`, o botão abre o e-mail do visitante já preenchido para `contato_email`. Para receber direto numa ferramenta (Formspree, RD Station, HubSpot...), cole a URL dela em `form_action`. Todo envio dispara o evento `lead_form` no dataLayer (com `form_id`), para medir no GTM.
+**Formulários** (lista de espera de Marca própria, Equipe e Médicos; Agendar implantação; "Falta alguma integração?"): com `form_action` vazio no `_config.yml`, gravam na planilha "Leads pré lista" pelo mesmo Apps Script do popup (`planilha_url`), com o nome do formulário e a página de origem. O script exige e-mail ou WhatsApp, por isso as listas sem e-mail pedem WhatsApp. Se a planilha falhar, o botão abre o e-mail do visitante já preenchido para `contato_email`, para o contato não se perder. Os campos Profissão, Especialidade, Plataforma atual e Ferramenta só ganham coluna depois que o código novo do `.github/scripts/lancamento-planilha.gs` for colado no script e implantado como nova versão. Para receber direto numa ferramenta (Formspree, RD Station, HubSpot...), cole a URL dela em `form_action`. Todo envio dispara o evento `lead_form` no dataLayer (com `form_id`), para medir no GTM.
 
 **Dados que faltam no doc** (os blocos aparecem sozinhos quando preenchidos):
 

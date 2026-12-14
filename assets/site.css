@@ -1343,7 +1343,9 @@ html:has(.lanc-modal[open]){overflow:hidden}
 .pg-form .send button{cursor:pointer}
 .pg-form .note{font-size:12.5px;line-height:1.45;opacity:.72}
 .pg-form .msg{display:none;grid-column:1/-1;font-size:14.5px;line-height:1.5;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.6)}
-.pg-form.sent .msg{display:block}
+.pg-form.sent .msg.mail,.pg-form.ok .msg.ok{display:block}
+.pg-form.ok>label,.pg-form.ok .send{display:none}
+.pg-form.sending .send button{opacity:.6;pointer-events:none}
 .pg-form.inline{grid-template-columns:minmax(0,1fr) auto;align-items:end}
 .pg-form.inline .send{grid-column:auto;margin:0}
 @media (max-width:560px){.pg-form,.pg-form.inline{grid-template-columns:1fr}.pg-form.inline .send{grid-column:1/-1}}

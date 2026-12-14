@@ -37,7 +37,8 @@
 {% include gtm-body.html %}
 
 <!-- ============ NAV ============ -->
-{% include nav.html cta="/cadastro" login="/login" %}
+{%- comment -%} Lista de espera: sem "Entrar" (o /login ainda não existe); "Começar grátis" abre o popup (assets/site.js). {%- endcomment %}
+{% if site.lancamento.ativo and site.lancamento.lista_espera %}{% include nav.html cta="/cadastro" login="" %}{% else %}{% include nav.html cta="/cadastro" login="/login" %}{% endif %}
 
 <main>
 
@@ -50,8 +51,13 @@
     {%- if site.lancamento.ativo %}
     {% include lancamento/contador.html %}
     <div class="hero-ctas reveal" data-d="3">
+      {%- if site.lancamento.lista_espera %}
+      <button class="wave" type="button" data-lanc-open aria-haspopup="dialog" aria-controls="lancamento"><span class="btn lg">Entrar na lista de espera <i class="tri"></i></span></button>
+      <a class="mlink" href="#como-funciona">Ver como funciona <i class="tri"></i></a>
+      {%- else %}
       <button class="wave" type="button" data-lanc-open aria-haspopup="dialog" aria-controls="lancamento"><span class="btn lg">Inscrever no lançamento <i class="tri"></i></span></button>
       <a class="mlink" href="/cadastro">Começar grátis <i class="tri"></i></a>
+      {%- endif %}
     </div>
     {%- else %}
     <div class="hero-ctas reveal" data-d="2">
@@ -397,7 +403,7 @@
         <p class="lead reveal" data-d="2">Grátis até 5 alunos, sem cartão pra começar. Ele paga pelo link e você saca o saldo via PIX.</p>
         <div class="btns reveal" data-d="3">
           <a class="wave" href="/cadastro"><span class="btn lg">Começar grátis <i class="tri"></i></span></a>
-          <a class="mlink" href="/login">Já tenho conta <i class="tri"></i></a>
+          {%- unless site.lancamento.lista_espera %}<a class="mlink" href="/login">Já tenho conta <i class="tri"></i></a>{% endunless %}
         </div>
       </div>
       <figure class="photo reveal" data-d="2">
@@ -427,7 +433,7 @@
       </div>
       {% include footer-produto.html blog=true %}
       {% include footer-para-quem.html %}
-      <div class="fcol"><span class="ttl">Conta</span><a href="/login">Entrar</a><a href="/cadastro">Criar conta</a><a href="/aluno">Área do aluno</a></div>
+      {% if site.lancamento.ativo and site.lancamento.lista_espera %}<div class="fcol"><span class="ttl">Conta</span><a href="/#lista-de-espera" data-lanc-open>Lista de espera</a><a href="/ebook/">Ebook grátis</a></div>{% else %}<div class="fcol"><span class="ttl">Conta</span><a href="/login">Entrar</a><a href="/cadastro">Criar conta</a><a href="/aluno">Área do aluno</a></div>{% endif %}
       <div class="fcol"><span class="ttl">Legal</span><a href="/termos">Termos de uso</a><a href="/privacidade">Política de privacidade</a><a href="mailto:suporte@revo.app">suporte@revo.app</a></div>
     </div>
     <div class="footer-bot">
