@@ -48,6 +48,11 @@ O hero da home mostra um contador até o lançamento e o botão "Inscrever no la
 - **GTM**: abrir o popup dispara `popup_lancamento`; enviar dispara `lead_form` com `form_id: lancamento` (os dois com `modo`: `lista_espera` ou `lancamento`).
 - **Lista de espera** (`lista_espera: true` no bloco `lancamento:`): o lançamento já passou, então o hero mostra "Lista de espera aberta" e o botão "Entrar na lista de espera", e o popup vira o da lista (sem data e sem "Adicionar à agenda"; no sucesso, botão para baixar o ebook). Como o cadastro do app ainda não existe, os links da home para `/cadastro` ("Começar grátis", "Assinar", lojas) abrem o popup, o "Entrar" e o "Já tenho conta" somem e o `cadastro.html` manda quem chega em `/cadastro` para `/#lista-de-espera` (com os UTMs). O popup abre também por `revofit.app/#lista-de-espera`. Quando o cadastro abrir: `lista_espera: false` e apague o `cadastro.html`.
 - **Arquivos**: `_includes/lancamento/contador.html` e `popup.html`; estilos e comportamento no `assets/site.css` e `assets/site.js` (blocos "lançamento").
+- **Hero da lista de espera**: com `lista_espera: true`, o selo "Lista de espera aberta" fica no topo do hero e, no lugar do botão, entra o campo de e-mail "Entre na lista de espera" (com o bônus do ebook). O e-mail digitado abre o popup já preenchido, com o cursor no nome; vazio também abre. O `popup_lancamento` vindo daí leva `origem: hero_email`.
+
+## Hero com foto (home)
+
+Fundo do hero: foto de céu azul em ângulo baixo gerada no Higgsfield (coach sorrindo para o celular), em `assets/hero-ceu-1024.webp`, `-1536.webp`, `-2048.webp` e `hero-ceu-1536.jpg` (fallback). No desktop a foto fica à direita e o céu continua à esquerda pelo degradê do `.hero.ceu` (cores tiradas da borda da foto); até 999px ela desce para baixo do texto. Trocou a foto: gere os 4 arquivos com o mesmo nome (4:3) e confira as cores do degradê no bloco "hero com foto de céu" do `assets/site.css`.
 
 ## Ebook (`/ebook/`)
 

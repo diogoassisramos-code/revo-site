@@ -14,6 +14,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" as="image" type="image/webp" imagesrcset="/assets/hero-ceu-1024.webp 1024w, /assets/hero-ceu-1536.webp 1536w, /assets/hero-ceu-2048.webp 2048w" imagesizes="(max-width:999px) 720px, 134vh" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Revo">
 <meta property="og:locale" content="pt_BR">
@@ -43,21 +44,44 @@
 <main>
 
 <!-- ============ HERO ============ -->
-<section id="topo" class="hero">
+{%- comment -%}
+  Hero com foto de céu azul em ângulo baixo (Higgsfield, coach olhando o celular). A foto fica à direita e o céu
+  continua à esquerda pelo degradê do .hero.ceu (assets/site.css, bloco "hero com foto de céu"); no celular e no tablet
+  ela desce para baixo do texto. Arquivos: assets/hero-ceu-*.webp (1024, 1536 e 2048) e hero-ceu-1536.jpg.
+  Lista de espera (lancamento.lista_espera): o selo "Lista de espera aberta" sobe para o topo e o e-mail digitado no
+  hero abre o popup já preenchido (form[data-lanc-email], assets/site.js).
+{%- endcomment %}
+{%- assign espera = false -%}{%- if site.lancamento.ativo and site.lancamento.lista_espera -%}{%- assign espera = true -%}{%- endif %}
+<section id="topo" class="hero ceu" data-nav="dark">
+  <div class="hero-bg" aria-hidden="true">
+    <picture>
+      <source type="image/webp" srcset="/assets/hero-ceu-1024.webp 1024w, /assets/hero-ceu-1536.webp 1536w, /assets/hero-ceu-2048.webp 2048w" sizes="(max-width:999px) 720px, 134vh">
+      <img src="/assets/hero-ceu-1536.jpg" alt="" width="2048" height="1536" fetchpriority="high" decoding="async">
+    </picture>
+  </div>
   <div class="hero-in">
-    <span class="eyebrow reveal"><i class="mk"></i>Plataforma para consultores fitness</span>
+    {%- if espera %}
+    <span class="hero-badge reveal"><i class="dot"></i><b>Lista de espera aberta</b><span class="ctx">Para consultores fitness</span></span>
+    {%- else %}
+    <span class="eyebrow inv reveal"><i class="mk"></i>Plataforma para consultores fitness</span>
+    {%- endif %}
     <h1 class="display h-hero" data-split>Entregue treino, dieta e protocolo. <br class="d"><em>Receba todo mês sem cobrar ninguém.</em></h1>
     <p class="lead hero-sub reveal" data-d="1">O app de gestão da sua consultoria: seus alunos recebem tudo num lugar só, pagam de forma recorrente e você escala sem correr atrás de pagamento.</p>
-    {%- if site.lancamento.ativo %}
+    {%- if espera %}
+    <form class="hero-lista reveal" data-d="2" data-lanc-email action="#lista-de-espera">
+      <p class="hl-tit"><b>Entre na lista de espera</b> e seja chamado assim que abrir a sua vaga.</p>
+      <div class="hl-row">
+        <label class="sr" for="hero-email">Seu e-mail</label>
+        <input id="hero-email" type="email" placeholder="Seu melhor e-mail" autocomplete="email" maxlength="160">
+        <button class="btn lg" type="submit" aria-haspopup="dialog" aria-controls="lancamento">Entrar na lista <i class="tri"></i></button>
+      </div>
+      <p class="hl-bonus"><img src="/assets/ebook/capa.jpg" alt="" width="26" height="36" loading="lazy"><span>Bônus: o ebook <b>A consultoria online que fatura todo mês</b>, grátis ao entrar.</span></p>
+    </form>
+    {%- elsif site.lancamento.ativo %}
     {% include lancamento/contador.html %}
     <div class="hero-ctas reveal" data-d="3">
-      {%- if site.lancamento.lista_espera %}
-      <button class="wave" type="button" data-lanc-open aria-haspopup="dialog" aria-controls="lancamento"><span class="btn lg">Entrar na lista de espera <i class="tri"></i></span></button>
-      <a class="mlink" href="#como-funciona">Ver como funciona <i class="tri"></i></a>
-      {%- else %}
       <button class="wave" type="button" data-lanc-open aria-haspopup="dialog" aria-controls="lancamento"><span class="btn lg">Inscrever no lançamento <i class="tri"></i></span></button>
       <a class="mlink" href="/cadastro">Começar grátis <i class="tri"></i></a>
-      {%- endif %}
     </div>
     {%- else %}
     <div class="hero-ctas reveal" data-d="2">

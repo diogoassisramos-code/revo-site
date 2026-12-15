@@ -4,7 +4,8 @@
 {%- endcomment -%}
 {%- assign l = site.lancamento -%}
 {%- if l.lista_espera %}
-{%- comment -%} Lista de espera (lancamento.lista_espera no _config.yml): só o selo, sem contador. {%- endcomment %}
+{%- comment -%} Lista de espera (lancamento.lista_espera no _config.yml): só o selo, sem contador. A home não usa mais este ramo:
+     no modo lista de espera o index.html mostra o selo no topo do hero e o campo de e-mail. {%- endcomment %}
 <div class="launch reveal" data-d="2"><span class="launch-lbl"><i class="dot"></i><span>Lista de espera aberta</span></span></div>
 {%- else %}
 <div class="launch reveal" data-d="2" data-lanc-data="{{ l.data }}">

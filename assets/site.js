@@ -196,16 +196,31 @@
     var peloLink = function () { return location.hash === '#lancamento' || location.hash === '#lista-de-espera'; };
     var lf = dlg.querySelector('form'), wa = lf.querySelector('[name="whatsapp"]');
     window.dataLayer = window.dataLayer || [];
-    var abrir = function () {
+    var abrir = function (origem) {
       if (dlg.open) return;
       dlg.showModal();
-      window.dataLayer.push({ event: 'popup_lancamento', modo: lista ? 'lista_espera' : 'lancamento' });
+      var ev = { event: 'popup_lancamento', modo: lista ? 'lista_espera' : 'lancamento' };
+      if (typeof origem === 'string') ev.origem = origem;
+      window.dataLayer.push(ev);
     };
     var fechar = function () { dlg.close(); };
     document.querySelectorAll('[data-lanc-open], a[href="#lancamento"], a[href="#lista-de-espera"], a[href="/#lista-de-espera"]' + (lista ? ', a[href="/cadastro"]' : '')).forEach(function (b) {
       b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
     });
     dlg.querySelectorAll('[data-lanc-close]').forEach(function (b) { b.addEventListener('click', fechar); });
+    // hero: e-mail da lista de espera (form[data-lanc-email]). Abre o popup com o e-mail já preenchido e o cursor no nome.
+    // Vazio também abre (o popup pede o e-mail). O campo do hero não tem name: sem JavaScript, o e-mail não vai para a URL.
+    document.querySelectorAll('form[data-lanc-email]').forEach(function (f) {
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!f.reportValidity()) return;
+        var em = f.querySelector('input[type="email"]'), alvo = lf.querySelector('[name="email"]');
+        if (em && alvo && em.value.trim()) alvo.value = em.value.trim();
+        abrir('hero_email');
+        var nome = lf.querySelector('[name="nome"]');
+        if (nome && !nome.value) nome.focus();
+      });
+    });
     // clique no fundo escuro fecha (só se o clique começou e terminou fora da caixa)
     var downFora = false;
     dlg.addEventListener('mousedown', function (e) { downFora = e.target === dlg; });
