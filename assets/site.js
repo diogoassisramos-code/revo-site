@@ -499,11 +499,10 @@
     });
   }
 
-  // home: conteúdo gratuito ([data-ct]). Até o clique só aparece a capa do YouTube; no clique entra o player
-  // (youtube-nocookie) no lugar dela. As aulas da lista tocam no player grande. Cada play vai para o GTM.
+  // home: conteúdo gratuito ([data-ct]). Aulas lado a lado; até o clique só aparece a capa do YouTube, e no clique
+  // o player (youtube-nocookie) entra no lugar dela, dentro do próprio card. Cada play vai para o GTM.
   var ct = document.querySelector('[data-ct]');
   if (ct) {
-    var tela = ct.querySelector('[data-ct-tela]');
     var player = function (id, titulo) {
       var f = document.createElement('iframe');
       f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1';
@@ -518,51 +517,40 @@
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: 'conteudo_play', video_id: id, formato: formato, video_title: titulo || '' });
     };
-    var tocarAula = function (id, titulo) {
-      tela.innerHTML = '';
-      tela.appendChild(player(id, titulo));
-      gtm(id, 'aula', titulo);
+    var parar = function (a) {
+      if (a._capa) a.querySelector('.th').innerHTML = a._capa;
+      a.classList.remove('tocando');
     };
-    var capa = tela && tela.querySelector('[data-ct-play]');
-    if (capa) {
-      capa.addEventListener('click', function (e) {
-        if (novaAba(e)) return;
-        e.preventDefault();
-        var on = ct.querySelector('.ct-item.on');
-        tocarAula(capa.getAttribute('data-ct-play'), on ? on.getAttribute('data-titulo') : '');
-      });
-    }
-    ct.querySelectorAll('[data-ct-aula]').forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        if (!tela || novaAba(e)) return;
-        e.preventDefault();
-        ct.querySelectorAll('.ct-item').forEach(function (x) { x.classList.toggle('on', x === a); if (x === a) x.setAttribute('aria-current', 'true'); else x.removeAttribute('aria-current'); });
-        ct.querySelector('[data-ct-tema]').textContent = 'Aula completa · ' + a.getAttribute('data-tema');
-        ct.querySelector('[data-ct-titulo]').textContent = a.getAttribute('data-titulo');
-        tocarAula(a.getAttribute('data-ct-aula'), a.getAttribute('data-titulo'));
-        var r = tela.getBoundingClientRect();
-        if (r.top < 70 || r.bottom > window.innerHeight) tela.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      });
-    });
-    // short sem capa vertical: o YouTube devolve uma imagem cinza de 120×90 (ou erro); troca por um quadro do vídeo
-    ct.querySelectorAll('.ct-short img').forEach(function (img) {
-      var trocar = function () { if (img.src.indexOf('/oardefault.jpg') > -1) img.src = img.src.replace('/oardefault.jpg', '/oar2.jpg'); };
-      var conferir = function () { if (img.naturalWidth && img.naturalWidth <= 120) trocar(); };
-      img.addEventListener('error', trocar);
-      img.addEventListener('load', conferir);
-      if (img.complete) conferir();
-    });
-    ct.querySelectorAll('[data-ct-short]').forEach(function (a) {
+    ct.querySelectorAll('[data-ct-video]').forEach(function (a) {
       a.addEventListener('click', function (e) {
         if (a.classList.contains('tocando')) { e.preventDefault(); return; }
         if (novaAba(e)) return;
         e.preventDefault();
-        a.classList.add('tocando');
-        var th = a.querySelector('.th');
+        ct.querySelectorAll('.ct-video.tocando').forEach(parar); // uma aula tocando por vez
+        var th = a.querySelector('.th'), id = a.getAttribute('data-ct-video'), titulo = a.getAttribute('data-titulo');
+        a._capa = th.innerHTML;
         th.innerHTML = '';
-        th.appendChild(player(a.getAttribute('data-ct-short'), a.querySelector('b').textContent));
-        gtm(a.getAttribute('data-ct-short'), 'short', a.querySelector('b').textContent);
+        th.appendChild(player(id, titulo));
+        a.classList.add('tocando');
+        gtm(id, 'aula', titulo);
       });
     });
+    // setas da fileira: andam um card por vez e somem nas pontas
+    var row = ct.querySelector('[data-ct-row]'), prev = ct.querySelector('[data-ct-prev]'), next = ct.querySelector('[data-ct-next]');
+    if (row && prev && next) {
+      var passo = function (dir) {
+        var li = row.querySelector('li');
+        row.scrollBy({ left: dir * (li.offsetWidth + parseFloat(getComputedStyle(row).columnGap || 16)), behavior: 'smooth' });
+      };
+      var setas = function () {
+        prev.disabled = row.scrollLeft <= 2;
+        next.disabled = row.scrollLeft + row.clientWidth >= row.scrollWidth - 2;
+      };
+      prev.addEventListener('click', function () { passo(-1); });
+      next.addEventListener('click', function () { passo(1); });
+      row.addEventListener('scroll', setas, { passive: true });
+      window.addEventListener('resize', setas);
+      setas();
+    }
   }
 })();

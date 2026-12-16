@@ -302,10 +302,9 @@
 </section>
 
 <!-- ============ CONTEÚDO GRATUITO ============ -->
-<!-- Aulas e dicas do canal da Revo no YouTube. Vídeos e textos em _data/conteudo.yml; estilos e comportamento
+<!-- Aulas completas do canal da Revo no YouTube, lado a lado. Vídeos e textos em _data/conteudo.yml; estilos e comportamento
      nos blocos "conteúdo gratuito" do assets/site.css e do assets/site.js (o vídeo só carrega no clique). -->
 {%- assign ct = site.data.conteudo -%}
-{%- assign aula1 = ct.aulas | first %}
 <section id="conteudo" class="conteudo" data-ct>
   <div class="panel" data-nav="dark">
     <div class="ct-head">
@@ -322,31 +321,18 @@
       </div>
     </div>
 
-    <div class="ct-aulas reveal">
-      <div class="ct-player">
-        <div class="ct-tela" data-ct-tela>
-          <a class="ct-capa" href="https://www.youtube.com/watch?v={{ aula1.id }}" target="_blank" rel="noopener" data-ct-play="{{ aula1.id }}" aria-label="Assistir à aula: {{ aula1.titulo }}">
-            <img src="https://i.ytimg.com/vi/{{ aula1.id }}/maxresdefault.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async">
-            <span class="ct-btn" aria-hidden="true"><i class="ti ti-player-play-filled"></i></span>
-          </a>
+    <div class="ct-videos reveal">
+      <div class="ct-v-head">
+        <span class="eyebrow inv"><i class="mk"></i>Aulas completas</span>
+        <div class="ct-v-nav">
+          <a class="mlink" href="{{ ct.canal }}/videos" target="_blank" rel="noopener">Ver todas no canal <i class="tri"></i></a>
+          <button class="ct-v-btn prev" type="button" data-ct-prev aria-label="Aulas anteriores" disabled><i class="ti ti-chevron-right"></i></button>
+          <button class="ct-v-btn" type="button" data-ct-next aria-label="Próximas aulas"><i class="ti ti-chevron-right"></i></button>
         </div>
-        <div class="ct-meta"><span class="ct-tema" data-ct-tema>Aula completa · {{ aula1.tema }}</span><h3 data-ct-titulo>{{ aula1.titulo }}</h3></div>
       </div>
-      <ol class="ct-lista" aria-label="Aulas do canal">
+      <ul class="ct-v-row" data-ct-row aria-label="Aulas do canal">
         {%- for a in ct.aulas %}
-        <li><a class="ct-item{% if forloop.first %} on{% endif %}" href="https://www.youtube.com/watch?v={{ a.id }}" target="_blank" rel="noopener" data-ct-aula="{{ a.id }}" data-tema="{{ a.tema }}" data-titulo="{{ a.titulo }}"{% if forloop.first %} aria-current="true"{% endif %}><span class="th"><img src="https://i.ytimg.com/vi/{{ a.id }}/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" decoding="async"></span><span class="tx"><span class="ct-tema">{{ a.tema }}</span><b>{{ a.titulo }}</b></span></a></li>
-        {%- endfor %}
-      </ol>
-    </div>
-
-    <div class="ct-shorts">
-      <div class="ct-sh-head reveal">
-        <span class="eyebrow inv"><i class="mk"></i>Dicas em 1 minuto</span>
-        <a class="mlink" href="{{ ct.canal }}/shorts" target="_blank" rel="noopener">Ver todos os shorts <i class="tri"></i></a>
-      </div>
-      <ul class="ct-sh-row reveal" data-d="1">
-        {%- for v in ct.shorts %}
-        <li><a class="ct-short" href="https://www.youtube.com/shorts/{{ v.id }}" target="_blank" rel="noopener" data-ct-short="{{ v.id }}" aria-label="Assistir: {{ v.titulo }}"><span class="th"><img src="https://i.ytimg.com/vi/{{ v.id }}/{{ v.capa | default: 'oardefault' }}.jpg" width="1080" height="1920" alt="" loading="lazy" decoding="async"><span class="ct-btn sm" aria-hidden="true"><i class="ti ti-player-play-filled"></i></span></span><b>{{ v.titulo }}</b></a></li>
+        <li><a class="ct-video" href="https://www.youtube.com/watch?v={{ a.id }}" target="_blank" rel="noopener" data-ct-video="{{ a.id }}" data-titulo="{{ a.titulo }}" aria-label="Assistir à aula: {{ a.titulo }}"><span class="th"><img src="https://i.ytimg.com/vi/{{ a.id }}/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"><span class="ct-btn" aria-hidden="true"><i class="ti ti-player-play-filled"></i></span></span><span class="tx"><span class="ct-tema">{{ a.tema }}</span><b>{{ a.titulo }}</b></span></a></li>
         {%- endfor %}
       </ul>
     </div>
