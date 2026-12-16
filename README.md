@@ -83,6 +83,7 @@ O GTM está em **todas** as páginas: LP, home do blog, categorias e todos os ar
 - Artigos novos em `_posts/` já usam esse layout automaticamente; não precisa fazer nada.
 - Página nova fora do blog: use `layout: default` no front matter. Se for um HTML próprio (como o `index.html`), coloque `---` / `---` no topo e as linhas `{% include gtm-head.html %}` logo após `<head>` e `{% include gtm-body.html %}` logo após `<body>`.
 - Rede de segurança: o workflow `checar-gtm` gera o site a cada push e fica vermelho se alguma página estiver sem GTM, listando qual.
+- Links com UTM: o certo é o UTM antes do `#` (`revofit.app/?utm_source=ig#lista-de-espera`). Se vier depois (`revofit.app/#lista-de-espera?utm_source=ig`), um script no topo do `_includes/gtm-head.html` move o UTM para antes do `#` antes do GTM rodar, para o GA4, o popup e a planilha de leads lerem a origem.
 
 ## Calendário editorial
 

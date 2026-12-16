@@ -5,7 +5,13 @@
   Este é o código oficial do GTM (o push de 'gtm.start' com event 'gtm.js' é o que faz o contêiner rodar).
   Não troque pela versão no formato gtag ('<script async src=".../gtm.js?id=...">' + gtag('js', ...)):
   com ela o evento gtm.js não acontece, nenhuma tag dispara e o GTM acusa "A tag parou de enviar dados".
+
+  Antes do GTM: UTM escrito depois do # (ex.: revofit.app/#lista-de-espera?utm_source=ig) volta para antes do #
+  (revofit.app/?utm_source=ig#lista-de-espera). Depois do # o GA4 não lê os UTMs e conta a visita como "direto";
+  o popup da lista de espera e a planilha de leads também não. Tem que rodar antes do GTM, que lê a URL no page_view.
 {%- endcomment -%}
+<script>(function(l){var m=/^(#[^?&]*)[?&](.+)$/.exec(l.hash);if(!m||!/(^|&)utm_/.test(m[2])||!history.replaceState)return;
+history.replaceState(history.state,'',l.pathname+(l.search?l.search+'&':'?')+m[2]+(m[1]=='#'?'':m[1]));})(location);</script>
 {%- if site.gtm_id and site.gtm_id != "" -%}
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
