@@ -976,14 +976,14 @@ html:has(.lanc-modal[open]){overflow:hidden}
 /* ============================================================
    APP DO ALUNO — green panel with phone + rows
    ============================================================ */
-.app{padding:0 16px clamp(72px,8vw,112px)}
-.app .panel{background:var(--green);color:#fff;display:flex;flex-direction:column;gap:clamp(48px,6vw,88px);overflow:hidden;position:relative}
-.app-head{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:clamp(28px,5vw,96px);align-items:center}
+.app{padding:0}
+.app .panel{border-radius:0;padding-block:clamp(72px,8vw,120px);background:var(--green);color:#fff;display:flex;flex-direction:column;gap:clamp(48px,6vw,88px);overflow:hidden;position:relative}
+.app-head{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:clamp(28px,5vw,96px);align-items:center}
 .app .text{display:flex;flex-direction:column;gap:22px;align-items:flex-start;max-width:640px}
 .app .text p{color:rgba(255,255,255,.76);max-width:520px}
 .app .text h2{color:#fff}
-.phone-player{width:232px;margin:0 auto;position:relative}
-.phone-player .shell{background:var(--dark);border-radius:40px;padding:8px;box-shadow:0 30px 60px rgba(2,33,40,.35),inset 0 0 0 1px rgba(255,255,255,.1);color:var(--ink)}
+.phone-player{width:264px;margin:0 auto;position:relative}
+.phone-player .ux-phone{box-shadow:0 30px 60px rgba(2,33,40,.35),inset 0 0 0 1px rgba(255,255,255,.1)}
 .app-block{display:flex;flex-direction:column;gap:22px}
 .app-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .acard{border-radius:var(--r);padding:20px 20px 24px;background:rgba(255,255,255,.07);display:flex;flex-direction:column;gap:10px;}
@@ -1020,7 +1020,7 @@ html:has(.lanc-modal[open]){overflow:hidden}
 .store i{font-size:16px}
 @media (max-width:1180px){.app-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:900px){.app-flow{grid-template-columns:1fr;row-gap:28px}.app-report{grid-template-columns:1fr}}
-@media (max-width:760px){.app{padding:0 10px 64px}.app-head{grid-template-columns:1fr}.app-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.app-head{grid-template-columns:1fr}.app-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:520px){.app-cards{grid-template-columns:1fr}.acard{min-height:0}.acard h3{margin-top:14px}}
 
 /* ============================================================

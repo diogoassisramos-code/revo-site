@@ -48,6 +48,9 @@ defaults:
     values: { layout: funcionalidade, grupo: painel, hero: gelo }
   - scope: { path: "para" }
     values: { layout: profissao, grupo: profissao, hero: escuro }
+  # PDF do ebook: bloqueado no robots.txt (só sai pelo formulário), então fica fora do sitemap.
+  - scope: { path: "assets/ebook" }
+    values: { sitemap: false }
 
 # Categorias do blog (slug: nome exibido). Use o slug no campo "categoria" do post.
 categorias:

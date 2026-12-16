@@ -204,8 +204,15 @@
       window.dataLayer.push(ev);
     };
     var fechar = function () { dlg.close(); };
-    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"], a[href="#lista-de-espera"], a[href="/#lista-de-espera"]' + (lista ? ', a[href="/cadastro"]' : '')).forEach(function (b) {
-      b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
+    // origem do clique (vai para o GA4 como parâmetro "origem"): menu, rodapé ou o id da seção do botão
+    var origemDe = function (el) {
+      if (el.closest('header.nav')) return 'menu';
+      if (el.closest('footer')) return 'rodape';
+      var sec = el.closest('section[id]');
+      return sec ? sec.id : 'pagina';
+    };
+    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"], a[href="#lista-de-espera"], a[href="/#lista-de-espera"]' + (lista ? ', a[href="/cadastro"], a[href="/cadastro/"]' : '')).forEach(function (b) {
+      b.addEventListener('click', function (e) { e.preventDefault(); abrir(origemDe(b)); });
     });
     dlg.querySelectorAll('[data-lanc-close]').forEach(function (b) { b.addEventListener('click', fechar); });
     // hero: e-mail da lista de espera (form[data-lanc-email]). Abre o popup com o e-mail já preenchido e o cursor no nome.
@@ -228,8 +235,8 @@
     dlg.addEventListener('close', function () {
       if (peloLink()) history.replaceState(null, '', location.pathname + location.search);
     });
-    if (peloLink()) abrir();
-    window.addEventListener('hashchange', function () { if (peloLink()) abrir(); });
+    if (peloLink()) abrir('link_direto');
+    window.addEventListener('hashchange', function () { if (peloLink()) abrir('link_direto'); });
 
     // WhatsApp: máscara (11) 91234-5678 e mínimo de 10 dígitos com DDD. Número com +DDI de fora fica livre.
     var waOk = function () {
@@ -507,14 +514,14 @@
       return f;
     };
     var novaAba = function (e) { return e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button > 0; }; // deixa abrir no YouTube
-    var gtm = function (id, formato) {
+    var gtm = function (id, formato, titulo) {
       window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'conteudo_play', video_id: id, formato: formato });
+      window.dataLayer.push({ event: 'conteudo_play', video_id: id, formato: formato, video_title: titulo || '' });
     };
     var tocarAula = function (id, titulo) {
       tela.innerHTML = '';
       tela.appendChild(player(id, titulo));
-      gtm(id, 'aula');
+      gtm(id, 'aula', titulo);
     };
     var capa = tela && tela.querySelector('[data-ct-play]');
     if (capa) {
@@ -554,7 +561,7 @@
         var th = a.querySelector('.th');
         th.innerHTML = '';
         th.appendChild(player(a.getAttribute('data-ct-short'), a.querySelector('b').textContent));
-        gtm(a.getAttribute('data-ct-short'), 'short');
+        gtm(a.getAttribute('data-ct-short'), 'short', a.querySelector('b').textContent);
       });
     });
   }
