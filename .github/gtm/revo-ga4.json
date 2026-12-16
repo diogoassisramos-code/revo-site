@@ -1,0 +1,661 @@
+{
+  "exportFormatVersion": 2,
+  "exportTime": "2026-12-16 14:30:00",
+  "containerVersion": {
+    "path": "accounts/6403355298/containers/285785340/versions/0",
+    "accountId": "6403355298",
+    "containerId": "285785340",
+    "containerVersionId": "0",
+    "container": {
+      "path": "accounts/6403355298/containers/285785340",
+      "accountId": "6403355298",
+      "containerId": "285785340",
+      "name": "revofit.app",
+      "publicId": "GTM-WFPHQZKJ",
+      "usageContext": [
+        "WEB"
+      ],
+      "fingerprint": "1797000000000",
+      "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6403355298/containers/285785340/workspaces?apiLink=container",
+      "features": {
+        "supportUserPermissions": true,
+        "supportEnvironments": true,
+        "supportWorkspaces": true,
+        "supportGtagConfigs": false,
+        "supportBuiltInVariables": true,
+        "supportClients": false,
+        "supportFolders": true,
+        "supportTags": true,
+        "supportTemplates": true,
+        "supportTriggers": true,
+        "supportVariables": true,
+        "supportVersions": true,
+        "supportZones": true,
+        "supportTransformations": false
+      },
+      "tagIds": [
+        "GTM-WFPHQZKJ"
+      ]
+    },
+    "tag": [
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "13",
+        "name": "GA4 - Google tag (todas as páginas)",
+        "type": "googtag",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "tagId",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "firingTriggerId": [
+          "2147479573"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "14",
+        "name": "GA4 - generate_lead (formulários)",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_id"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_id}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "modo"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - modo}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "profissao"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - profissao}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "generate_lead"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "firingTriggerId": [
+          "10"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "15",
+        "name": "GA4 - abriu_lista_espera (popup)",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "modo"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - modo}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "origem"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - origem}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "abriu_lista_espera"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "firingTriggerId": [
+          "11"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "16",
+        "name": "GA4 - video_start (conteúdo gratuito)",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "video_provider"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "youtube"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "video_url"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "https://www.youtube.com/watch?v={{DLV - video_id}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "video_title"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - video_title}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "formato"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - formato}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "video_start"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "firingTriggerId": [
+          "12"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
+      }
+    ],
+    "trigger": [
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "triggerId": "10",
+        "name": "Evento - lead_form",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "lead_form"
+              }
+            ]
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "triggerId": "11",
+        "name": "Evento - popup_lancamento",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "popup_lancamento"
+              }
+            ]
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "triggerId": "12",
+        "name": "Evento - conteudo_play",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "conteudo_play"
+              }
+            ]
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20"
+      }
+    ],
+    "variable": [
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "1",
+        "name": "GA4 - ID de medição",
+        "type": "c",
+        "parameter": [
+          {
+            "type": "TEMPLATE",
+            "key": "value",
+            "value": "G-XXXXXXXXXX"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "2",
+        "name": "DLV - form_id",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "form_id"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "3",
+        "name": "DLV - modo",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "modo"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "4",
+        "name": "DLV - origem",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "origem"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "5",
+        "name": "DLV - profissao",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "profissao"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "6",
+        "name": "DLV - video_id",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "video_id"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "7",
+        "name": "DLV - formato",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "formato"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "variableId": "8",
+        "name": "DLV - video_title",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "video_title"
+          }
+        ],
+        "fingerprint": "1797000000000",
+        "parentFolderId": "20",
+        "formatValue": {}
+      }
+    ],
+    "folder": [
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "folderId": "20",
+        "name": "GA4",
+        "fingerprint": "1797000000000"
+      }
+    ],
+    "builtInVariable": [
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "type": "PAGE_URL",
+        "name": "Page URL"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "type": "PAGE_HOSTNAME",
+        "name": "Page Hostname"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "type": "PAGE_PATH",
+        "name": "Page Path"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "type": "REFERRER",
+        "name": "Referrer"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "type": "EVENT",
+        "name": "Event"
+      }
+    ],
+    "fingerprint": "1797000000000",
+    "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6403355298/containers/285785340/workspaces?apiLink=container"
+  }
+}
