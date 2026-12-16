@@ -195,6 +195,10 @@ form.addEventListener('submit', async (e) => {
   }
   if (!gravou) {
     console.error('Lead do ebook não gravado:', motivo);
+    const m = /abort/i.test(motivo) ? 'timeout' : /failed to fetch|networkerror|load failed|network/i.test(motivo) ? 'rede'
+      : /json|unexpected token|resposta sem ok/i.test(motivo) ? 'sem_resposta_valida' : String(motivo).slice(0, 100);
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'lead_form_erro', form_id: 'ebook', motivo: m });
     btn.disabled = false; btn.textContent = 'Quero o material';
     err.textContent = 'Não conseguimos registrar seus dados agora. Tente de novo em instantes.';
     err.hidden = false;
@@ -206,5 +210,6 @@ form.addEventListener('submit', async (e) => {
   pronto(data.nome);
 });
 </script>
+{% include cookies.html %}
 </body>
 </html>

@@ -1,0 +1,67 @@
+{%- comment -%}
+  Aviso de cookies (LGPD) + Consent Mode v2. Vai antes do </body> em todas as páginas com GTM
+  (index.html, ebook.html, convite.html e os layouts default e pagina). Não depende do site.js nem do site.css.
+
+  - Medição (GA4) liga por padrão, pelo legítimo interesse descrito na política de privacidade (seção 5).
+  - Publicidade (Google Ads, Meta e afins, quando entrarem no GTM) só com "Aceitar".
+  - "Recusar" nega medição e publicidade e apaga os cookies _ga do GA4.
+  - A escolha fica em localStorage ("revo_cookies") e o padrão é lido no gtm-head.html antes do GTM.
+  - Qualquer elemento com [data-cookies] reabre o aviso (link "Preferências de cookies" do rodapé).
+  - Cada escolha manda "consentimento_cookies" para o dataLayer (consentimento: aceitou | recusou).
+{%- endcomment -%}
+<div class="ck" id="ck" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Usamos cookies para medir o uso do site. Os de publicidade, só se você aceitar. <a href="/privacidade/#5-cookies-e-tecnologias-parecidas">Saiba mais</a></p>
+  <div class="ck-bt">
+    <button type="button" class="ck-n" data-ck="0">Recusar</button>
+    <button type="button" class="ck-s" data-ck="1">Aceitar</button>
+  </div>
+</div>
+<style>
+.ck{position:fixed;z-index:80;left:16px;bottom:16px;max-width:380px;box-sizing:border-box;padding:14px 14px 12px 16px;border-radius:14px;background:#fff;color:#022128;box-shadow:0 20px 60px rgba(2,33,40,.18),0 0 0 1px rgba(2,33,40,.08);font:14px/1.45 'Geist',ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.005em}
+.ck[hidden]{display:none}
+.ck p{margin:0 0 10px;color:#3a4845}
+.ck a{color:#04453d;text-decoration:underline;text-underline-offset:2px}
+.ck-bt{display:flex;gap:8px;justify-content:flex-end}
+.ck-bt button{height:34px;padding:0 16px;border-radius:999px;font:inherit;font-weight:500;cursor:pointer;border:1px solid rgba(2,33,40,.18);background:#fff;color:#022128}
+.ck-bt .ck-s{background:#022128;border-color:#022128;color:#fff}
+.ck-bt button:focus-visible{outline:2px solid #2f8f74;outline-offset:2px}
+.footer-bot button[data-cookies]{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;letter-spacing:inherit}
+.footer-bot button[data-cookies]:hover{color:#fff}
+@media (max-width:600px){.ck{left:8px;right:8px;bottom:8px;max-width:none;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;font-size:12.5px;line-height:1.35}.ck[hidden]{display:none}.ck p{margin:0;flex:1}.ck-bt{flex-direction:column;gap:6px}.ck-bt button{height:30px;padding:0 14px}}
+@media print{.ck{display:none}}
+</style>
+<script>
+(function () {
+  var el = document.getElementById('ck');
+  if (!el) return;
+  var CHAVE = 'revo_cookies', salvo = null;
+  try { salvo = JSON.parse(localStorage.getItem(CHAVE)); } catch (e) {}
+  window.dataLayer = window.dataLayer || [];
+  var gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  var apagarGa = function () {
+    var dom = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').forEach(function (c) {
+      var nome = c.split('=')[0].trim();
+      if (!/^_ga/.test(nome)) return;
+      ['', '; domain=' + dom, '; domain=.' + dom].forEach(function (d) {
+        document.cookie = nome + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+      });
+    });
+  };
+  var escolher = function (sim) {
+    try { localStorage.setItem(CHAVE, JSON.stringify({ medicao: sim, publicidade: sim, data: new Date().toISOString() })); } catch (e) {}
+    var v = sim ? 'granted' : 'denied';
+    gtag('consent', 'update', { analytics_storage: v, ad_storage: v, ad_user_data: v, ad_personalization: v });
+    if (!sim) apagarGa();
+    window.dataLayer.push({ event: 'consentimento_cookies', consentimento: sim ? 'aceitou' : 'recusou' });
+    el.hidden = true;
+  };
+  el.querySelectorAll('[data-ck]').forEach(function (b) {
+    b.addEventListener('click', function () { escolher(b.getAttribute('data-ck') === '1'); });
+  });
+  document.querySelectorAll('[data-cookies]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); el.hidden = false; el.querySelector('.ck-s').focus(); });
+  });
+  if (!salvo) el.hidden = false;
+})();
+</script>

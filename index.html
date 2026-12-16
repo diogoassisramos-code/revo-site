@@ -434,7 +434,7 @@
     <div class="footer-bot">
       <span>© 2026 Revo. Todos os direitos reservados.</span>
       <div class="soc"><a href="https://instagram.com/revo.app" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a></div>
-      <div class="legal"><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><span>Aluno? Use o link de convite que seu coach enviou.</span></div>
+      <div class="legal"><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><button type="button" data-cookies>Cookies</button><span>Aluno? Use o link de convite que seu coach enviou.</span></div>
     </div>
   </div>
 </footer>
@@ -467,5 +467,6 @@
 </script>
 {% if site.lancamento.ativo %}{% include lancamento/popup.html %}{% endif %}
 <script src="/assets/site.js?v={{ site.time | date: '%s' }}"></script>
+{% include cookies.html %}
 </body>
 </html>

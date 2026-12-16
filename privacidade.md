@@ -44,6 +44,7 @@ O site não pede dados sensíveis, como dados de saúde, nem dados de pagamento.
 | Enviar conteúdos e novidades da Revo relacionados ao que você pediu, com a opção de parar de receber a qualquer momento | Legítimo interesse (art. 7º, IX) |
 | Medir a audiência do site e o resultado das campanhas, e melhorar páginas e conteúdos | Legítimo interesse (art. 7º, IX) |
 | Proteger o site e os formulários contra abuso e envios automáticos | Legítimo interesse (art. 7º, IX) |
+| Medir e personalizar anúncios da Revo com cookies de publicidade, quando estiverem ativos | Consentimento (art. 7º, I), dado no aviso de cookies |
 | Cumprir obrigações legais ou ordens de autoridades | Cumprimento de obrigação legal (art. 7º, II) |
 
 ## 5. Cookies e tecnologias parecidas
@@ -54,7 +55,9 @@ Cookies são pequenos arquivos guardados no seu navegador. O site usa:
 - **Google Analytics 4**, com cookies de análise (como `_ga` e `_ga_*`) que diferenciam visitantes e sessões para os relatórios de audiência;
 - **YouTube em modo de privacidade aprimorada**: os vídeos só carregam quando você clica em play, e até lá aparece apenas a imagem de capa. Ao tocar um vídeo, o YouTube pode usar os próprios cookies e tecnologias, conforme a política de privacidade do Google.
 
-Hoje o site não usa cookies de publicidade. Se isso mudar, esta política será atualizada antes.
+Hoje o site não usa cookies de publicidade. Quando usar (por exemplo, para medir anúncios do Google ou da Meta), eles só serão ativados se você clicar em "Aceitar" no aviso de cookies, e esta política será atualizada antes.
+
+**Aviso de cookies.** Na primeira visita, o site mostra um aviso com as opções "Aceitar" e "Recusar". "Recusar" desliga a medição do Google Analytics no seu navegador: os cookies `_ga` são apagados e o Google passa a receber apenas sinais sem cookies, que não identificam o seu navegador. Os cookies de publicidade continuam desligados. "Aceitar" mantém a medição e libera os cookies de publicidade. A escolha fica salva no seu navegador, e você pode mudá-la quando quiser em "Preferências de cookies", no rodapé do site.
 
 Você pode bloquear ou apagar cookies nas configurações do seu navegador e impedir a medição do Google Analytics com o [complemento de desativação do Google Analytics](https://tools.google.com/dlpage/gaoptout). O site continua funcionando sem esses cookies.
 

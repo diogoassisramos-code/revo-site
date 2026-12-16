@@ -96,6 +96,10 @@ O GTM está em **todas** as páginas: LP, home do blog, categorias e todos os ar
 - Artigos novos em `_posts/` já usam esse layout automaticamente; não precisa fazer nada.
 - Página nova fora do blog: use `layout: default` no front matter. Se for um HTML próprio (como o `index.html`), coloque `---` / `---` no topo e as linhas `{% include gtm-head.html %}` logo após `<head>` e `{% include gtm-body.html %}` logo após `<body>`.
 - Rede de segurança: o workflow `checar-gtm` gera o site a cada push e fica vermelho se alguma página estiver sem GTM, listando qual.
+- Domínios: o GTM só carrega nos domínios de `gtm_dominios` no `_config.yml` (as cópias do Firebase e o localhost ficam fora do GA4). Para testar o GTM localmente, inclua `localhost` ali só no seu build.
+- Aviso de cookies e consentimento (LGPD, Consent Mode v2): `_includes/cookies.html`, incluído antes do `</body>` da home, do ebook, do convite e dos layouts `default` e `pagina`. Página nova com HTML próprio: inclua `{% include cookies.html %}` antes do `</body>`. Medição liga por padrão (legítimo interesse) e "Recusar" desliga; publicidade só com "Aceitar". "Preferências de cookies" no rodapé reabre o aviso. Detalhes e o passo a passo do GTM em `.github/gtm/README.md`.
+- Erro de lead: quando a planilha não grava (popup, ebook, formulários das páginas), o site manda `lead_form_erro` com `form_id` e `motivo`.
+- Valor do lead: `lead_valor` no `_config.yml` (em reais) vai como `value` no `generate_lead`.
 - Links com UTM: o certo é o UTM antes do `#` (`revofit.app/?utm_source=ig#lista-de-espera`). Se vier depois (`revofit.app/#lista-de-espera?utm_source=ig`), um script no topo do `_includes/gtm-head.html` move o UTM para antes do `#` antes do GTM rodar, para o GA4, o popup e a planilha de leads lerem a origem.
 
 ## Calendário editorial

@@ -123,6 +123,18 @@
     window.location.href = 'mailto:' + para + '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(linhas.join('\n'));
     f.classList.add('sent');
   };
+  // lead que não gravou na planilha: vai para o GA4 como lead_form_erro (form_id, motivo), para o problema aparecer
+  // no relatório em vez de sumir. motivo: timeout, rede, sem_resposta_valida ou o erro que o Apps Script devolveu.
+  window.revoLeadErro = function (formId, motivo, extra) {
+    var m = String(motivo || 'desconhecido');
+    if (/abort/i.test(m)) m = 'timeout';
+    else if (/failed to fetch|networkerror|load failed|network/i.test(m)) m = 'rede';
+    else if (/json|unexpected token|resposta sem ok/i.test(m)) m = 'sem_resposta_valida';
+    var ev = { event: 'lead_form_erro', form_id: formId, motivo: m.slice(0, 100) };
+    if (extra) Object.keys(extra).forEach(function (k) { ev[k] = extra[k]; });
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(ev);
+  };
   document.querySelectorAll('form[data-lead]').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       window.dataLayer = window.dataLayer || [];
@@ -142,6 +154,7 @@
       var falhou = function (motivo) {
         f.classList.remove('sending');
         if (window.console) console.error('Formulário não gravado na planilha, indo por e-mail:', motivo);
+        window.revoLeadErro(f.getAttribute('data-lead'), motivo, { plano_b: 'email' });
         gravou(); porEmail(f);
       };
       var ctrl = window.AbortController ? new AbortController() : null;
@@ -286,6 +299,7 @@
       var falhou = function (motivo) {
         lf.classList.remove('sending'); lf.classList.add('erro');
         if (window.console) console.error('Inscrição no lançamento não gravada:', motivo);
+        window.revoLeadErro('lancamento', motivo, { modo: lista ? 'lista_espera' : 'lancamento' });
       };
       var url = lf.getAttribute('data-planilha');
       if (!url) { falhou('planilha_url vazio no _config.yml'); return; }
