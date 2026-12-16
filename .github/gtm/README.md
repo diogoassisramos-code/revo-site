@@ -3,9 +3,12 @@
 Contêiner do Google Tag Manager: **GTM-WFPHQZKJ**, instalado em todas as páginas por
 `_includes/gtm-head.html` e `_includes/gtm-body.html` (o workflow "Checar Google Tag Manager" confere).
 
-`revo-ga4.json` é a configuração do GA4 para importar no GTM:
-Administrador > Importar contêiner > escolher o arquivo > espaço de trabalho existente > Mesclar.
-Depois troque o valor da variável **GA4 - ID de medição** (G-XXXXXXXXXX) pelo ID do fluxo da web do GA4 e publique.
+GA4: conta **Revo**, propriedade **Revo - site** (570393198), fluxo da web revofit.app, ID de medição **G-NH1E6DGW4L**.
+Retenção de 14 meses, `generate_lead` como evento principal e dimensões personalizadas para form_id, origem, modo,
+formato e profissao.
+
+No GTM, a configuração foi publicada na versão 2 do contêiner (pasta "GA4"). `revo-ga4.json` é a mesma configuração
+em formato de importação, para recriar o contêiner se precisar: Administrador > Importar contêiner > Mesclar.
 
 | Evento no dataLayer (site) | Evento no GA4 | Parâmetros |
 |---|---|---|
