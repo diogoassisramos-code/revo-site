@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{%- comment -%}
+  Páginas legais (/termos/ e /privacidade/). Texto em Markdown no próprio arquivo da página.
+  Dados da empresa em "empresa" no _config.yml; "atualizado" no front matter é a data da última versão.
+{%- endcomment -%}
+<article class="wrap">
+  <header class="post-head">
+    <span class="eyebrow"><i class="mk"></i>{{ page.eyebrow | default: "Legal" }}</span>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+    <div class="post-meta"><span>Atualizado em {% include date.html date=page.atualizado %}</span></div>
+  </header>
+  <div class="prose">
+{{ content }}
+  </div>
+</article>

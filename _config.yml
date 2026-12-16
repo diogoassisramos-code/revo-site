@@ -85,6 +85,13 @@ login_url: ""
 # com uma borda tracejada "a confirmar". Para publicar um item, apague a linha "confirmar:" dele.
 mostrar_confirmar: false
 
+# Empresa: aparece nas páginas de Termos de uso (/termos/) e Política de privacidade (/privacidade/).
+# Preencha razão social e CNPJ: enquanto estiverem vazios, as páginas mostram só "Revo" e o e-mail.
+empresa:
+  nome: Revo
+  razao_social: ""
+  cnpj: ""
+
 # Formulários (lista de espera, implantação, sugestão de integração).
 # form_action: URL que recebe o POST (Formspree, RD Station, HubSpot...). Vazio = o botão abre o
 # e-mail do visitante já preenchido para contato_email.
