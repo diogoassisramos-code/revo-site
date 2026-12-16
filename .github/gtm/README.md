@@ -16,6 +16,7 @@ em formato de importação, para recriar o contêiner se precisar: Administrador
 | `lead_form` | `generate_lead` (marcar como evento principal) | form_id, modo, profissao |
 | `popup_lancamento` | `abriu_lista_espera` | modo, origem (menu, rodape, link_direto ou id da seção) |
 | `conteudo_play` | `video_start` | video_provider, video_url, video_title, formato |
+| `pagina_404` | `pagina_404` (**ainda não criado no GTM**) | url_404, referrer_404 |
 
 Evento novo: o site faz `dataLayer.push({ event: 'nome', ... })` e no GTM entram um acionador
 "Evento personalizado" com esse nome e uma tag "Evento do Google Analytics: GA4".

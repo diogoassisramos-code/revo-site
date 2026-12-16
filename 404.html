@@ -1,0 +1,43 @@
+---
+# Página de erro 404 (GitHub Pages e Firebase servem este arquivo para endereço que não existe).
+# Tem menu, rodapé e GTM: no GA4, o page_view sai com o título "Página não encontrada | Revo",
+# e o evento pagina_404 leva o endereço que quebrou (url_404) e de onde a pessoa veio (referrer_404).
+layout: pagina
+permalink: /404.html
+sitemap: false
+noindex: true
+hero: menta
+title: "Página não encontrada"
+description: "O endereço que você abriu não existe mais ou foi digitado errado. Veja as funcionalidades da Revo, o blog ou entre na lista de espera."
+---
+{%- assign pgs = site.data.paginas -%}
+{%- assign hubs = pgs | where: "grupo", "hub" -%}
+<section class="pg-hero menta">
+  <div class="wrap">
+    <div class="pg-hero-txt">
+      <span class="eyebrow reveal"><i class="mk"></i>Erro 404</span>
+      <h1 class="display reveal" data-d="1">Essa página não existe.</h1>
+      <p class="lead reveal" data-d="2">O link pode estar errado ou a página mudou de endereço. Daqui você chega em tudo que importa.</p>
+      <div class="pg-ctas reveal" data-d="3">
+        <a class="btn lg" href="/">Ir para o início <i class="tri"></i></a>
+        <a class="mlink" href="/blog/">Ler o blog <i class="tri"></i></a>
+        <a class="mlink" href="/#lista-de-espera">Entrar na lista de espera <i class="tri"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pg-sec tight">
+  <div class="wrap">
+    <div class="pg-cards">
+      {%- for p in hubs %}
+      {% include pg/card.html p=p d=forloop.index0 %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'pagina_404', url_404: location.pathname + location.search, referrer_404: document.referrer || '(direto)' });
+</script>

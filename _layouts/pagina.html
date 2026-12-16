@@ -9,13 +9,14 @@
   O sufixo fica fora do front matter porque o jekyll-seo-tag some com o "|" no og:title. {%- endcomment %}
 <title>{{ page.title }}{% unless page.title contains "Revo" %} | Revo{% endunless %}</title>
 {% seo title=false %}
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+{% include fontes.html %}
 <link rel="stylesheet" href="/assets/tabler-subset.css?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
 </head>
