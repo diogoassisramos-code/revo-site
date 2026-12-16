@@ -38,6 +38,11 @@ feed:
   path: blog/feed.xml
 
 defaults:
+  # Imagem de compartilhamento (og:image, 1200x630) de todas as páginas que não definem "image:" no front matter
+  # (LPs, funcionalidades, blog, categorias, termos). Sem ela o link sai sem imagem no WhatsApp e no LinkedIn.
+  - scope: { path: "" }
+    values:
+      image: /assets/og-revo.png
   - scope: { path: "", type: posts }
     values:
       layout: post

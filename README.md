@@ -54,6 +54,16 @@ O hero da home mostra um contador até o lançamento e o botão "Inscrever no la
 
 Fundo do hero: foto de céu azul em ângulo baixo gerada no Higgsfield (coach sorrindo para o celular), em `assets/hero-ceu-1024.webp`, `-1536.webp`, `-2048.webp` e `hero-ceu-1536.jpg` (fallback). No desktop a foto fica à direita e o céu continua à esquerda pelo degradê do `.hero.ceu` (cores tiradas da borda da foto); até 999px ela desce para baixo do texto. Trocou a foto: gere os 4 arquivos com o mesmo nome (4:3) e confira as cores do degradê no bloco "hero com foto de céu" do `assets/site.css`.
 
+## Fontes e velocidade
+
+Geist e Geist Mono ficam no próprio site (`assets/fonts/`, licença SIL OFL), com o `@font-face` no topo do `assets/site.css` e o preload em `_includes/fontes.html` (usado pela home, ebook e layouts). Antes vinham do Google Fonts, que travava a primeira pintura das páginas em ~0,8 s no celular.
+
+O topo das páginas (hero da home e das páginas de funcionalidade/LPs) entra com animação só de CSS, sem esperar o `site.js`. Com a animação por JavaScript, o título só aparecia depois do GTM, e o LCP no celular chegava a 6 s nas páginas de funcionalidade (agora ~2,7 s). Elemento novo no hero: pode usar `reveal` normalmente.
+
+## Página 404
+
+`404.html` (GitHub Pages e Firebase servem para qualquer endereço que não existe): menu, rodapé, links para o início, blog, lista de espera e os hubs. No GA4 o page_view sai com o título "Página não encontrada | Revo", e o site manda `pagina_404` para o dataLayer com `url_404` (endereço que quebrou) e `referrer_404` (de onde veio).
+
 ## Ebook (`/ebook/`)
 
 LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para anúncio e bio. O formulário (nome, e-mail, WhatsApp, tipo da operação) grava na planilha **[LEADS] - EBOOK** pelo mesmo código de Apps Script, implantado com a URL em `ebook_planilha_url` (os IDs das duas planilhas ficam no topo do script). O botão "Baixar o ebook (PDF)" só aparece quando o Apps Script confirma que gravou.
@@ -71,6 +81,9 @@ LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para an�
 3. Faça commit na `main`. Data de hoje ou passada: no ar em ~1 min. Data futura: entra sozinho no dia (workflow `publicar-agendados`).
 
 SEO automático: título/descrição/Open Graph/dados estruturados (jekyll-seo-tag), `sitemap.xml` e feed em `/blog/feed.xml`.
+
+- **Páginas de produto no fim do artigo**: o bloco "Como a Revo ajuda nisso" (entre o texto e o "Começar grátis") linka 2 páginas de produto conforme a categoria do artigo, definidas em `_data/blog_produtos.yml` (ids de `_data/paginas.yml`). Para trocar num artigo: `produtos: [id, id]` no front matter. O "Começar grátis" do fim do artigo também linka o ebook (`/ebook/`).
+- **Imagem de compartilhamento**: toda página sem `image:` no front matter usa `/assets/og-revo.png` (padrão no `_config.yml`, bloco `defaults`).
 
 Obs.: o GitHub pausa workflows agendados em repositórios sem commits por 60 dias. O próprio workflow `publicar-agendados` se reativa todo dia para evitar isso. Se algum artigo agendado não entrar no ar, rode o workflow manualmente em Actions > Publicar artigos agendados > Run workflow.
 

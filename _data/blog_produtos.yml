@@ -1,0 +1,15 @@
+# ------------------------------------------------------------------
+# Páginas de produto linkadas no fim de cada artigo do blog (bloco "Como a Revo ajuda nisso",
+# entre o texto e o "Começar grátis"). Chave = categoria do post; valores = ids de _data/paginas.yml.
+# Um artigo pode trocar as páginas com "produtos: [id, id]" no front matter.
+# Por quê: sem isso, os artigos não linkavam nenhuma página de produto, e a autoridade e os
+# leitores do blog não chegavam nas LPs por profissão e nas funcionalidades.
+# ------------------------------------------------------------------
+gestao: [gestao-de-alunos, consultores]
+cobranca: [cobranca-recorrente, personal-trainers]
+alunos: [check-ins, evolucao]
+treino: [montagem-de-treino, treino-guiado]
+marketing: [consultores, funcionalidades]
+carreira: [personal-trainers, nutricionistas]
+nutricao: [plano-alimentar, nutricionistas]
+suplementacao: [coach-de-fisiculturismo, plano-alimentar]

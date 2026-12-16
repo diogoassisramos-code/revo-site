@@ -52,8 +52,7 @@ Cookies são pequenos arquivos guardados no seu navegador. O site usa:
 
 - **Google Tag Manager**, que carrega as ferramentas de medição do site;
 - **Google Analytics 4**, com cookies de análise (como `_ga` e `_ga_*`) que diferenciam visitantes e sessões para os relatórios de audiência;
-- **YouTube em modo de privacidade aprimorada**: os vídeos só carregam quando você clica em play, e até lá aparece apenas a imagem de capa. Ao tocar um vídeo, o YouTube pode usar os próprios cookies e tecnologias, conforme a política de privacidade do Google;
-- **Google Fonts**: as fontes do site são carregadas dos servidores do Google, que recebem o endereço IP do seu navegador.
+- **YouTube em modo de privacidade aprimorada**: os vídeos só carregam quando você clica em play, e até lá aparece apenas a imagem de capa. Ao tocar um vídeo, o YouTube pode usar os próprios cookies e tecnologias, conforme a política de privacidade do Google.
 
 Hoje o site não usa cookies de publicidade. Se isso mudar, esta política será atualizada antes.
 
@@ -63,7 +62,7 @@ Você pode bloquear ou apagar cookies nas configurações do seu navegador e imp
 
 Não vendemos nem alugamos os seus dados. Eles são tratados por fornecedores que prestam serviço para a Revo (operadores), apenas para as finalidades desta política:
 
-- **Google**: hospedagem do site (Firebase Hosting), armazenamento dos formulários (Google Planilhas e Google Apps Script), medição (Google Analytics e Google Tag Manager), vídeos (YouTube) e fontes (Google Fonts).
+- **Google**: hospedagem do site (Firebase Hosting), armazenamento dos formulários (Google Planilhas e Google Apps Script), medição (Google Analytics e Google Tag Manager) e vídeos (YouTube).
 
 Também podemos compartilhar dados quando a lei exigir ou por ordem de autoridade competente.
 

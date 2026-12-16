@@ -8,17 +8,31 @@ permalink: /ebook/
 {% include gtm-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Material gratuito | Revo</title>
+<title>Ebook grátis: consultoria online que fatura todo mês | Revo</title>
 <link rel="canonical" href="{{ site.url }}/ebook/">
-<meta name="description" content="Receba o material gratuito para alavancar suas vendas e estruturar seu negócio. Para nutricionistas, consultores de treino e dieta, personal trainers e educadores físicos.">
+<meta name="description" content="Ebook gratuito para nutricionistas, personal trainers e consultores: como estruturar, vender e cobrar a consultoria online para faturar todo mês.">
 <meta name="theme-color" content="#04453d">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Material gratuito: alavanque suas vendas e estruture seu negócio">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Revo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Ebook grátis: a consultoria online que fatura todo mês">
+<meta property="og:description" content="Como estruturar, vender e cobrar a consultoria online para faturar todo mês. Para nutricionistas, personal trainers e consultores.">
 <meta property="og:url" content="{{ site.url }}/ebook/">
 <meta property="og:image" content="{{ site.url }}/assets/og-revo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ebook grátis: a consultoria online que fatura todo mês">
+<meta name="twitter:description" content="Como estruturar, vender e cobrar a consultoria online para faturar todo mês.">
+<meta name="twitter:image" content="{{ site.url }}/assets/og-revo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ site.url }}/ebook/#pagina","url":"{{ site.url }}/ebook/","name":"Ebook grátis: a consultoria online que fatura todo mês","inLanguage":"pt-BR","isPartOf":{"@id":"{{ site.url }}/#site"},"mainEntity":{"@id":"{{ site.url }}/ebook/#ebook"}},
+{"@type":"Book","@id":"{{ site.url }}/ebook/#ebook","name":"A consultoria online que fatura todo mês","bookFormat":"https://schema.org/EBook","numberOfPages":60,"inLanguage":"pt-BR","isAccessibleForFree":true,"image":"{{ site.url }}/assets/ebook/capa.jpg","author":{"@type":"Organization","name":"Revo","url":"{{ site.url }}/"},"publisher":{"@id":"{{ site.url }}/#org"},"audience":{"@type":"Audience","audienceType":"Nutricionistas, personal trainers e consultores fitness"}}
+]}
+</script>
+{% include fontes.html %}
 <link rel="stylesheet" href="/assets/tabler-subset.css?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
 <style>
@@ -27,6 +41,7 @@ permalink: /ebook/
 .eb h1{font-size:clamp(30px,5vw,56px);line-height:1.08;letter-spacing:-.035em;font-weight:500;margin:18px auto 28px;text-wrap:balance}
 .eb h1 .l{display:block}
 .eb h1 .eb-mb{display:none}
+.eb h1 .eb-mb::before{content:"Material"}
 .eb h1 em{font-style:normal;color:var(--green)}
 .eb .sub{font-size:17px;line-height:1.5;color:var(--ink-2);margin:0;max-width:30em;margin:0 auto;text-wrap:balance}
 .eb-for{list-style:none;padding:0;margin:0 auto;max-width:640px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
@@ -83,7 +98,7 @@ permalink: /ebook/
     <div>
       <a href="/"><img class="eb-logo" src="/assets/revo-wordmark.svg" alt="Revo" height="22"></a>
       <span class="eyebrow"><i class="mk"></i>Ebook gratuito</span>
-      <h1><span class="l"><span class="eb-dk">Receba o material</span><span class="eb-mb">Material</span> gratuito para</span> <em class="l">alavancar suas vendas</em> <span class="l">e estruturar seu negócio</span></h1>
+      <h1><span class="l"><span class="eb-dk">Receba o material</span><span class="eb-mb"></span> gratuito para</span> <em class="l">alavancar suas vendas</em> <span class="l">e estruturar seu negócio</span></h1>
       <ul class="eb-for" aria-label="Para quem é">
         <li><i class="ti ti-salad" aria-hidden="true"></i>Nutricionistas</li>
         <li><i class="ti ti-barbell" aria-hidden="true"></i>Consultores de treino</li>
