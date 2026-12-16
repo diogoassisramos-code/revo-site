@@ -9,6 +9,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revo — Plataforma para consultores fitness</title>
 <meta name="description" content="Sua consultoria, do treino ao PIX. Treino, dieta, protocolo, check-in com fotos e cobrança por PIX ou cartão saem do seu dashboard e chegam no app do aluno. Grátis até 5 alunos.">
+<link rel="canonical" href="{{ site.url }}/">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#04453d">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -16,18 +18,26 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" as="image" type="image/webp" imagesrcset="/assets/hero-ceu-1024.webp 1024w, /assets/hero-ceu-1536.webp 1536w, /assets/hero-ceu-2048.webp 2048w" imagesizes="(max-width:999px) 720px, 134vh" fetchpriority="high">
 <meta property="og:type" content="website">
+<meta property="og:url" content="{{ site.url }}/">
 <meta property="og:site_name" content="Revo">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Revo — Sua consultoria, do treino ao PIX.">
 <meta property="og:description" content="Plataforma para consultores fitness. Treino, dieta, protocolo, check-in com fotos e cobrança por PIX ou cartão — grátis até 5 alunos.">
-<meta property="og:image" content="/assets/og-revo.png">
+<meta property="og:image" content="{{ site.url }}/assets/og-revo.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Revo — Sua consultoria, do treino ao PIX.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Revo — Sua consultoria, do treino ao PIX.">
 <meta name="twitter:description" content="Plataforma para consultores fitness. Grátis até 5 alunos, sem cartão pra começar.">
-<meta name="twitter:image" content="/assets/og-revo.png">
+<meta name="twitter:image" content="{{ site.url }}/assets/og-revo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"{{ site.url }}/#org","name":"Revo","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/favicon-512.png","sameAs":["https://instagram.com/revo.app"]},
+{"@type":"WebSite","@id":"{{ site.url }}/#site","name":"Revo","url":"{{ site.url }}/","inLanguage":"pt-BR","publisher":{"@id":"{{ site.url }}/#org"}},
+{"@type":"SoftwareApplication","name":"Revo","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","url":"{{ site.url }}/","description":"Plataforma para consultores fitness: treino, dieta, protocolo, check-in com fotos e cobrança recorrente por PIX ou cartão.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","description":"Grátis até 5 alunos"},"publisher":{"@id":"{{ site.url }}/#org"}}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
@@ -39,7 +49,7 @@
 
 <!-- ============ NAV ============ -->
 {%- comment -%} Lista de espera: sem "Entrar" (o /login ainda não existe); "Começar grátis" abre o popup (assets/site.js). {%- endcomment %}
-{% if site.lancamento.ativo and site.lancamento.lista_espera %}{% include nav.html cta="/cadastro" login="" %}{% else %}{% include nav.html cta="/cadastro" login="/login" %}{% endif %}
+{% if site.lancamento.ativo and site.lancamento.lista_espera %}{% include nav.html cta="/cadastro/" login="" %}{% else %}{% include nav.html cta="/cadastro/" login="/login" %}{% endif %}
 
 <main>
 
@@ -81,11 +91,11 @@
     {% include lancamento/contador.html %}
     <div class="hero-ctas reveal" data-d="3">
       <button class="wave" type="button" data-lanc-open aria-haspopup="dialog" aria-controls="lancamento"><span class="btn lg">Inscrever no lançamento <i class="tri"></i></span></button>
-      <a class="mlink" href="/cadastro">Começar grátis <i class="tri"></i></a>
+      <a class="mlink" href="/cadastro/">Começar grátis <i class="tri"></i></a>
     </div>
     {%- else %}
     <div class="hero-ctas reveal" data-d="2">
-      <a class="wave" href="/cadastro"><span class="btn lg">Começar grátis <i class="tri"></i></span></a>
+      <a class="wave" href="/cadastro/"><span class="btn lg">Começar grátis <i class="tri"></i></span></a>
       <a class="mlink" href="#como-funciona">Ver como funciona <i class="tri"></i></a>
     </div>
     {%- endif %}
@@ -165,7 +175,7 @@
       <h2 class="display h-lg t1 reveal">Você manda um link.</h2>
       <div class="body-col reveal" data-d="1">
         <p class="lead">Você manda o link, o aluno escolhe o plano e paga no Pix, Pix Automático, cartão ou boleto. O acesso ao app sai na hora, e a anamnese e os check-ins chegam no seu dashboard.</p>
-        <a class="wave" href="/cadastro"><span class="btn">Começar grátis <i class="tri"></i></span></a>
+        <a class="wave" href="/cadastro/"><span class="btn">Começar grátis <i class="tri"></i></span></a>
       </div>
       <h2 class="display h-lg t2 reveal" data-d="2">O aluno entra pagando.</h2>
       <span class="fig f1">Fig 01 — Convite</span>
@@ -237,14 +247,14 @@
 
     <div class="app-close reveal">
       <div class="cta-row">
-        <a class="wave inv" href="/cadastro"><span class="btn lg mint">Começar grátis <i class="tri"></i></span></a>
+        <a class="wave inv" href="/cadastro/"><span class="btn lg mint">Começar grátis <i class="tri"></i></span></a>
         <span class="mono">Teste com até 5 alunos</span>
       </div>
       <!-- App ainda não publicado nas lojas: os botões levam ao cadastro.
            Quando sair, trocar o href pelo link da loja (apps.apple.com / play.google.com). -->
       <div class="stores">
-        <a class="store" href="/cadastro"><i class="ti ti-brand-apple"></i>App Store</a>
-        <a class="store" href="/cadastro"><i class="ti ti-brand-google-play"></i>Google Play</a>
+        <a class="store" href="/cadastro/"><i class="ti ti-brand-apple"></i>App Store</a>
+        <a class="store" href="/cadastro/"><i class="ti ti-brand-google-play"></i>Google Play</a>
       </div>
     </div>
   </div>
@@ -356,7 +366,7 @@
         <div class="top"><span class="eyebrow"><i class="mk"></i>Gratuito</span></div>
         <div class="price"><b>R$ 0</b><span>/ mês</span></div>
         <p class="desc">Até 5 alunos, sem cartão.</p>
-        <a class="btn outline" href="/cadastro">Começar grátis <i class="tri"></i></a>
+        <a class="btn outline" href="/cadastro/">Começar grátis <i class="tri"></i></a>
         <ul>
           <li><i class="tri"></i>Até 5 alunos</li>
           <li><i class="tri"></i>Treino e dieta</li>
@@ -368,7 +378,7 @@
         <div class="top"><span class="eyebrow"><i class="mk"></i>Revo Pro</span><span class="rec">Recomendado</span></div>
         <div class="price"><b>R$ 60</b><span>/ mês</span></div>
         <p class="desc">Até 150 alunos, com protocolos.</p>
-        <a class="wave" href="/cadastro"><span class="btn">Assinar o Pro <i class="tri"></i></span></a>
+        <a class="wave" href="/cadastro/"><span class="btn">Assinar o Pro <i class="tri"></i></span></a>
         <ul>
           <li><i class="tri"></i>Até 150 alunos</li>
           <li><i class="tri"></i>Protocolos e suplementos</li>
@@ -381,7 +391,7 @@
         <div class="top"><span class="eyebrow"><i class="mk"></i>Revo Pro Max</span></div>
         <div class="price"><b>R$ 120</b><span>/ mês</span></div>
         <p class="desc">Alunos ilimitados, com sua marca.</p>
-        <a class="btn outline" href="/cadastro">Assinar o Pro Max <i class="tri"></i></a>
+        <a class="btn outline" href="/cadastro/">Assinar o Pro Max <i class="tri"></i></a>
         <ul>
           <li><i class="tri"></i>Alunos ilimitados</li>
           <li><i class="tri"></i>Checkout com sua logo e cor</li>
@@ -403,7 +413,7 @@
         <h2 class="display h-xl reveal" data-d="1">Seu próximo aluno pode entrar hoje.</h2>
         <p class="lead reveal" data-d="2">Grátis até 5 alunos, sem cartão pra começar. Ele paga pelo link e você saca o saldo via PIX.</p>
         <div class="btns reveal" data-d="3">
-          <a class="wave" href="/cadastro"><span class="btn lg">Começar grátis <i class="tri"></i></span></a>
+          <a class="wave" href="/cadastro/"><span class="btn lg">Começar grátis <i class="tri"></i></span></a>
           {%- unless site.lancamento.lista_espera %}<a class="mlink" href="/login">Já tenho conta <i class="tri"></i></a>{% endunless %}
         </div>
       </div>
@@ -434,7 +444,7 @@
       </div>
       {% include footer-produto.html blog=true %}
       {% include footer-para-quem.html %}
-      {% if site.lancamento.ativo and site.lancamento.lista_espera %}<div class="fcol"><span class="ttl">Conta</span><a href="/#lista-de-espera" data-lanc-open>Lista de espera</a><a href="/ebook/">Ebook grátis</a></div>{% else %}<div class="fcol"><span class="ttl">Conta</span><a href="/login">Entrar</a><a href="/cadastro">Criar conta</a><a href="/aluno">Área do aluno</a></div>{% endif %}
+      {% if site.lancamento.ativo and site.lancamento.lista_espera %}<div class="fcol"><span class="ttl">Conta</span><a href="/#lista-de-espera" data-lanc-open>Lista de espera</a><a href="/ebook/">Ebook grátis</a></div>{% else %}<div class="fcol"><span class="ttl">Conta</span><a href="/login">Entrar</a><a href="/cadastro/">Criar conta</a><a href="/aluno">Área do aluno</a></div>{% endif %}
       <div class="fcol"><span class="ttl">Legal</span><a href="/termos">Termos de uso</a><a href="/privacidade">Política de privacidade</a><a href="mailto:suporte@revo.app">suporte@revo.app</a></div>
     </div>
     <div class="footer-bot">

@@ -204,7 +204,7 @@
       window.dataLayer.push(ev);
     };
     var fechar = function () { dlg.close(); };
-    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"], a[href="#lista-de-espera"], a[href="/#lista-de-espera"]' + (lista ? ', a[href="/cadastro"]' : '')).forEach(function (b) {
+    document.querySelectorAll('[data-lanc-open], a[href="#lancamento"], a[href="#lista-de-espera"], a[href="/#lista-de-espera"]' + (lista ? ', a[href="/cadastro"], a[href="/cadastro/"]' : '')).forEach(function (b) {
       b.addEventListener('click', function (e) { e.preventDefault(); abrir(); });
     });
     dlg.querySelectorAll('[data-lanc-close]').forEach(function (b) { b.addEventListener('click', fechar); });
