@@ -1,12 +1,14 @@
 ---
-title: "Contar calorias: vale a pena?"
-description: "Contar calorias vale a pena? Veja para quem ajuda, quem deve evitar, os erros mais comuns, como fazer por duas semanas e alternativas sem aplicativo."
+title: "Contar calorias vale a pena? O que responder ao paciente"
+description: "Contar calorias: para quem ajuda, quem deve evitar, erros comuns e alternativas sem aplicativo, para orientar alunos e pacientes com segurança."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "eu como pouco e não emagreço" é uma frase que nutricionistas, personais e coaches ouvem toda semana, e logo depois vem a pergunta se vale contar calorias. O texto abaixo foi escrito para o aluno ler, com prós e contras, um teste rápido, os erros que distorcem a conta e alternativas sem aplicativo. No fim, você encontra como usar esse material no acompanhamento.
 
 "Eu como pouco e não emagreço." Essa frase é das mais comuns entre quem treina, e muitas vezes é sincera. A pessoa não está mentindo: ela realmente acha que come pouco. O que falta é referência. Sem medir, é difícil saber quanto o azeite no prato, o café com açúcar ou o lanche da tarde representam no dia.
 
@@ -94,6 +96,17 @@ Para quem não quer ou não deve contar calorias:
 ## Acompanhamento faz a conta por você
 
 Com acompanhamento de um nutricionista, a conta deixa de ser problema seu. Nutricionistas que usam a [Revo](/) montam a dieta no app com refeições e alimentos já somados em kcal, proteína, carbo e gordura, com substituições por item. Você abre o app, vê o que comer e faz o check-in com peso, fotos, energia, sono e como foi a dieta, para o profissional ajustar. Se você é profissional, esse registro é o que permite ajustar sem pedir ao aluno uma planilha de calorias.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a meta individual e a decisão de usar contagem são suas. Se indicar, defina um período curto com objetivo de aprendizado, como as duas semanas descritas no artigo.
+- **Personal e coach:** você pode falar de alimentação de forma geral e mostrar alternativas como o método do prato, mas meta de calorias e plano alimentar ficam com o nutricionista.
+- **Na anamnese:** pergunte sobre histórico de compulsão, restrição ou transtorno alimentar, gestação, doenças crônicas e medicamentos. Nesses casos, contar por conta própria fica fora e a conversa vai para o nutricionista.
+- **Use o teste rápido:** passe as cinco perguntas antes de sugerir qualquer registro. Se as duas últimas ficarem sem marcar, escolha outro método.
+- **No check-in:** observe se o registro está ajudando a entender porções ou virando ansiedade com números. Se virou ansiedade, mude de método.
+- **Mande este artigo para o aluno:** a tabela de erros e o exemplo da porção do rótulo melhoram o registro antes mesmo da primeira consulta.
+
+Para o paciente seguir a dieta como checklist no app, sem precisar somar calorias, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

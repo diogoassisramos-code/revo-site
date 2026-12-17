@@ -1,12 +1,14 @@
 ---
-title: "Açúcar na dieta: precisa cortar tudo?"
-description: "Açúcar na dieta: entenda a diferença entre açúcar natural e adicionado, quanto a OMS recomenda, como achar açúcar no rótulo e trocas sem cortar tudo."
+title: "Açúcar na dieta: como orientar quem quer cortar tudo"
+description: "Açúcar na dieta: natural x adicionado, referência da OMS, rótulo e trocas para orientar alunos e pacientes que querem cortar tudo de uma vez."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno que decide cortar todo o açúcar no primeiro dia costuma voltar ao check-in contando do meio pacote de biscoito no sábado. O texto abaixo foi escrito para ele ler, com a referência da OMS, como achar açúcar no rótulo e trocas sem proibição. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Muita gente começa a treinar e, no mesmo dia, decide "cortar o açúcar". Duas semanas depois, está comendo meio pacote de biscoito de uma vez no sábado, sentindo que falhou. O problema não foi falta de força de vontade. Foi a regra: tudo ou nada raramente funciona com comida.
 
@@ -92,6 +94,17 @@ Para quem treina, carboidrato é fonte importante de energia, e parte dele pode 
 Se você tem diabetes, pré-diabetes, resistência à insulina, está gestante ou usa medicamentos, a forma de lidar com o açúcar precisa ser definida com o médico e o nutricionista. Também vale procurar ajuda se você sente que perde o controle com doces com frequência ou que a relação com a comida está difícil; um nutricionista e, se for o caso, um psicólogo podem ajudar.
 
 Com acompanhamento, você não precisa adivinhar quanto cabe no seu dia. Nutricionistas que usam a [Revo](/) montam a dieta no app com refeições, alimentos e macros somados, incluindo substituições por item, e acompanham a evolução pelo check-in com peso, fotos, energia, sono e dieta. Assim o doce entra no plano, e não na culpa.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre refrigerante, suco de caixinha, café adoçado, doces e industrializados, e se há diabetes, pré-diabetes ou resistência à insulina.
+- **Como explicar ao aluno:** a meta não é zerar, é reduzir o açúcar livre ou adicionado com trocas graduais. A tabela de trocas do artigo ajuda a escolher por onde começar.
+- **No check-in:** observe relatos de culpa, exagero no fim de semana e sensação de perder o controle com doces. Esses sinais pedem conversa antes de apertar o plano.
+- **Quem orienta o quê:** o nutricionista define como o doce entra no plano; o personal pode reforçar as trocas gerais e a leitura do rótulo, sem montar dieta; diabetes, pré-diabetes, resistência à insulina, gestação ou uso de medicamento pedem o médico junto.
+- **Quando encaminhar:** se a relação com a comida parece difícil, o nutricionista e, se for o caso, um psicólogo podem ajudar.
+- **Mande este artigo para o aluno** como material de apoio: a lista de onde o açúcar se esconde costuma surpreender.
+
+Para acompanhar a adesão e os relatos sobre a dieta toda semana, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

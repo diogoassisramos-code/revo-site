@@ -1,12 +1,14 @@
 ---
-title: "Quantos ovos por dia pode comer"
-description: "Quantos ovos por dia você pode comer? Entenda colesterol, proteína do ovo, quando ter cuidado e veja exemplos de como encaixar ovos no dia sem exagero."
+title: "Quantos ovos por dia pode comer? O que responder ao aluno"
+description: "Quantos ovos por dia pode comer? Colesterol, proteína do ovo e quando ter cuidado, para responder ao aluno ou paciente olhando o padrão alimentar."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "mais de dois ovos faz mal?" e "tiro a gema?" são perguntas que chegam por mensagem quase toda semana. O texto abaixo foi escrito para o aluno ler, com o que tem no ovo, o que mudou na visão sobre o colesterol e a conta da proteína do dia. No fim, você encontra como usar esse material no acompanhamento.
 
 "Pode comer ovo todo dia?" "Mais de dois faz mal?" "E a gema, tiro ou não tiro?" O ovo é um dos alimentos mais baratos e práticos para quem treina, e mesmo assim continua cercado de dúvidas, muitas delas herdadas de recomendações antigas sobre colesterol.
 
@@ -86,6 +88,17 @@ Prefira preparos com pouca gordura adicionada (cozido, pochê, mexido em frigide
 Se você quer ganhar massa, emagrecer ou tem alguma condição de saúde, a quantidade de ovos é só uma peça. Quem define o plano alimentar com quantidades para você é o nutricionista, que considera exames, rotina, preferências e treino.
 
 Nutricionistas e personal trainers que usam a [Revo](/) entregam dieta, treino e protocolo pelo app: você vê suas refeições com as substituições combinadas e, no check-in, informa peso, fotos, energia, sono e como foi a dieta, para o profissional ajustar com base no que está acontecendo de verdade.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre colesterol alto, diabetes, doença cardiovascular, histórico familiar, alergia ou intolerância a ovo e gestação. São os casos em que a quantidade vira decisão individual, com base em exames.
+- **Como explicar ao aluno:** use a conta do artigo para mostrar quanto os ovos somam na meta de proteína e por que o que acompanha o ovo no prato pesa tanto.
+- **Nutricionista:** a quantidade de ovos entra no plano junto com as outras fontes de proteína, considerando exames, rotina e preferências do paciente.
+- **Personal e coach:** você pode explicar o que o ovo oferece e incentivar variedade, mas a quantidade no plano é do nutricionista. Quem tem colesterol alto, diabetes ou doença cardíaca deve conversar com o médico.
+- **No check-in:** observe a variedade das refeições. Muitos ovos e pouca coisa além disso deixam a dieta repetitiva e pobre em outros nutrientes.
+- **Material de apoio:** mande este artigo para o aluno. Ele entende a conta da proteína e chega à consulta com dúvidas mais claras.
+
+Para montar o plano com as fontes de proteína, as substituições e os macros somados, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

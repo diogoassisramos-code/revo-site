@@ -1,12 +1,14 @@
 ---
-title: "Voltar a treinar depois de parar: como recomeçar"
-description: "Vai voltar a treinar depois de meses parado? Veja quanto reduzir, um plano de 4 semanas, quando falar com o médico e como não desistir de novo."
+title: "Voltar a treinar depois de parar: plano para seus alunos"
+description: "Voltar a treinar depois de parar: quanto reduzir pelo tempo parado, plano de 4 semanas e quando pedir avaliação médica, para usar com seus alunos."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** o aluno que some por meses costuma voltar querendo a ficha antiga e a mesma carga de antes. O texto abaixo foi escrito para ele ler, com quanto reduzir de acordo com o tempo parado, um plano de 4 semanas e os sinais para procurar o médico. No fim, você encontra como usar esse material no acompanhamento.
 
 Segunda-feira, primeira volta à academia depois de quatro meses. Você pega a ficha antiga, coloca a mesma carga de antes e faz tudo até não aguentar mais. Na quarta, descer a escada dói. Na sexta, você não volta. Na outra segunda, também não.
 
@@ -96,6 +98,17 @@ Quem para uma vez geralmente parou por um motivo: rotina, viagem, desânimo, les
 ## Recomeçar com acompanhamento
 
 Voltar sozinho funciona para muita gente. Mas ter alguém ajustando o treino semana a semana tira o achismo da conta, principalmente sobre quanto subir de carga e quando. Profissionais que usam a [Revo](/) entregam o treino pelo app, com o treino do dia, timer de descanso, marcação de série feita e registro de carga, além do check-in em que você conta como foi a semana. Se está avaliando esse caminho, veja se a [consultoria online funciona](/blog/consultoria-online-funciona/) para o seu caso.
+
+## Como usar com seus alunos
+
+- **Na anamnese de retorno:** pergunte por quanto tempo e por que o aluno parou, e se teve lesão, cirurgia, doença, gestação ou começou algum medicamento. Nesses casos, peça liberação médica antes de retomar.
+- **Na montagem do treino:** use a tabela de tempo parado para definir o ponto de partida e monte uma ficha nova ou adaptada, não a antiga. Deixe a falha fora do primeiro mês.
+- **No check-in:** acompanhe carga, dor muscular e frequência semana a semana. Dor articular, dor aguda, inchaço ou urina escura pedem parar e encaminhar ao médico.
+- **Para não perder o aluno de novo:** combine com ele o mínimo aceitável numa semana ruim e um treino curto para os dias de viagem.
+- **Sono e alimentação:** você pode reforçar a importância de forma geral; plano alimentar individual é com o nutricionista.
+- **Mande este artigo para o aluno:** o exemplo do supino mostra por que começar com metade da carga não é retroceder.
+
+Para enxergar quem está sumindo antes de parar de vez, veja a [gestão de alunos por risco de abandono](/painel-do-consultor/gestao-de-alunos/).
 
 ## Resumo
 

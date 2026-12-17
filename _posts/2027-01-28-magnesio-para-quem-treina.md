@@ -1,12 +1,14 @@
 ---
-title: "Magnésio para quem treina: precisa?"
-description: "Magnésio para quem treina: para que serve, onde encontrar na comida, o que se sabe sobre cãibra e sono, tipos de suplemento e quem deve ter cuidado."
+title: "Magnésio para quem treina: o que dizer ao aluno"
+description: "Magnésio para quem treina: fontes na comida, o que se sabe sobre cãibra e sono, tipos de suplemento e como orientar alunos e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a cãibra de madrugada costuma chegar junto com a pergunta "devo tomar magnésio?". O texto abaixo foi escrito para o aluno ler, com as fontes na comida, o que se sabe sobre as promessas e quem precisa de avaliação antes. No fim, você encontra como usar esse material no acompanhamento.
 
 Três da manhã, a panturrilha trava numa cãibra e você acorda pulando da cama. No dia seguinte, alguém na academia já tem a resposta: "Isso é falta de magnésio, toma um suplemento". Pode ser. Mas também pode não ter nada a ver.
 
@@ -97,6 +99,17 @@ Converse com médico ou nutricionista antes de tomar magnésio se você:
 Antes de comprar magnésio por causa de uma cãibra, vale olhar o todo: o treino aumentou de repente? Você está bebendo água? Dormindo bem? Comendo feijão, verduras e oleaginosas? Muitas vezes o ajuste está aí, e não num pote.
 
 Profissionais que usam a [Revo](/) acompanham isso de perto: o check-in semanal pede peso, fotos, energia, sono e como foi a dieta, e o personal ajusta o treino quando a recuperação não está boa. Se o nutricionista indicar algum suplemento, ele entra no protocolo com dose, horário e observações, e você marca como tomado no app. Se você é personal, lembre que indicar suplemento tem limites; veja [o que dizem as regras](/blog/personal-pode-indicar-suplemento/).
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a indicação de suplemento, a forma e a quantidade são suas. Antes, avalie a alimentação com o checklist do artigo e confira se o paciente já toma polivitamínico ou outro produto com magnésio.
+- **Personal e coach:** indicar suplemento não é sua atribuição. Você pode falar das fontes na comida de forma geral, rever o treino quando a cãibra aparece e encaminhar ao nutricionista ou ao médico.
+- **Na anamnese:** pergunte sobre doença renal, medicamentos de uso contínuo, gestação, problema intestinal e suplementos que a pessoa já usa.
+- **Quando a cãibra aparece:** veja se o treino aumentou de repente, se é um esforço novo e como estão água e sono. Cãibra em repouso, com fraqueza, formigamento ou inchaço, ou depois de começar um remédio, vai para o médico.
+- **No check-in:** acompanhe sono, energia e recuperação por algumas semanas antes de atribuir qualquer sintoma ao magnésio.
+- **Mande este artigo para o aluno:** a parte sobre magnésio elementar no rótulo evita que ele compre pelo número errado.
+
+Para colocar essas perguntas de triagem no primeiro acesso do aluno, veja a [anamnese online](/painel-do-consultor/anamnese-e-avaliacao/).
 
 ## Resumo
 

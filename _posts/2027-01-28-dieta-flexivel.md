@@ -1,12 +1,14 @@
 ---
-title: "Dieta flexível: como funciona na prática"
-description: "Dieta flexível na prática: o que é, como metas de macros e a regra de base nutritiva funcionam, exemplo de dia com sobremesa e para quem não serve."
+title: "Dieta flexível: como funciona e como explicar ao paciente"
+description: "Dieta flexível: metas de macros, regra da base nutritiva, exemplo de dia com sobremesa e como explicar a estratégia a alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pergunta "dá para ter resultado comendo chocolate todo dia?" chega cedo ou tarde no seu atendimento. O texto abaixo foi escrito para o aluno ler, com as metas de macros, a regra da base nutritiva e um exemplo de dia com sobremesa. No fim, você encontra como usar esse material no acompanhamento.
 
 "Dá para ter resultado comendo chocolate todo dia?" A pergunta parece provocação, mas é a dúvida central de quem já tentou dieta rígida e desistiu na segunda semana. A dieta flexível nasceu justamente dessa ideia: nenhum alimento é proibido, desde que o total do dia faça sentido.
 
@@ -89,6 +91,17 @@ Para muita gente, o último nível é o mais sustentável: há um plano, mas cad
 A dieta flexível dá liberdade, mas a liberdade funciona melhor com alguém conferindo se o resultado está vindo. O nutricionista ajusta as metas conforme a evolução, monta substituições que cabem na sua rotina e percebe quando a flexibilidade virou desorganização.
 
 Profissionais que usam a [Revo](/) entregam a dieta no app com os macros de cada refeição somados e substituições por alimento, então você troca o arroz pela batata sem fazer conta. O check-in semanal registra peso, fotos, energia, sono e como foi a dieta, e o nutricionista ajusta o plano com base nisso. Se você é nutricionista, é uma forma prática de dar flexibilidade com controle.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** as metas de energia e de macros são suas. Escolha com o paciente o nível de aplicação (contagem completa, parcial, por porções ou plano com trocas) que ele consegue manter.
+- **Personal e coach:** definir calorias e macros é atribuição do nutricionista. Você pode explicar a lógica da base nutritiva com uma parte livre planejada e encaminhar quem quer metas individuais.
+- **Na anamnese:** pergunte sobre dietas rígidas anteriores, ciclos de restrição e exagero, transtorno alimentar e como a pessoa se sente ao registrar o que come.
+- **No check-in:** observe se a parte livre está planejada ou improvisada no fim do dia, e se contar está ajudando ou gerando ansiedade.
+- **Quando encaminhar:** histórico de transtorno alimentar pede nutricionista e, muitas vezes, psicólogo. Diabetes, doença renal ou alergias graves pedem o nutricionista junto com o médico.
+- **Mande este artigo para o paciente:** o exemplo do chocolate mostra que a sobremesa prevista não estraga o dia.
+
+Para entregar o plano com substituições por alimento e macros já somados, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

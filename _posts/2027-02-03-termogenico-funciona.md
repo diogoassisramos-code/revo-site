@@ -1,12 +1,14 @@
 ---
-title: "Termogênico funciona para emagrecer?"
-description: "Termogênico funciona? Veja o que os ingredientes mais comuns fazem de verdade, os riscos, quem não deve usar e um checklist para ler o rótulo."
+title: "Termogênico funciona? Guia para quem acompanha alunos"
+description: "Termogênico funciona? O que os ingredientes fazem, os riscos, quem não deve usar e como orientar o aluno ou paciente que quer comprar um."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** cedo ou tarde o aluno manda a foto de um pote com chamas no rótulo e pergunta se pode tomar. O texto abaixo foi escrito para ele ler, com o que cada ingrediente faz, os riscos, quem não deve usar e um checklist do rótulo. No fim, você encontra como usar esse material no acompanhamento.
 
 O pote promete "queima acelerada", tem chamas no rótulo e custa o equivalente a duas semanas de mercado de frutas. Você toma de manhã, sente o coração um pouco acelerado e uma energia extra no treino. Parece que está funcionando. Um mês depois, a balança mostra praticamente o mesmo número.
 
@@ -93,6 +95,17 @@ Mandar a foto do rótulo e a lista do que você já usa evita que o profissional
 ## Acompanhamento no lugar do atalho
 
 O que acelera o resultado de verdade é ter alguém ajustando treino e alimentação com base no que acontece com você. Veja [o que o aluno ganha com consultoria online](/blog/consultoria-online-funciona/). Profissionais que usam a [Revo](/) entregam treino, dieta e protocolo de suplementos pelo app, com dose e horário definidos por quem é habilitado, e você marca o que tomou. O check-in semanal com peso, fotos, energia e sono mostra se o plano está funcionando, inclusive se algum suplemento está atrapalhando o seu sono.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a decisão de usar, a dose e o horário são seus ou do médico. Peça a foto do rótulo e a lista de tudo que o paciente já consome com cafeína antes de responder.
+- **Personal e coach:** você não indica termogênico. Pode explicar de forma geral o que os ingredientes fazem, mostrar o peso de cada fator no resultado e encaminhar ao nutricionista ou ao médico.
+- **Na anamnese:** pergunte sobre pressão alta, arritmia, doença cardíaca, ansiedade, insônia, gestação, medicamentos contínuos e doença no fígado, rins ou tireoide. Qualquer um desses itens leva a conversa para o médico.
+- **Atleta com controle antidoping:** qualquer suplemento com estimulante pede cuidado extra antes do uso.
+- **No check-in:** se o aluno já usa, observe sono, palpitação, ansiedade e desempenho no treino. Sintoma que persiste vai para o médico.
+- **Mande este artigo para o aluno:** a mensagem pronta do artigo faz ele chegar ao profissional com a foto do rótulo e a lista do que já toma.
+
+Para colocar essas perguntas de triagem no primeiro acesso do aluno, veja a [anamnese online](/painel-do-consultor/anamnese-e-avaliacao/).
 
 ## Resumo
 

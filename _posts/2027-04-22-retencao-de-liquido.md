@@ -1,12 +1,14 @@
 ---
-title: "Retenção de líquido: o que é e o que ajuda"
-description: "Retenção de líquido: entenda por que o corpo acumula água, os hábitos que ajudam a reduzir o inchaço e os sinais que pedem avaliação médica."
+title: "Retenção de líquido: o que explicar ao seu aluno"
+description: "Retenção de líquido: causas comuns, o que ajuda e sinais de alerta, para explicar ao aluno ou paciente por que a balança sobe de um dia para o outro."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a segunda-feira com um quilo a mais na balança e o aluno assustado é rotina de quem acompanha emagrecimento. O texto abaixo foi escrito para o aluno ler, com as causas mais comuns de inchaço, os hábitos que ajudam e os sinais que pedem médico. No fim, você encontra como usar esse material no acompanhamento.
 
 Você comeu uma pizza no sábado, acordou no domingo com o rosto inchado, o anel apertado e a balança marcando um quilo a mais. Não dá para ter ganhado um quilo de gordura em uma noite. O que aconteceu foi retenção de líquido.
 
@@ -93,6 +95,17 @@ Quem acompanha o peso todo dia sente a retenção na pele. Algumas práticas dei
 4. Combine o peso com outras medidas, como fotos e circunferências.
 
 Se você tem acompanhamento com nutricionista, conte quando perceber inchaço frequente. Ele consegue olhar para a sua alimentação como um todo, e não só para o dia em que a balança subiu. Profissionais que usam a [Revo](/) recebem check-in com peso, fotos de frente, lado e costas, energia, sono e dieta, e comparam as semanas lado a lado. Assim, uma segunda-feira inchada vira só um ponto no gráfico, e não motivo para mudar tudo.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre medicamentos, gestação, ciclo menstrual e se o inchaço já é frequente. Isso muda a leitura do peso desde a primeira semana.
+- **No check-in:** peça que o aluno anote o contexto da semana (refeição mais salgada, viagem, treino pesado, fase do ciclo) e compare médias, não o número de segunda.
+- **Como explicar ao aluno:** use a tabela de causas e o exemplo do glicogênio para mostrar que o peso a mais depois do fim de semana é, na maior parte, água e conteúdo intestinal.
+- **Quem orienta o quê:** ajustes de sal e de alimentação são com o nutricionista. Personal e coach podem reforçar movimento, pausas ativas e hidratação. Diurético é medicamento: só com indicação médica.
+- **Quando encaminhar ao médico:** inchaço em uma perna só, com falta de ar ou dor no peito, que não melhora com descanso, na gestação ou depois de iniciar ou trocar um remédio.
+- **Material de apoio:** mande este artigo para o aluno. Ele chega ao check-in sabendo diferenciar inchaço de ganho de gordura.
+
+Para receber peso, fotos e o contexto da semana de cada aluno numa fila só, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Beta-alanina: para quem faz sentido"
-description: "Beta alanina: como funciona, em que tipo de treino pode ajudar, por que dá formigamento e um teste para saber se vale a pena para você."
+title: "Beta-alanina: o que explicar ao aluno e ao paciente"
+description: "Beta-alanina: como funciona, em que treino pode ajudar e por que formiga, e o que personal e nutricionista podem dizer a alunos e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a beta-alanina costuma chegar ao acompanhamento dentro de um pré-treino, junto com a pergunta sobre o formigamento. O texto abaixo foi escrito para o aluno ler, com o tipo de esforço em que ela pode ajudar e um teste rápido antes de usar. No fim, você vê como levar o tema ao acompanhamento sem passar dos limites de cada profissão.
 
 Você tomou o pré-treino, e quinze minutos depois o rosto, as orelhas e as mãos começaram a formigar. Não é alergia nem sinal de que "está fazendo efeito": é a beta-alanina, um dos ingredientes mais comuns desses produtos, e o formigamento é a reação mais conhecida dela.
 
@@ -88,6 +90,15 @@ A beta-alanina aparece muito em pré-treinos, misturada a cafeína e outros ingr
 ## Acompanhamento faz diferença
 
 Saber se um suplemento está ajudando exige registro: como estava seu desempenho antes, como está depois, como você se sente. Personal trainers e nutricionistas que usam a [Revo](/) montam o protocolo do aluno no app com cada suplemento, dose, horário e observações, e você marca quando tomou. No check-in, você registra peso, fotos, energia e sono, e o profissional compara as semanas para ver se o protocolo está fazendo sentido.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** use o teste rápido do texto como triagem. Se o treino do paciente não tem esforços intensos de 1 a 4 minutos ou a alimentação ainda não está organizada, a beta-alanina não é prioridade no protocolo.
+- **Personal e coach:** você conhece o treino do aluno e pode dizer se ele tem esse tipo de esforço, o que ajuda o nutricionista a decidir. Indicar suplemento, quantidade e tempo de uso não é atribuição do personal.
+- **Na anamnese:** pergunte quais pré-treinos e suplementos o aluno usa, se compete em prova com antidoping e se tem doença, usa medicamento contínuo, está grávida ou amamentando.
+- **No check-in:** registre desempenho, energia e sono antes e depois de qualquer mudança no protocolo. Sem esse antes e depois, não dá para saber se o suplemento acrescentou algo.
+- **Quando encaminhar:** formigamento com falta de ar, inchaço, coceira forte ou mal-estar pede atendimento médico. Atleta que passa por antidoping deve confirmar cada produto com o nutricionista.
+- **Mande este artigo para o aluno:** ele entende que o formigamento não indica efeito e que o benefício depende do tipo de treino.
 
 ## Resumo
 

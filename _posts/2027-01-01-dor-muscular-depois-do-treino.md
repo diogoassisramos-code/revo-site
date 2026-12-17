@@ -1,12 +1,14 @@
 ---
-title: "Dor muscular depois do treino: é normal?"
-description: "Dor muscular depois do treino: quando é normal, quanto tempo dura, o que ajuda na recuperação e os sinais de alerta que pedem avaliação médica."
+title: "Dor muscular depois do treino: o que dizer ao aluno"
+description: "Dor muscular depois do treino: como diferenciar dor comum de sinal de alerta, quando ajustar o treino e quando encaminhar o aluno para avaliação médica."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** a mensagem "estou todo dolorido, posso treinar hoje?" é comum, principalmente de quem está começando ou voltando depois de um tempo parado. O texto abaixo foi escrito para o aluno ler, com a tabela que separa a dor comum dos sinais de alerta e o que ajuda na recuperação. No fim, você encontra como usar esse material no acompanhamento.
 
 Primeiro treino de perna depois de meses parado. No dia, tudo bem. No dia seguinte, descer a escada vira um desafio e sentar no vaso exige planejamento. No outro dia, está pior ainda. Isso é normal?
 
@@ -102,6 +104,17 @@ A dor que você sente é uma informação útil para quem monta seu treino. Um b
 - [ ] Se houve algum sinal da tabela de alerta.
 
 Com acompanhamento, isso fica mais fácil. Personal trainers que usam a [Revo](/) entregam o treino no app do aluno com player guiado, timer de descanso e registro de carga em cada série, e o check-in periódico registra energia, sono e como foi a semana. O profissional vê a evolução das cargas e as observações do aluno no mesmo lugar e ajusta o próximo treino sem depender da memória de ninguém.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte há quanto tempo o aluno está parado, como era o treino anterior, se tem lesão ou dor recorrente e se usa algum medicamento. Quem volta depois de meses precisa de volume e carga moderados nas primeiras semanas.
+- **Na prescrição:** aumente uma variável de cada vez e não copie o volume de quem treina há anos. Exercícios novos e com muita fase excêntrica pedem uma entrada gradual.
+- **No check-in:** pergunte em qual músculo doeu, depois de qual treino, quanto tempo durou e se atrapalhou a sessão seguinte. O checklist do texto já organiza essas perguntas.
+- **Limites de cada um:** ajustar volume, exercício e progressão é com o personal. Alimentação para a recuperação é com o nutricionista, e remédio para dor é decisão do médico.
+- **Quando encaminhar:** dor aguda ou na articulação, inchaço importante, fraqueza acentuada, urina escura, dor no peito, falta de ar ou tontura pedem avaliação médica antes de qualquer treino.
+- **Mande este artigo para o aluno:** ele aprende que dor não mede a qualidade do treino e passa a relatar o que sente em vez de esconder.
+
+Para receber esses relatos no dia combinado, em vez de mensagens soltas, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

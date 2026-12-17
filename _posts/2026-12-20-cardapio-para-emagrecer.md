@@ -1,12 +1,14 @@
 ---
-title: "Cardápio para emagrecer: exemplo de um dia"
-description: "Cardápio para emagrecer: exemplo de um dia com comida de verdade, trocas para cada refeição, lista de compras e como adaptar à sua rotina sem passar fome."
+title: "Cardápio para emagrecer: modelo de um dia para seus alunos"
+description: "Cardápio para emagrecer: modelo de um dia com comida de verdade, trocas e lista de compras para usar como base com seus alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** se você é nutricionista, personal ou coach, o pedido "me passa um cardápio para emagrecer" chega toda semana. Abaixo está um modelo de um dia escrito para o aluno ler, com trocas e lista de compras. No fim, você encontra como usar esse material no seu acompanhamento sem que ele vire cardápio pronto.
 
 Você decidiu que segunda começa. Abre a internet, procura um cardápio para emagrecer e encontra opções com chia, couve no café da manhã, salmão todo dia e um lanche de "3 amêndoas". Na quarta, já está comendo o que dá, porque nada daquilo cabe na sua rotina nem no seu mercado.
 
@@ -96,6 +98,17 @@ Se você tem alguma condição de saúde (diabetes, hipertensão, doença renal,
 ## Por que um plano individual vai mais longe
 
 O exemplo acima é genérico de propósito. Um nutricionista calcula suas necessidades, monta o cardápio com seus horários, suas preferências e seu treino, e ajusta conforme a resposta do seu corpo. Profissionais que usam a [Revo](/) entregam a dieta pelo app, com cada refeição, os alimentos, as substituições e os macros somados, e recebem um check-in no dia combinado com peso, fotos, energia, sono e como foi a dieta. Se você é nutricionista e está lendo, é uma forma de entregar um plano que o paciente consulta no celular na hora de montar o prato.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** use o modelo como ponto de partida da conversa, não como prescrição. As porções saem da avaliação de cada paciente, e as trocas da tabela ajudam a montar substituições que ele vai de fato usar.
+- **Personal e coach:** montar plano alimentar é atribuição do nutricionista. Você pode reforçar os princípios gerais (proteína nas refeições, metade do prato com vegetais) e encaminhar quem precisa de um plano.
+- **Na anamnese:** pergunte horários, onde a pessoa come, quem cozinha e quanto ela gasta no mercado. São essas respostas que definem quais trocas fazem sentido.
+- **No check-in semanal:** olhe fome, adesão às refeições, medidas e fotos antes de mexer nas calorias. Balança sozinha engana.
+- **Quando encaminhar:** quem tem diabetes, hipertensão, doença renal, histórico de compulsão ou restrição, ou está grávida ou amamentando, precisa de avaliação individual antes de qualquer cardápio.
+- **Material de apoio:** mande este artigo para o aluno. Ele entende a lógica do prato e chega à consulta com dúvidas melhores.
+
+Para entregar o plano no celular do paciente, com substituições e macros já somados, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

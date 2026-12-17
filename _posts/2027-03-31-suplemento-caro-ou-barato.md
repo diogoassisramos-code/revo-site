@@ -1,12 +1,14 @@
 ---
-title: "Suplemento caro é melhor? Como comparar marcas"
-description: "Suplemento caro nem sempre é melhor. Aprenda a comparar whey e creatina pelo custo por dose, ler o rótulo, checar registro e evitar pagar por marketing."
+title: "Suplemento caro é melhor? O que responder ao aluno"
+description: "Suplemento caro é melhor? Custo por dose, leitura de rótulo e quando vale pagar mais, para orientar seus alunos e pacientes a comparar marcas."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno manda a foto de dois potes de whey, um pelo dobro do preço do outro, e pergunta qual levar. O texto abaixo foi escrito para ele ler, com a conta do custo por dose, o que olhar no rótulo e quando faz sentido pagar mais. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Na prateleira, dois potes de whey quase do mesmo tamanho: um custa R$ 99, o outro R$ 219. O caro tem embalagem preta, nome em inglês e um atleta na foto. A pergunta que todo mundo faz é se a diferença de preço aparece no resultado.
 
@@ -91,6 +93,15 @@ Quem tem doença renal, hepática, está gestante, amamentando ou usa medicament
 ## Acompanhamento que evita desperdício
 
 Comprar suplemento sem saber se precisa é a forma mais comum de gastar à toa. Um nutricionista olha a sua alimentação e diz o que faz sentido incluir, em que dose e em que horário. Profissionais que usam a [Revo](/) entregam o protocolo de suplementos pelo app, com dose, horário e observações, e você marca cada um como tomado. Assim fica claro o que está usando e se está usando direito. Se você é profissional e está lendo, é uma forma simples de organizar a indicação de cada aluno.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quais suplementos a pessoa compra, quanto gasta por mês e quem indicou. Muitas vezes a primeira economia é descobrir que ela não precisa de algum deles.
+- **Faça a conta com o aluno:** compare os produtos que ele encontra pelo custo do ativo por dose, não pelo preço do pote.
+- **Na leitura do rótulo:** mostre porção, proteína por porção e lista de ingredientes no whey, e se a creatina é monoidratada, sem blend com nome proprietário.
+- **Atletas testados:** para quem passa por antidoping, reforce a preferência por produtos com certificação de lote.
+- **Quem orienta o quê:** o personal pode ensinar a comparar preço e rótulo, mas não indica suplemento nem dose; a indicação individual com dose e horário é do nutricionista ou do médico; doença renal ou hepática, gestação, amamentação ou uso de medicamento pedem conversa com o médico antes.
+- **Mande este artigo para o aluno** como material de apoio: o checklist contra preço baixo demais ajuda a evitar produto falsificado.
 
 ## Resumo
 

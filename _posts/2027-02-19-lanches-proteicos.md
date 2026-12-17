@@ -1,12 +1,14 @@
 ---
-title: "Lanches proteicos práticos para o dia a dia"
-description: "Lanches proteicos práticos: tabela com a proteína aproximada de cada opção, combinações para trabalho, pós-treino e noite, preparo e lista de compras."
+title: "Lanches proteicos práticos: opções para seus pacientes"
+description: "Lanches proteicos práticos: proteína de cada opção, combinações por momento do dia e lista de compras para usar com alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** fechar a meta de proteína do dia é um dos pontos em que o paciente mais trava, e a dúvida costuma chegar como "o que eu como no lanche?". O texto abaixo foi escrito para ele ler, com a tabela de opções, combinações por momento do dia, um preparo de domingo e a lista de compras. No fim, você encontra como usar esse material no acompanhamento.
 
 Faça a conta: se a sua meta de proteína é 120 g por dia e você faz três refeições, cada uma precisaria ter 40 g. Para muita gente, isso é um prato bem mais cheio de proteína do que o habitual. Com dois lanches de 15 g no meio do caminho, as refeições principais caem para 30 g cada. Fica bem mais fácil.
 
@@ -113,6 +115,17 @@ Ovos cozidos e frango cozido costumam durar alguns dias na geladeira, bem armaze
 ## Quando vale ter acompanhamento
 
 A tabela resolve o básico. Ajustar a meta de proteína ao seu corpo, encaixar os lanches na sua rotina e trocar opções quando você enjoar é trabalho do nutricionista. Nutricionistas que usam a [Revo](/) montam a dieta com as refeições, os lanches e os macros somados, incluindo substituições para cada item, e você acompanha tudo pelo app. Se você é profissional e está lendo, é assim que dá para entregar isso ao aluno sem PDF perdido no WhatsApp.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a meta de proteína e a distribuição entre refeições e lanches são suas. Use a tabela para montar substituições que o paciente consiga levar para o trabalho ou para o pós-treino.
+- **Personal e coach:** você pode mostrar as opções de forma geral e reforçar a proteína distribuída no dia, mas meta de proteína e plano alimentar ficam com o nutricionista.
+- **Na anamnese:** pergunte se a pessoa tem geladeira no trabalho, quanto tempo fica fora de casa, se come carne e se tem alergia ou intolerância alimentar.
+- **No check-in:** se a proteína do dia não fecha, veja se os lanches estão prontos na geladeira ou dependem de improviso antes de aumentar as refeições principais.
+- **Quando encaminhar:** doença renal, alergia alimentar, gestação ou uso de medicamento pedem ajuste da proteína com médico ou nutricionista.
+- **Mande este artigo para o paciente:** a lista de compras e o preparo de domingo ajudam a transformar a meta em lanche pronto.
+
+Para o paciente ver os lanches como checklist no app, junto com as refeições, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

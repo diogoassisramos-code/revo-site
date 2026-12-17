@@ -1,12 +1,14 @@
 ---
-title: "Lista de compras saudável e barata"
-description: "Lista de compras saudável e barata: o que comprar por categoria, como comparar o custo da proteína e um roteiro para a semana sem desperdício."
+title: "Lista de compras saudável e barata: modelo para o aluno"
+description: "Lista de compras saudável e barata: o que comprar por categoria, custo da proteína e roteiro semanal, um modelo para entregar a alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "o que eu compro?" e "comer bem é caro" aparecem logo nas primeiras semanas de acompanhamento. Abaixo está um texto escrito para o aluno ler, com uma lista por categoria, a conta do custo da proteína e um roteiro de compra semanal. No fim, você encontra como usar esse material no acompanhamento.
 
 Você entra no mercado com a ideia de "comer melhor esta semana", passa pelo corredor de produtos com selo fit, enche o carrinho e chega no caixa com uma conta maior do que esperava. Na quinta-feira, metade das verduras já murchou na geladeira.
 
@@ -106,6 +108,17 @@ Com um plano individual, a lista de compras fica muito mais simples, porque voc�
 Nutricionistas que usam a [Revo](/) entregam a dieta pelo app, com cada refeição, os alimentos, os macros e as substituições por item. Você abre o celular no mercado e já sabe o que precisa comprar. Se você é nutricionista, dá para montar o plano e acompanhar o check-in do paciente no mesmo lugar.
 
 Se você tem alguma condição de saúde, está gestante ou usa medicamento, procure um nutricionista antes de mudar a alimentação.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quem faz as compras, onde, com que frequência e quanto a pessoa costuma gastar. O orçamento define quais fontes de proteína fazem sentido.
+- **Nutricionista:** adapte a lista ao plano do paciente e use a conta do custo de 10 g de proteína para montar substituições quando um item encarece.
+- **Personal e coach:** você pode mandar a lista como referência geral de alimentação. Quantidades e distribuição nas refeições ficam com o nutricionista.
+- **No check-in:** se a adesão cai no fim da semana, pergunte se a comida acabou ou estragou. Às vezes o ajuste está no roteiro de compra, não no plano.
+- **Quando encaminhar:** condição de saúde, gestação ou uso de medicamento pedem nutricionista antes de mudar a alimentação.
+- **Material de apoio:** mande este artigo para o aluno levar ao mercado e refazer a conta da proteína com os preços da cidade dele.
+
+Para o paciente abrir o plano no mercado e ver as substituições de cada item, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

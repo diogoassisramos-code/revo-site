@@ -1,12 +1,14 @@
 ---
-title: "Em quanto tempo aparece resultado na musculação"
-description: "Resultado na musculação: o que costuma mudar nas primeiras semanas, em 3 e 6 meses, como medir sem se enganar e os erros que atrasam o progresso."
+title: "Resultado na musculação: prazos para explicar ao aluno"
+description: "Resultado na musculação: o que costuma mudar nas primeiras semanas e em 3 e 6 meses, e como medir a evolução com o aluno sem prometer prazo."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** a frase "treino há semanas e nada mudou no espelho" costuma aparecer justo na fase em que o aluno pensa em desistir. O texto abaixo foi escrito para o aluno ler, com uma linha do tempo geral, o que acelera e o que trava e como medir sem se enganar. No fim, você encontra como usar esse material no acompanhamento.
 
 Três semanas de treino, quatro vezes por semana, sem faltar. Você se olha no espelho e vê exatamente a mesma pessoa de antes. Bate a dúvida: será que estou fazendo errado? Será que musculação não funciona para mim?
 
@@ -78,6 +80,17 @@ Se depois de 3 ou 4 meses de treino regular nada mudou (nem carga, nem medidas, 
 ## Acompanhamento deixa a evolução visível
 
 Boa parte da frustração vem de não enxergar o progresso. Com acompanhamento, alguém compara as suas semanas e ajusta o treino quando a evolução trava. Profissionais que usam a [Revo](/) entregam o treino pelo app, com player guiado, timer de descanso e registro de carga em cada série. No check-in, você envia peso, fotos de frente, lado e costas, energia e sono, e o profissional compara as semanas lado a lado. A foto da semana 1 ao lado da semana 12 costuma responder a pergunta "está funcionando?" melhor do que o espelho.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte o objetivo, o histórico de treino, a rotina de sono e alimentação e o que o aluno espera ver, e em quanto tempo. Alinhar a expectativa no início ajuda a evitar frustração no segundo mês.
+- **Na primeira semana:** combine como a evolução será medida: cargas dos exercícios principais, fotos a cada 2 a 4 semanas com a mesma luz e o mesmo ângulo, medidas com fita e média semanal de peso.
+- **No check-in:** mostre a evolução das cargas e compare fotos de semanas diferentes lado a lado. É assim que o aluno enxerga o que o espelho de todo dia esconde.
+- **Limites de cada um:** treino, progressão e descanso são com o personal. Se a alimentação parece travar o resultado, encaminhe ao nutricionista, e dor articular, tontura ou falta de ar fora do normal vão para o médico.
+- **Quando revisar:** se depois de 3 ou 4 meses de treino regular nada mudou (carga, medidas e fotos), revise o treino e sugira uma avaliação da alimentação com nutricionista.
+- **Mande este artigo para o aluno:** a linha do tempo ajuda a ajustar a expectativa e a não desistir justo quando as cargas começam a subir.
+
+Para mostrar fotos e medidas de semanas diferentes lado a lado, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

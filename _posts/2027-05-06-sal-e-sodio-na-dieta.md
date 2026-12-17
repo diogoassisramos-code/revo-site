@@ -1,12 +1,14 @@
 ---
-title: "Sal e sódio na dieta: quanto é demais"
-description: "Sódio na dieta: a diferença entre sal e sódio, o limite diário mais citado, como ler o rótulo com exemplo, onde o sódio se esconde e trocas práticas."
+title: "Sal e sódio na dieta: o que explicar ao paciente"
+description: "Sal e sódio na dieta: diferença entre os dois, limite diário mais citado e leitura de rótulo com exemplo, para orientar alunos e pacientes no dia a dia."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "eu quase não coloco sal" é uma resposta comum na anamnese, e a conta do rótulo costuma mostrar outra coisa. Abaixo está um texto escrito para o aluno ler, com a conversão de sal para sódio, um exemplo de dia e onde o sódio se esconde. No fim, você encontra como usar esse material no acompanhamento.
 
 "Eu quase não coloco sal na comida." É uma frase comum, e muitas vezes verdadeira. O detalhe é que a maior parte do sódio que a gente consome não vem do saleiro. Vem do pão, do queijo, do frango temperado pronto, do caldo em cubo, do molho e do lanche rápido do meio da tarde.
 
@@ -85,6 +87,17 @@ Nada disso exige cortar alimentos de que você gosta. Assim como na [dieta flex�
 Procure o médico se você tem pressão alta, histórico familiar de doenças cardiovasculares ou renais, ou usa medicamentos contínuos. Procure um nutricionista se quer ajustar a alimentação de forma individual, se faz treinos longos com muito suor ou se tem dúvidas sobre o que comer.
 
 O nutricionista consegue olhar a sua rotina real e montar um plano com trocas que funcionam para você. Profissionais que usam a [Revo](/) entregam a dieta pelo app, com refeições, alimentos, substituições e observações por item (como "prefira a versão com menos sódio"), e acompanham pelo check-in semanal o peso, as fotos, a energia, o sono e como foi a dieta. Se você é nutricionista, as observações por alimento são um bom lugar para essas orientações práticas de rótulo.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre pressão alta, doença nos rins ou no coração, medicamentos contínuos e gestação, além dos industrializados que a pessoa come toda semana (pão, queijo, embutidos, molhos).
+- **Nutricionista:** a quantidade de sódio de cada paciente e as trocas do plano são decisões suas. Observações por alimento, como "prefira a versão com menos sódio", deixam a orientação de rótulo dentro do plano.
+- **Personal e coach:** você pode explicar a diferença entre sal e sódio e o efeito na balança, mas não prescreve dieta. Quem tem pressão alta ou outra condição vai para médico e nutricionista.
+- **No check-in:** quando o peso subir depois de pizza, japonês com shoyu ou churrasco, peça o contexto antes de mexer no plano. Costuma ser retenção de água, não gordura.
+- **Treinos longos com muito suor:** a reposição de sódio é individual e deve ser avaliada pelo nutricionista, principalmente em provas longas e calor.
+- **Material de apoio:** mande este artigo para o aluno. Ele aprende a contar a porção real do rótulo e a reconhecer onde o sódio se esconde.
+
+Para colocar essas orientações como observação em cada alimento do plano, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

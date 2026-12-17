@@ -1,12 +1,14 @@
 ---
-title: "Suplementos para corrida: gel, cafeína e eletrólitos"
-description: "Suplementos para corrida sem exagero: quando o gel faz diferença, como pensar a cafeína, quando repor eletrólitos e como testar tudo antes da prova."
+title: "Suplementos para corrida: como orientar seus corredores"
+description: "Suplementos para corrida: quando gel, cafeína e eletrólitos fazem sentido e como testar antes da prova, para orientar os corredores que você acompanha."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** perto da primeira meia maratona, o aluno quer saber se precisa de gel, cafeína ou sal, e muitas vezes só pensa nisso na semana da prova. O texto abaixo foi escrito para o corredor ler, com uma tabela por duração de corrida e um roteiro para testar tudo no treino longo. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Quilômetro 16 de uma meia maratona. As pernas pesam, o ritmo cai sozinho e a cabeça começa a negociar uma caminhada. Muita gente chama isso de "falta de preparo", mas parte do problema costuma ser outra coisa: o corpo ficou sem combustível de fácil acesso porque ninguém planejou o que comer e beber durante a prova.
 
@@ -98,6 +100,17 @@ Tudo o que você vai usar no dia precisa ser testado em treino. Um roteiro simpl
 ## Acompanhamento faz diferença
 
 Quem corre com planilha de treino e plano de alimentação ajustado à prova tende a errar menos no dia. Personal trainers e nutricionistas que usam a [Revo](/) entregam treino, dieta e protocolo de suplementos pelo app, com horário e observações para cada item, e o aluno marca o que tomou. No check-in, o profissional vê energia, sono e como foi a semana, e ajusta o plano antes da prova, não depois.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte a duração dos treinos longos, as provas do calendário, o uso atual de café, pré-treino ou gel e se há diabetes, pressão alta, problema renal, arritmia, gestação ou uso de medicamento.
+- **Na planilha:** marque o treino longo da semana como o laboratório da estratégia de prova e mude uma coisa por vez.
+- **No check-in:** peça que o aluno anote estômago, energia no final, vontade de ir ao banheiro e, quando usar cafeína, o sono da noite seguinte.
+- **Como explicar ao aluno:** em corridas de até 45 minutos, quase nunca precisa de suplemento, e nenhum produto deve estrear no dia da prova.
+- **Quem orienta o quê:** o treinador ou personal organiza a planilha e os treinos de teste, mas não prescreve gel, cafeína nem cápsula de sal; a quantidade de carboidrato, cafeína e eletrólitos é ajuste do nutricionista; doenças, gestação ou medicamentos pedem o médico antes.
+- **Mande este artigo para o aluno** como material de apoio: o roteiro de teste vira o plano escrito do treino longo.
+
+Se você prepara corredores para provas, veja como a Revo funciona [para treinadores](/para/treinadores/).
 
 ## Resumo
 

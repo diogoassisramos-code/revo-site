@@ -1,12 +1,14 @@
 ---
-title: "Alimentos para ganhar massa: o que priorizar no prato"
-description: "Alimentos para ganhar massa muscular: o papel de proteína, carboidrato e gordura, lista por grupo, como montar o prato e exemplos de refeições do dia."
+title: "Alimentos para ganhar massa: o que ensinar ao aluno"
+description: "Alimentos para ganhar massa muscular: papel de cada nutriente, lista por grupo e exemplos de refeições para orientar alunos e pacientes na hipertrofia."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** quem quer ganhar massa costuma chegar pedindo o suplemento certo ou o alimento milagroso, enquanto come pouco e com pouca proteína nas refeições. Abaixo está um texto escrito para o aluno ler, com o papel de cada nutriente, uma lista por grupo e exemplos de refeições. No fim, você encontra como usar esse material no acompanhamento.
 
 Quem começa a treinar para ganhar massa costuma ir direto atrás do alimento milagroso: o suplemento certo, a pasta de amendoim, a batata-doce. Enquanto isso, o que mais pesa no resultado continua igual: comer o suficiente, ter proteína em boa parte das refeições e manter isso por meses.
 
@@ -89,6 +91,17 @@ Quem tem pouco apetite pode aproveitar alimentos com mais energia em pouco volum
 Se você tem alguma condição de saúde, usa medicamento, tem histórico de relação difícil com a comida ou simplesmente não está vendo resultado depois de alguns meses, procure um nutricionista. Ele define quantidades, horários e substituições para o seu caso.
 
 Nutricionistas e personal trainers que usam a [Revo](/) entregam dieta, treino e protocolo pelo app. Você vê as refeições com as substituições combinadas, segue o treino do dia com registro de carga e, no check-in, envia peso, fotos, energia, sono e como foi a dieta, para o profissional ajustar o plano com base no que está acontecendo.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quantas refeições a pessoa faz, se tem proteína no café da manhã e nos lanches, como estão o apetite e o sono e quanto cabe no orçamento.
+- **Nutricionista:** use a lista por grupo para montar substituições que o paciente consegue comprar. Quantidades, horários e distribuição da proteína são definidos por você.
+- **Personal e coach:** prescrever dieta e suplemento não é sua atribuição. Você pode reforçar os princípios do artigo (energia suficiente, proteína ao longo do dia, consistência) e encaminhar ao nutricionista.
+- **No check-in:** cruze peso, fotos e carga registrada no treino. Ganho de massa é lento, então mantenha a estratégia por algumas semanas antes de julgar.
+- **Quando encaminhar:** condição de saúde, uso de medicamento, histórico de relação difícil com a comida ou alguns meses sem resultado pedem nutricionista.
+- **Material de apoio:** mande este artigo para o aluno. Ele entende que o prato vem antes do suplemento.
+
+Para o aluno ver as refeições e as substituições combinadas no celular, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

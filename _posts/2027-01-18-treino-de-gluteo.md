@@ -1,12 +1,14 @@
 ---
-title: "Treino de glúteo: exercícios e divisão"
-description: "Treino de glúteo: os músculos envolvidos, os melhores exercícios por função, quantas vezes treinar na semana, um modelo de divisão e erros comuns."
+title: "Treino de glúteo: modelo para usar com seus alunos"
+description: "Treino de glúteo: exercícios por função, frequência semanal, modelo de divisão e progressão para o personal usar como base com seus alunos."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** o pedido de "treino focado em glúteo" é frequente, muitas vezes de quem já faz um dia inteiro de variações sem ver diferença. O texto abaixo foi escrito para o aluno ler, com os músculos e suas funções, exercícios organizados por função e um modelo de divisão. No fim, você encontra como usar esse material no acompanhamento.
 
 Muita gente faz "dia de glúteo" com dez exercícios diferentes, sai da academia com a perna tremendo e, meses depois, não vê diferença. O problema raramente é falta de esforço. Costuma ser falta de progressão, excesso de exercícios parecidos e pouca frequência na semana.
 
@@ -85,6 +87,17 @@ Se sentir dor (e não só cansaço muscular) na lombar, no quadril ou no joelho,
 O mesmo exercício pode ser ótimo para uma pessoa e desconfortável para outra, dependendo do histórico, da mobilidade e do objetivo. Um personal avalia isso, escolhe as variações certas e ajusta a progressão pelo que você registra.
 
 Personal trainers que usam a [Revo](/) montam o treino no app, com séries, repetições, descanso e observações em cada exercício. Você segue o treino do dia no player guiado, com timer de descanso, marca cada série e registra a carga, e o profissional vê sua evolução e responde o check-in com fotos. Se você é personal, é uma forma simples de acompanhar a progressão de glúteo de cada aluno.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte o histórico de treino, quantos dias o aluno tem na semana, se sente dor na lombar, no quadril ou no joelho e qual é o objetivo além do glúteo. A escolha das variações depende disso.
+- **Na prescrição:** use o modelo do texto como ponto de partida, não como ficha pronta. Escolha dois ou três exercícios por sessão, com extensão de quadril no centro, e distribua o glúteo em dois ou três dias da semana.
+- **No check-in:** acompanhe carga e repetições do exercício principal e compare fotos de semanas diferentes. Carga que não sobe pede ajuste na progressão, não mais variações.
+- **Como explicar ao aluno:** mostre que poucos exercícios bem progredidos rendem mais do que muitas variações parecidas. A lista de erros comuns do texto ajuda nessa conversa.
+- **Quando encaminhar:** dor (e não só cansaço muscular) na lombar, no quadril ou no joelho pede parar o exercício e avaliação com médico ou fisioterapeuta.
+- **Mande este artigo para o aluno:** ele entende a lógica da divisão e passa a anotar carga e repetições de cada sessão.
+
+Para montar a divisão a partir de modelos e de uma biblioteca de exercícios, veja a [montagem de treino](/painel-do-consultor/montagem-de-treino/).
 
 ## Resumo
 

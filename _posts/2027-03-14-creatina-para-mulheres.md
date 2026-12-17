@@ -1,12 +1,14 @@
 ---
-title: "Creatina para mulheres: mitos e verdades"
-description: "Creatina para mulher: masculiniza, incha, engorda? Veja mitos e verdades, o que esperar, como costuma ser usada e quando falar com o médico antes."
+title: "Creatina para mulheres: o que explicar às suas alunas"
+description: "Creatina para mulheres: mitos e verdades, o que esperar na balança e quando falar com o médico, para responder às dúvidas de alunas e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "creatina incha?" e "vou ficar masculinizada?" são dúvidas que muitas alunas trazem, e outras desistem quando a balança sobe na primeira semana. O texto abaixo foi escrito para a aluna ler, com os mitos mais comuns e o que esperar nas primeiras semanas. No fim, você encontra como usar esse material no seu acompanhamento.
 
 "Creatina é coisa de homem." "Vai me deixar inchada." "Vou ficar masculinizada." Essas frases ainda afastam muitas mulheres de um dos suplementos mais estudados do esporte. Ao mesmo tempo, outras começam a tomar porque viram num vídeo, sem saber o que esperar, e desistem na primeira semana porque a balança subiu.
 
@@ -78,6 +80,17 @@ Também vale cuidado com a qualidade do produto: prefira marcas regularizadas e 
 A creatina é um dos suplementos que mais aparecem quando se fala de mulheres que treinam, mas ela é só uma peça. Proteína suficiente, sono, treino bem estruturado e constância pesam muito mais. Para ver o quadro completo, confira [suplementos para mulheres que treinam](/blog/suplementos-para-mulheres/).
 
 Com acompanhamento, você sabe se a creatina faz sentido para o seu caso e acompanha o efeito com dados, sem se assustar com a balança. Nutricionistas que usam a [Revo](/) registram suplementos no protocolo do app com dose, horário e observações, e você marca como tomado a cada dia. O check-in com peso, fotos de frente, lado e costas, energia e sono ajuda a separar água de gordura, e o treino com registro de carga mostra se a força está subindo.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte se a aluna já usou creatina, o que ouviu sobre ela e se está gestante, tentando engravidar, amamentando, tem doença renal ou usa medicamento contínuo.
+- **Antes de começar:** avise que a balança pode subir nas primeiras semanas por mais água dentro do músculo. Quem sabe disso antes tem menos chance de desistir.
+- **No check-in:** compare medidas, fotos no mesmo padrão e como as roupas servem, não só o peso. Esses dados ajudam a separar água de gordura.
+- **No treino:** registre carga e repetições nos exercícios principais para mostrar à aluna se a força está subindo.
+- **Quem orienta o quê:** o personal pode explicar mitos e verdades de forma geral, sem indicar dose; a dose e a necessidade são definidas com nutricionista ou médico; gestação, amamentação, doença renal ou uso de medicamento pedem o médico antes.
+- **Mande este artigo para a aluna** como material de apoio: a tabela de mitos e verdades responde às dúvidas mais comuns.
+
+Para mostrar à aluna fotos e medidas lado a lado ao longo das semanas, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

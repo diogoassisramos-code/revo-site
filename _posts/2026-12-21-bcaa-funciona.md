@@ -1,12 +1,14 @@
 ---
-title: "BCAA funciona? O que ele faz e quando não vale a pena"
-description: "BCAA funciona? Entenda o que são os aminoácidos de cadeia ramificada, por que quem come proteína suficiente raramente precisa e o que priorizar no lugar."
+title: "BCAA funciona? O que responder ao aluno ou paciente"
+description: "BCAA funciona? O que responder ao aluno ou paciente sobre o que o BCAA faz, por que a proteína completa pesa mais e o que priorizar no lugar."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pergunta sobre BCAA costuma chegar com o pote já comprado, muitas vezes por indicação de alguém da academia. O texto abaixo foi escrito para o aluno ler, com a comparação com whey e comida e uma conta de custo por grama de proteína. No fim, você encontra como usar esse material no acompanhamento, respeitando o que cada profissional pode orientar.
 
 "Toma BCAA antes do treino que não perde músculo." Você provavelmente já ouviu isso na academia, talvez de alguém com uma garrafinha colorida na mão. O BCAA foi, por muito tempo, um dos suplementos mais vendidos para quem treina. Hoje, ele é um dos mais questionados.
 
@@ -92,6 +94,17 @@ Suplemento vem depois disso tudo, e só quando existe uma razão clara.
 A indicação de suplemento com dose e horário para você, de forma individual, é atribuição do nutricionista (ou do médico). O personal pode explicar de forma geral, mas não deve prescrever, como mostramos em [personal pode indicar suplemento](/blog/personal-pode-indicar-suplemento/).
 
 Ter acompanhamento evita gastar com o que você não precisa. Profissionais que usam a [Revo](/) montam a dieta com os macros somados, então dá para ver se a sua proteína já está coberta pela comida antes de pensar em suplemento. Quando um suplemento faz sentido, ele entra no protocolo com dose, horário e observações, e você marca como tomado no app. Se você é nutricionista e está lendo, é uma forma de mostrar ao paciente, com números, por que ele pode deixar o BCAA na prateleira.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** antes de falar do BCAA, some a proteína do plano alimentar. Se a meta do paciente já está coberta pela comida ou pelo whey, mostrar esse número é o argumento mais claro para não acrescentar o suplemento.
+- **Personal e coach:** você pode explicar de forma geral por que a proteína completa importa mais que três aminoácidos isolados. Indicar suplemento com dose e horário é atribuição do nutricionista ou do médico, então encaminhe quem quer usar.
+- **Na anamnese:** pergunte quais suplementos o aluno já toma, quem indicou e quanto gasta por mês com eles. É comum o BCAA aparecer no meio de outros produtos sem uma razão clara.
+- **No check-in:** veja se a proteína do dia está sendo cumprida antes de discutir qualquer suplemento. Se a comida não fecha a conta, o ajuste começa por ela.
+- **Quando encaminhar:** quem tem condição de saúde, usa medicamento ou está grávida deve conversar com médico ou nutricionista antes de qualquer suplemento.
+- **Mande este artigo para o aluno:** a tabela e a conta de custo ajudam a decidir com números, e não pela propaganda da prateleira.
+
+Para mostrar ao paciente, com os macros somados, se a proteína já está coberta pela comida, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

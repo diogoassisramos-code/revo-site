@@ -1,12 +1,14 @@
 ---
-title: "Calorias de manutenção: como achar o seu número"
-description: "Calorias de manutenção na prática: estime pela fórmula, confirme com 2 a 3 semanas de registro e peso médio, e ajuste sem voltar a ganhar peso."
+title: "Calorias de manutenção: como achar o número do paciente"
+description: "Calorias de manutenção na prática: estimativa por fórmula, confirmação com 2 a 3 semanas de registro e peso médio e ajuste com o paciente após o déficit."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "e agora, quanto eu como?" é a pergunta de quem chegou perto do objetivo e tem medo de recuperar o peso. Abaixo está um texto escrito para o aluno ler, com a estimativa por fórmula, a confirmação com 2 a 3 semanas de registro e a conta com peso médio. No fim, você encontra como usar esse material no acompanhamento.
 
 Você passou meses num plano para emagrecer, chegou perto do objetivo e agora vem a dúvida: "E agora, quanto eu como?". Voltar a comer "normal" sem referência é o caminho mais comum para o peso subir de novo, não por falta de força de vontade, mas por falta de um número.
 
@@ -92,6 +94,17 @@ Se o seu objetivo ainda é perder peso, a manutenção serve de base para defini
 Se você tem alguma condição de saúde, usa medicamento, está gestante ou amamentando, ou se o registro de comida te deixa ansioso, não faça esse teste por conta própria. Um nutricionista consegue estimar sua necessidade e montar um plano sem que você precise contar tudo. Ele também é o profissional habilitado para prescrever dieta; o personal pode orientar de forma geral, como explicado em [personal pode passar dieta](/blog/personal-pode-passar-dieta/).
 
 Com acompanhamento, a conta da manutenção fica muito mais simples. Nutricionistas que usam a [Revo](/) montam a dieta com as calorias e os macros somados na hora e pedem check-in no dia e horário combinados, com peso, fotos, energia, sono e como foi a dieta. Com as semanas lado a lado, o profissional enxerga a tendência e ajusta o plano antes de o peso sair do lugar que você quer.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre condição de saúde, medicamentos, gestação ou amamentação e como a pessoa se sente registrando comida. Nesses casos, e para quem o registro gera ansiedade, o teste não deve ser feito por conta própria.
+- **Nutricionista:** a estimativa e o ajuste das calorias são seus. A conta do artigo ajuda a mostrar ao paciente por que o número se confirma com dados das semanas, e não com calculadora.
+- **Personal e coach:** você pode orientar de forma geral e pedir que o aluno mantenha o treino e a rotina estáveis durante o teste. Definir calorias e plano é com o nutricionista.
+- **No check-in:** peça pesagens em pelo menos 4 dias por semana e compare médias semanais. Use a tabela de interpretação do artigo antes de ajustar.
+- **Na saída do déficit:** combine aumentos em etapas e avise que o peso sobe um pouco nos primeiros dias, por causa de carboidrato e água armazenados.
+- **Material de apoio:** mande este artigo para o aluno. Ele entende que a manutenção é uma faixa, não uma meta rígida.
+
+Para montar o plano com calorias e macros somados na hora, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

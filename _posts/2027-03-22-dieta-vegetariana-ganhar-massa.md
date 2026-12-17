@@ -1,12 +1,14 @@
 ---
-title: "Dieta vegetariana para ganhar massa"
-description: "Vegetariano e hipertrofia: como bater a meta de proteína sem carne, fontes com valores aproximados, a conta de um dia e os nutrientes que pedem atenção."
+title: "Dieta vegetariana para ganhar massa: como orientar alunos"
+description: "Dieta vegetariana para ganhar massa: meta de proteína, fontes sem carne, a conta de um dia e nutrientes de atenção para orientar alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** quando um aluno vegetariano quer hipertrofia, o erro mais comum é tirar a carne do prato e não colocar outra fonte de proteína no lugar. O texto abaixo foi escrito para o aluno ler, com as fontes, valores aproximados e a conta de um dia. No fim, você encontra como usar esse material no seu acompanhamento.
 
 "Dá para ganhar massa sem comer carne?" Dá. O músculo responde a treino bem feito, proteína suficiente, energia suficiente e descanso, e nenhum desses quatro exige carne. O que muda é o planejamento: as fontes vegetais costumam ter menos proteína por porção e mais fibra, o que pede um pouco mais de atenção na hora de montar as refeições.
 
@@ -96,6 +98,16 @@ Não suplemente por conta própria com base em suposição. Exame e avaliação 
 ## Acompanhamento ajuda a acertar a conta
 
 Com tantas variáveis (tipo de vegetarianismo, rotina, orçamento, gosto), um plano feito para você economiza muito tempo de tentativa e erro. Um nutricionista ajusta proteína, energia e micronutrientes; o personal cuida do treino que dá o estímulo. Profissionais que usam a [Revo](/) entregam dieta com macros por refeição e substituições por item, treino e protocolo pelo app, e acompanham sua evolução no check-in semanal. Para a base geral, veja [dieta para hipertrofia](/blog/dieta-para-hipertrofia/).
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte se a pessoa é ovolactovegetariana ou vegana, quais fontes de proteína aceita, quanto gasta no mercado e se já fez exames de B12 e ferro.
+- **No registro alimentar:** veja se a proteína está distribuída nas refeições ou concentrada no feijão do almoço, e se a pessoa come pouco por causa do volume e das fibras.
+- **No check-in:** acompanhe peso, medidas, fome e energia nos treinos. Se o peso não sobe, a energia do dia pode estar baixa, não só a proteína.
+- **Quem orienta o quê:** o nutricionista ajusta proteína, energia e micronutrientes; o personal cuida do treino que dá o estímulo e não prescreve dieta nem suplemento; B12, ferro e outros micronutrientes pedem avaliação e exame com médico ou nutricionista antes de suplementar.
+- **Mande este artigo para o aluno** como material de apoio: a tabela de fontes e a conta de um dia mostram que a meta cabe sem carne.
+
+Para montar o plano com macros por refeição e trocas entre fontes vegetais, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

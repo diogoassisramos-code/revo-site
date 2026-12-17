@@ -1,12 +1,14 @@
 ---
-title: "Sobrecarga progressiva: como evoluir no treino"
-description: "Sobrecarga progressiva na prática: as 5 formas de progredir, o método da dupla progressão com exemplo e os sinais de que é hora de segurar."
+title: "Sobrecarga progressiva: como orientar seus alunos"
+description: "Sobrecarga progressiva: as 5 formas de progredir, dupla progressão com exemplo e quando segurar a carga, para aplicar com seus alunos."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** "minha carga travou" é uma das mensagens mais comuns na consultoria de treino. O texto abaixo foi escrito para o aluno ler, com as formas de progredir, o método da dupla progressão e um modelo de registro. No fim, você encontra como usar esse material no acompanhamento.
 
 Você vai à academia quatro vezes por semana, nunca falta, sai suado. Mas o supino está com os mesmos 20 kg de cada lado desde março, o leg press também, e o espelho parou de mostrar diferença. O problema raramente é falta de esforço. Quase sempre é falta de progressão.
 
@@ -98,6 +100,17 @@ A progressão depende de você repetir o exercício com regularidade. Treinar um
 Um personal enxerga o que você não vê: se a carga travou por técnica, por volume demais ou de menos, por sono ou por alimentação. Ele ajusta a faixa de repetições, troca o exercício e define quando é hora de uma semana mais leve.
 
 Profissionais que usam a [Revo](/) entregam o treino no app com player guiado: você vê o exercício do dia, marca cada série feita, registra a carga e usa o timer de descanso. O personal acompanha esse histórico e o check-in semanal para decidir a próxima progressão. Se você é personal, é uma forma de ver a evolução do aluno sem pedir print de planilha.
+
+## Como usar com seus alunos
+
+- **Na montagem do treino:** defina a faixa de repetições e a regra para subir carga em cada exercício. Sem isso, o aluno não consegue aplicar a dupla progressão sozinho entre um ajuste e outro.
+- **Na anamnese:** pergunte há quanto tempo a pessoa treina, se já registra carga e se tem dor articular ou lesão. Iniciante e aluno experiente progridem em ritmos diferentes.
+- **No check-in:** olhe o histórico de carga e repetições antes de mexer no treino. Várias semanas paradas pedem investigar técnica, volume e sono.
+- **Quando segurar:** técnica piorando, desempenho caindo por várias sessões ou dor diferente do cansaço muscular. Dor articular que persiste vai para o médico ou fisioterapeuta.
+- **Alimentação:** se a suspeita é que a comida está segurando a evolução, o ajuste do plano alimentar é do nutricionista. Você pode perguntar sobre a rotina e encaminhar.
+- **Mande este artigo para o aluno:** o modelo de registro e o exemplo da cadeira extensora ajudam ele a entender por que a carga não sobe toda semana.
+
+Para o aluno marcar cada série e registrar a carga no próprio app, veja o [treino guiado](/app-do-aluno/treino-guiado/).
 
 ## Resumo
 

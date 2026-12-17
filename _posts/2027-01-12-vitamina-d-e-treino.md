@@ -1,12 +1,14 @@
 ---
-title: "Vitamina D e treino: quando suplementar"
-description: "Vitamina D e treino: o que ela faz no músculo, quem tem mais risco de deficiência, por que suplementar só com exame e quais os riscos do excesso."
+title: "Vitamina D e treino: o que responder e quando encaminhar"
+description: "Vitamina D e treino: o que responder ao aluno que quer suplementar, quem tem mais risco de deficiência e por que a dose depende de exame e profissional."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pergunta "devo tomar vitamina D para treinar melhor?" chega com frequência, às vezes de quem já toma uma dose indicada por um amigo. O texto abaixo foi escrito para o aluno ler, com o que a vitamina D faz, quem tem mais risco de deficiência e os riscos do excesso, sem nenhuma dose de propósito. No fim, você encontra como usar esse material no acompanhamento, respeitando o que cada profissional pode orientar.
 
 Metade da academia toma vitamina D. Um amigo comprou um frasco de gotas, outro toma uma cápsula por semana que pegou na farmácia de manipulação porque leu que melhora o treino. Você fica pensando se está perdendo alguma coisa e se deveria começar também.
 
@@ -88,6 +90,15 @@ Tomar sol ajuda o corpo a produzir vitamina D, mas também traz risco para a pel
 ## Seguir a prescrição sem esquecer
 
 Quando a suplementação é indicada, o difícil é tomar certo: a dose prescrita, no horário combinado, pelo tempo combinado. Nutricionistas que usam a [Revo](/) registram o protocolo de suplementos e vitaminas no app, com dose, horário e observações, e você marca quando tomou. O check-in semanal com energia, sono e peso ajuda o profissional a acompanhar como você está. E, se você é personal lendo isso: indicar vitamina D com dose não é sua atribuição; veja [o que as regras dizem sobre personal indicar suplemento](/blog/personal-pode-indicar-suplemento/).
+
+## Como usar com seus alunos e pacientes
+
+- **Quem decide a dose:** suplementar depende de exame interpretado por médico ou nutricionista, como o texto explica. Personal e coach não indicam vitamina D nem dose; o papel de vocês é levar a dúvida para quem pode avaliar.
+- **Na anamnese:** pergunte sobre exposição ao sol, uso diário de protetor, suplementos e polivitamínicos em uso, medicamentos e exames anteriores. A tabela de fatores de risco ajuda a ver quem precisa dessa conversa.
+- **Atenção à soma de produtos:** confira se o aluno toma vitamina D em mais de um item (polivitamínico, gotas, cápsula manipulada). Essa soma é uma das causas de excesso citadas no texto.
+- **No check-in:** quando há prescrição, acompanhe se o aluno está tomando a dose no horário e pelo tempo combinados, e registre energia e sono.
+- **Quando encaminhar:** náusea, vômito, fraqueza, sede excessiva ou confusão em quem toma vitamina D pedem avaliação médica. Doença intestinal, renal ou do fígado, gestação e uso de medicamentos também passam pelo médico antes de suplementar.
+- **Mande este artigo para o aluno:** o checklist para levar à consulta deixa a conversa com o médico ou o nutricionista mais objetiva.
 
 ## Resumo
 

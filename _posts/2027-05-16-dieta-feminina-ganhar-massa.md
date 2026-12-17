@@ -1,12 +1,14 @@
 ---
-title: "Dieta para mulher ganhar massa: o que muda"
-description: "Dieta feminina para hipertrofia: o que é igual, o que muda com ciclo menstrual, ferro e cálcio, conta de proteína e um dia de exemplo para ganhar massa."
+title: "Dieta para mulher ganhar massa: como orientar suas alunas"
+description: "Dieta para mulher ganhar massa: o que é igual, ciclo menstrual, ferro, cálcio e conta de proteína, para orientar alunas e pacientes na hipertrofia."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "treino há um ano e não vejo o braço mudar" é uma queixa comum entre alunas, e muitas vezes o que falta é comida, não treino. O texto abaixo foi escrito para a aluna ler, com o que muda para a mulher, o efeito do ciclo e um dia de exemplo. No fim, você encontra como usar esse material no acompanhamento.
 
 "Eu treino há um ano, como direitinho e não vejo o braço mudar." Essa frase aparece muito entre mulheres que levam a musculação a sério. Na maior parte das vezes, o treino até está bom. O que falta é comida: proteína abaixo do necessário e calorias insuficientes para construir músculo, porque a vida inteira a mensagem foi "coma menos".
 
@@ -101,6 +103,17 @@ Repare que todas as refeições principais têm uma fonte de proteína e que o c
 Procure um nutricionista se você está grávida ou amamentando, tem alguma condição de saúde, usa medicamento, já teve relação difícil com a comida ou simplesmente quer um plano feito para você. O nutricionista ajusta calorias e proteína ao seu corpo e acompanha a evolução; o profissional de Educação Física cuida da progressão do treino.
 
 Profissionais que usam a [Revo](/) entregam treino, dieta e check-in pelo mesmo app: você vê o treino do dia, a dieta com as refeições e os alimentos, e faz o check-in com peso, fotos, energia e sono em poucos minutos. O profissional compara as semanas e ajusta o plano com base no que você registrou, não no achismo. Se você é personal ou nutricionista e está lendo, é assim que dá para acompanhar essa evolução lenta sem perder o fio.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre ciclo menstrual, gestação ou amamentação, uso de medicamentos, histórico de dietas restritivas e sintomas como cansaço fora do normal, tontura ou queda de cabelo.
+- **No check-in:** compare o peso na mesma fase do ciclo ou pela média de várias semanas, junto com fotos e medidas. Assim a retenção de líquido não é lida como ganho de gordura.
+- **Nutricionista:** calorias, proteína e a atenção a ferro e cálcio no prato são definidas por você, com base na avaliação da paciente.
+- **Personal:** a progressão do treino é sua. Você pode reforçar proteína nas refeições e carboidrato perto do treino, mas o plano alimentar é do nutricionista.
+- **Quando encaminhar ao médico:** cansaço fora do normal, tontura ou queda de cabelo pedem consulta e exames, não suplemento por conta própria.
+- **Material de apoio:** mande este artigo para a aluna. Ele ajuda a alinhar a expectativa de ritmo e a desfazer o medo de "ficar grande".
+
+Para mostrar essa evolução lenta com fotos e medidas lado a lado, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

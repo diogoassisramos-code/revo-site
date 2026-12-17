@@ -1,12 +1,14 @@
 ---
-title: "Glutamina serve para quê? O que se sabe"
-description: "Glutamina serve para ganhar massa, imunidade ou intestino? Veja o que se sabe, para quem não faz diferença, cuidados e um checklist antes de comprar."
+title: "Glutamina serve para quê? O que explicar ao aluno"
+description: "Glutamina serve para quê? O que explicar ao aluno ou paciente sobre massa, imunidade e intestino, quem deve ser avaliado antes e um checklist de compra."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a glutamina aparece com frequência no kit que o aluno monta sozinho, ao lado do whey e da creatina. O texto abaixo foi escrito para o aluno ler, com o que se sabe sobre cada promessa e um checklist antes de comprar. No fim, há um roteiro para usar esse material com alunos e pacientes, dentro do que cada profissional pode orientar.
 
 O pote de glutamina está na prateleira ao lado do whey e da creatina, com promessas de recuperação, imunidade e ganho de massa. O vendedor da loja diz que "todo mundo que treina pesado toma". Antes de passar no caixa, vale entender o que esse aminoácido faz no corpo e o que acontece quando ele vem em cápsula ou pó.
 
@@ -95,6 +97,17 @@ Dor muscular muito forte, dor nas articulações ou cansaço que não passa não
 ## Acompanhamento faz diferença
 
 Quem tem um nutricionista e um personal acompanhando recebe uma resposta para o seu caso, não para o caso do influenciador. Profissionais que usam a [Revo](/) entregam treino, dieta e protocolo de suplementos pelo app do aluno. No protocolo, cada item prescrito aparece com dose, horário e observações, e você marca como tomado. O check-in semanal, com peso, fotos, energia e sono, mostra ao profissional se o que foi prescrito está fazendo diferença.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** avalie a proteína total do plano antes de discutir glutamina. Se a meta está coberta e não há um objetivo específico, a tabela de promessas ajuda a explicar ao paciente por que o suplemento não entra no protocolo.
+- **Personal e coach:** você pode passar a informação geral do texto, mas a indicação individual de suplemento fica com nutricionista ou médico. Quando a dúvida é recuperação, o seu campo é ajustar volume, intensidade e descanso no treino.
+- **Na anamnese:** pergunte quais suplementos o aluno usa, por indicação de quem, e se tem doença nos rins ou no fígado, problema intestinal ou usa medicamento contínuo.
+- **No check-in:** olhe sono, energia e cargas antes de atribuir a recuperação a um suplemento. Cansaço que não passa costuma pedir ajuste no treino e na rotina.
+- **Quando encaminhar:** problema intestinal, doença renal ou hepática, gestação, uso de medicamento contínuo e adolescentes vão para médico ou nutricionista antes de qualquer uso. Dor forte ou cansaço que persiste pedem avaliação médica.
+- **Mande este artigo para o aluno:** o checklist e a conta de seis meses ajudam ele a decidir antes de passar no caixa.
+
+Para ver semana a semana se o que foi prescrito está fazendo diferença, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Quanta água beber por dia: como calcular a sua"
-description: "Quanta água por dia beber: conta de referência por peso, ajuste para treino e calor, sinais de hidratação, rotina para lembrar e quando ter cuidado."
+title: "Quanta água beber por dia: como calcular com seus alunos"
+description: "Quanta água beber por dia: conta por peso, ajuste para treino e calor e sinais de hidratação para orientar seus alunos e pacientes no dia a dia."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "quanta água eu preciso beber?" é uma das perguntas mais comuns no acompanhamento, e a resposta "dois litros" não serve igual para todo mundo. O texto abaixo foi escrito para o aluno ler, com a conta de referência por peso, o ajuste para treino e calor e os sinais de hidratação. No fim, você encontra como usar esse material no seu acompanhamento.
 
 "Dois litros por dia" é a resposta que quase todo mundo já ouviu. Ela não está errada como lembrete, mas trata igual uma pessoa de 55 kg que trabalha no ar-condicionado e outra de 95 kg que treina às 14h no verão. As duas não precisam da mesma quantidade.
 
@@ -104,6 +106,17 @@ Para o dia a dia do treino, o nutricionista pode ajustar a hidratação junto co
 ## Acompanhamento que olha o todo
 
 Hidratação raramente é o único ajuste que falta. Ela anda junto com refeições organizadas, proteína suficiente e sono. Nutricionistas que usam a [Revo](/) entregam o plano alimentar pelo app, com cada refeição, os macros somados e observações por item, onde cabe a meta de água do dia, e acompanham você pelo check-in com peso, fotos, energia, sono e dieta. Se você é personal ou nutricionista lendo isto, é desse jeito que o aluno recebe tudo num lugar só. E se precisa de ideias para os lanches entre as garrafas de água, veja [os lanches proteicos práticos](/blog/lanches-proteicos/).
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quanto a pessoa bebe hoje, em que horários, se trabalha no calor ou no ar-condicionado e em que período do dia treina. A conta de 35 ml por kg é só o ponto de partida.
+- **No treino:** para alunos que suam muito ou treinam no calor, o teste de pesar antes e depois do treino dá uma estimativa da perda de líquido sem nenhum equipamento.
+- **No check-in semanal:** inclua sede, cor da urina, dor de cabeça e queda de rendimento entre as perguntas. São sinais que o próprio aluno consegue observar.
+- **Quem orienta o quê:** o personal pode reforçar o hábito e aplicar o teste de peso no treino; ajustar a hidratação dentro do plano alimentar, incluindo a reposição de sódio em treinos longos, é do nutricionista.
+- **Encaminhe ao médico** antes de qualquer meta de água quem tem doença nos rins, no coração ou no fígado, usa diuréticos, está grávida ou amamentando ou recebeu orientação para restringir líquidos.
+- **Mande este artigo para o aluno** como material de apoio: a rotina de gatilhos ajuda quem esquece de beber água a criar o hábito.
+
+Para o aluno consultar o plano e as observações de cada refeição no celular, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

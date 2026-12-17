@@ -1,12 +1,14 @@
 ---
-title: "Jejum intermitente funciona? O que diz a evidência"
-description: "Jejum intermitente funciona para emagrecer? Entenda o que a evidência mostra, para quem pode combinar, quem deve evitar e como conciliar com o treino."
+title: "Jejum intermitente funciona? Como orientar seus pacientes"
+description: "Jejum intermitente funciona? O que a evidência mostra, para quem pode combinar, quem deve evitar e como conciliar com o treino, para orientar pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o paciente que viu um colega emagrecer "só pulando o café da manhã" costuma chegar querendo testar o jejum. O texto abaixo foi escrito para o aluno ler, com o que a evidência costuma mostrar, quem não deve fazer por conta própria e como encaixar o treino na janela. No fim, você encontra como usar esse material para decidir com o paciente se o jejum faz sentido.
 
 Um colega de trabalho perdeu peso "só pulando o café da manhã" e agora jura que o jejum intermitente é o segredo. Outro tentou, passou a tarde com dor de cabeça e comeu o dobro à noite. Os dois têm razão sobre a própria experiência, e é exatamente por isso que a pergunta "funciona?" tem uma resposta menos empolgante do que parece.
 
@@ -89,6 +91,17 @@ Nenhum formato de alimentação deve fazer você se sentir culpado por comer.
 O jejum é uma das muitas formas de organizar a alimentação, e decidir se ela combina com você depende da sua saúde, do seu treino e da sua rotina. Um nutricionista avalia isso e monta um plano que você consegue seguir, com ou sem jejum. Se você tem dúvidas sobre como funciona esse acompanhamento à distância, veja [o que o aluno ganha com a consultoria online](/blog/consultoria-online-funciona/).
 
 Profissionais que usam a [Revo](/) entregam a dieta, o treino e o protocolo no app e pedem um check-in no dia combinado, com peso, fotos, energia, sono e como foi a alimentação. Assim, o ajuste vem do que está acontecendo com você, e não de uma regra que funcionou para outra pessoa. Se você é nutricionista ou personal, é por aí que dá para acompanhar o paciente que quer testar o jejum com segurança.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** trate o jejum como uma forma de organizar o horário das refeições, não como estratégia superior. Se ele ajuda o paciente a manter quantidade e qualidade, pode entrar no plano; se vira sofrimento, sai.
+- **Personal e coach:** o horário do treino deve guiar a janela, e é aí que você contribui, informando quando o aluno treina e como está o rendimento. Montar a janela e as refeições é atribuição do nutricionista.
+- **Na anamnese:** pergunte sobre gestação ou amamentação, diabetes ou medicamento que afeta a glicose, histórico de relação difícil com a comida, doença crônica e idade. Qualquer item da coluna da direita da tabela pede avaliação antes.
+- **No check-in:** observe tontura, fraqueza, dor de cabeça, queda de rendimento, fome descontrolada quando a janela abre e ansiedade com o horário. São os sinais de que o formato não está fazendo bem.
+- **Quando encaminhar:** diabetes e uso de medicamentos pedem avaliação do médico. Culpa ao comer, perda de controle ou isolamento para não quebrar o jejum pedem atenção ao comportamento alimentar e, quando for o caso, trabalho em conjunto com psicólogo.
+- **Mande este artigo para o aluno:** o checklist antes de tentar ajuda ele a decidir com você, e não por conta própria.
+
+Para incluir essas perguntas no formulário que o paciente responde antes da consulta, veja a [anamnese online](/painel-do-consultor/anamnese-e-avaliacao/).
 
 ## Resumo
 

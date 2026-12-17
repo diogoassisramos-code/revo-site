@@ -1,12 +1,14 @@
 ---
-title: "Efeito sanfona: por que acontece e como evitar"
-description: "Efeito sanfona: entenda por que o peso volta depois da dieta, os sinais de que o plano não vai durar e como montar uma fase de manutenção."
+title: "Efeito sanfona: o que explicar ao aluno antes da meta"
+description: "Efeito sanfona: por que o peso volta, sinais de que o plano não vai durar e como planejar a manutenção com seus alunos e pacientes desde o início."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno que já perdeu e recuperou peso várias vezes costuma chegar desconfiado e querendo resultado rápido. O texto abaixo foi escrito para ele ler, com as causas do efeito sanfona, uma comparação entre plano que gera sanfona e plano sustentável e um roteiro para a manutenção. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Janeiro: dieta nova, foco total, a balança desce. Março: uma viagem, uma semana corrida, a rotina se perde. Junho: o peso voltou ao ponto de partida, às vezes um pouco acima. Em setembro começa tudo de novo. Se esse ciclo parece familiar, você conhece o efeito sanfona.
 
@@ -90,6 +92,17 @@ Esses sinais pedem acompanhamento individual. Um plano genérico não leva em co
 ## Acompanhamento que não termina na meta
 
 O que mais diferencia quem mantém o resultado de quem entra no ciclo da sanfona é ter acompanhamento por tempo suficiente para a rotina nova virar hábito. Nutricionistas e personal trainers que usam a [Revo](/) entregam a dieta com as quantidades e as substituições de cada alimento, o treino do dia e um check-in semanal com peso, fotos, energia, sono e como foi a dieta. Com isso, o profissional compara semana a semana e ajusta antes de uma oscilação virar um ganho grande. Se você é profissional e está lendo, o check-in é o lugar certo para combinar a fase de manutenção com o aluno.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quantas dietas a pessoa já fez, como terminaram, quanto do peso voltou e se há culpa, ansiedade forte com a comida ou longos períodos sem comer seguidos de exagero.
+- **No planejamento:** use a tabela do artigo para revisar o próprio plano: ritmo, alimentos proibidos, fome, treino de força, proteína e existência de uma fase de manutenção.
+- **No check-in semanal:** acompanhe peso médio, fome, energia e eventos sociais. Uma subida pequena percebida cedo é fácil de ajustar.
+- **Quem orienta o quê:** déficit, proteína e plano de manutenção são definidos pelo nutricionista; o treino de força é orientado pelo profissional de Educação Física; condição de saúde, gestação, uso de medicamento, tontura ou fraqueza pedem o médico.
+- **Quando encaminhar:** vários ciclos de perder e recuperar peso, culpa ou ansiedade forte com a comida pedem acompanhamento individual, não um plano genérico.
+- **Mande este artigo para o aluno** como material de apoio: ele entende que o problema costuma ser o plano, não a força de vontade.
+
+Para combinar a fase de manutenção e acompanhar cada semana, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

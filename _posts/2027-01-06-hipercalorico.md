@@ -1,12 +1,14 @@
 ---
-title: "Hipercalórico: quando usar"
-description: "Hipercalórico: o que é, para quem faz sentido, como ler o rótulo, a comparação com um shake caseiro e quando é melhor ajustar a alimentação."
+title: "Hipercalórico: quando usar e o que explicar ao paciente"
+description: "Hipercalórico: quando faz sentido, como ler o rótulo e quando ajustar a comida antes, para nutricionista e personal orientarem seus alunos."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pergunta "como de tudo e não engordo, devo tomar hipercalórico?" é frequente entre quem quer ganhar massa. O texto abaixo foi escrito para o aluno ler, com o que tem no pote, como ler o rótulo e a comparação com um shake caseiro. No fim, você encontra como usar esse material antes de qualquer decisão sobre o pote.
 
 "Eu como de tudo e não engordo. Treino há meses e o peso não sai do lugar. Devo tomar hipercalórico?" É uma das dúvidas mais comuns de quem quer ganhar massa e tem dificuldade de comer mais. O pote grande, com a promessa de "ganho de peso", parece a resposta óbvia.
 
@@ -91,6 +93,17 @@ O personal trainer pode conversar de forma geral sobre alimentação e encaminha
 ## Com acompanhamento, fica mais fácil medir
 
 Ganhar massa exige ajustar calorias com base no que acontece de verdade: o peso subiu? As fotos mostram mudança? A energia no treino melhorou? Profissionais que usam a [Revo](/) entregam treino, dieta e protocolo no app do aluno, com a dieta mostrando kcal, proteína, carbo e gordura de cada refeição. No check-in, você registra peso, fotos, energia, sono e como foi a dieta, e o nutricionista compara as semanas para decidir se precisa aumentar as calorias, com comida ou com suplemento.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** antes de pensar no pote, compare o que o paciente come hoje com o que precisa comer. Os ajustes do texto (mais um lanche, alimentos com mais energia em menos volume, líquidos com calorias) costumam ser o primeiro passo, e o suplemento entra só se fizer sentido.
+- **Personal e coach:** você pode conversar de forma geral sobre comer mais e encaminhar. Decidir se o aluno precisa de hipercalórico, qual e quanto é atribuição do nutricionista.
+- **Na anamnese:** peça um registro de três ou quatro dias, incluindo um de fim de semana, e pergunte sobre apetite, rotina, gasto de energia e condições de saúde. Os buracos nas refeições costumam aparecer ali.
+- **No check-in:** acompanhe peso, fotos, energia no treino e como foi a dieta para ajustar as calorias aos poucos. Ganho muito rápido tende a trazer mais gordura junto.
+- **Quando encaminhar:** diabetes, resistência à insulina ou outra condição de saúde pedem avaliação de nutricionista e médico. Aluno que procura atalho com hormônio precisa ouvir sobre os riscos e ser encaminhado ao médico.
+- **Mande este artigo para o aluno:** o checklist do rótulo e a conta do shake caseiro ajudam ele a comparar opções antes de comprar.
+
+Para mostrar kcal e macros de cada refeição no app do paciente, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

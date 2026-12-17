@@ -1,12 +1,14 @@
 ---
-title: "Começar a correr do zero: plano de 8 semanas"
-description: "Como começar a correr do zero com segurança: o que checar antes, um plano de 8 semanas alternando caminhada e corrida e os sinais para parar."
+title: "Começar a correr do zero: modelo para usar com seus alunos"
+description: "Começar a correr do zero: checagens antes, teste da fala, plano de 8 semanas e sinais para parar, num modelo para adaptar aos seus alunos."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** "quero começar a correr" costuma vir de quem nunca correu e quer sair de casa e correr até cansar. O texto abaixo foi escrito para o aluno ler, com o teste da fala, um plano de 8 semanas alternando caminhada e corrida e os sinais para parar. No fim, você encontra como usar esse material no acompanhamento.
 
 O erro mais comum de quem decide começar a correr é sair de casa e tentar correr até cansar. Dez minutos depois, a respiração não acompanha, a canela reclama, e no dia seguinte as pernas estão tão doloridas que o segundo treino nunca acontece.
 
@@ -87,6 +89,17 @@ Nesses casos, pare de correr e procure um médico ou fisioterapeuta. Insistir na
 ## Correr com acompanhamento
 
 Um plano genérico como este é um bom ponto de partida, mas não conhece você. Um personal começa pelas perguntas certas sobre saúde, histórico e rotina, como numa [anamnese antes de montar o treino](/blog/anamnese-online-personal/), e ajusta o plano quando a semana não sai como esperado. Personal trainers que usam a [Revo](/) montam as sessões no app do aluno, com observações em cada etapa, e acompanham a evolução pelo check-in semanal, em que você conta como foram energia, sono e treinos. Se você está pensando em ter esse acompanhamento a distância, veja [se a consultoria online funciona](/blog/consultoria-online-funciona/) e o que você ganha com ela.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte há quanto tempo a pessoa está sedentária, a idade, e se tem pressão alta, diabetes, histórico cardíaco na família, gestação ou lesão. Com qualquer um desses pontos, peça liberação médica antes do primeiro treino.
+- **Na montagem do treino:** use o plano de 8 semanas como base, adapte ao condicionamento e ao objetivo de cada aluno e inclua duas sessões de fortalecimento por semana.
+- **Ensine o teste da fala:** é o jeito mais simples de o aluno controlar a intensidade sozinho, sem monitor cardíaco.
+- **No check-in:** peça o registro de cada treino, com o que fez, como se sentiu e se doeu algo. Semana difícil se repete; mais de uma semana parado volta uma ou duas no plano.
+- **Quando encaminhar:** dor no peito, tontura ou falta de ar desproporcional vão para o médico na hora. Dor localizada no osso, inchaço ou dor que volta no mesmo lugar vão para médico ou fisioterapeuta. Orientação alimentar individual é com o nutricionista.
+- **Mande este artigo para o aluno:** a tabela do plano e o exemplo da semana 3 deixam claro o que ele vai fazer em cada treino.
+
+Para o aluno seguir cada sessão no celular, com as observações de cada etapa, veja o [treino guiado](/app-do-aluno/treino-guiado/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Como manter o peso depois da dieta"
-description: "Como manter o peso depois da dieta: transição sem susto, faixa de manutenção, hábitos que seguram o resultado e o que fazer quando o peso começa a subir."
+title: "Manter o peso depois da dieta: como orientar seu aluno"
+description: "Como manter o peso depois da dieta: transição, faixa de manutenção e o que fazer quando o peso sobe, para conduzir essa fase com seus alunos."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "cheguei no peso, e agora?" costuma aparecer quando o aluno já está pensando em encerrar o acompanhamento. O texto abaixo foi escrito para ele ler, com a transição para a manutenção, a faixa de peso e um plano para quando o peso sobe. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Você chegou ao peso que queria. E agora? Essa é a pergunta que quase ninguém faz no começo da dieta, e é por isso que tanta gente volta ao ponto de partida alguns meses depois. A fase de emagrecer tem um plano claro. A fase de manter costuma não ter plano nenhum.
 
@@ -84,6 +86,17 @@ O que não ajuda: voltar para uma restrição forte para "compensar". Isso costu
 Muita gente encerra o acompanhamento no dia em que chega na meta, justamente quando começa a fase mais difícil de sustentar sozinha. Manter o nutricionista e o personal por alguns meses depois da perda ajuda a passar pela transição com segurança e a ajustar rápido quando algo muda. Se ainda está escolhendo como seria esse acompanhamento online, veja [como o nutricionista monta a dieta na consultoria online](/blog/dieta-consultoria-online/).
 
 Profissionais que usam a [Revo](/) entregam dieta, treino e protocolo pelo app, e o check-in semanal registra peso, fotos de frente, lado e costas, energia, sono e dieta. Isso permite comparar as semanas e perceber a tendência antes de ela virar problema. Se você é profissional e está lendo, a manutenção é uma boa oportunidade de oferecer um plano de continuidade para quem chegou na meta.
+
+## Como usar com seus alunos e pacientes
+
+- **Antes da meta:** combine a fase de manutenção ainda durante a perda, para que a dieta não acabe de um dia para o outro.
+- **No check-in:** trabalhe com peso médio semanal e uma faixa combinada. Reaja quando a média sair da faixa por duas semanas seguidas, não a um dia isolado.
+- **Como explicar ao aluno:** avise que o peso pode subir um pouco no começo da transição pela água que vem junto com o carboidrato. Quem sabe disso antes não entra em pânico.
+- **Quem orienta o quê:** o aumento de comida e a faixa de manutenção são definidos pelo nutricionista; o personal mantém o treino de força e incentiva o movimento do dia a dia; mudança de peso sem causa aparente, troca de medicamento ou sintomas pedem o médico.
+- **Ofereça continuidade:** um plano de acompanhamento por alguns meses depois da meta ajuda o aluno a passar pela transição e a ajustar rápido quando algo muda.
+- **Mande este artigo para o aluno** como material de apoio: o roteiro para quando o peso começa a subir evita a volta para a restrição forte.
+
+Para enxergar quais alunos estão em risco de abandonar o acompanhamento, veja a [gestão de alunos](/painel-do-consultor/gestao-de-alunos/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Suplemento falsificado: como identificar"
-description: "Suplemento falsificado: sinais no preço, no vendedor, na embalagem e no produto, um checklist antes de comprar e o que fazer se desconfiar."
+title: "Suplemento falsificado: como alertar seus alunos"
+description: "Suplemento falsificado: sinais no preço, no vendedor, no rótulo e no produto e um checklist para alertar seus alunos e pacientes antes da compra."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno manda o link de um whey de marca pela metade do preço e pergunta se vale a pena. O texto abaixo foi escrito para ele ler, com os sinais de alerta em cada etapa da compra e um checklist antes de pagar. No fim, você encontra como usar esse material no seu acompanhamento.
 
 O pote de whey da marca que você sempre compra aparece num marketplace pela metade do preço. Frete grátis, entrega em dois dias, vendedor com nome genérico. Parece sorte. Muitas vezes é um suplemento falsificado, adulterado ou guardado de qualquer jeito num depósito quente.
 
@@ -99,6 +101,15 @@ Antes de comprar esse tipo de produto, vale ler [o que é real nos suplementos p
 Comprar original resolve metade do problema. A outra metade é saber se você precisa do suplemento, em que dose e em que horário. Creatina, por exemplo, tem uso bem estudado, mas ainda assim depende do seu contexto; veja [como tomar creatina e o que esperar](/blog/creatina-como-tomar/). Quem prescreve suplementos com dose individual é o nutricionista (ou o médico), que considera sua alimentação, seus exames e seu objetivo.
 
 Ter acompanhamento profissional também ajuda a perceber quando algo está errado: se o suplemento mudou de gosto, se a energia caiu, se apareceu algum sintoma. Profissionais que usam a [Revo](/) registram o protocolo de suplementos de cada aluno com dose, horário e observações, e o aluno marca no app quando tomou. É um jeito simples de manter o histórico e conversar sobre ele no check-in. Se você é profissional e está lendo, esse registro também facilita orientar o aluno sobre onde comprar.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quais suplementos a pessoa usa, de que marca e onde costuma comprar. Marketplace com vendedor genérico e compra por mensagem particular já mostram onde orientar.
+- **No check-in:** se o aluno relatar palpitação, tontura, dor de cabeça forte, náusea ou alteração no sono depois de começar um produto, pergunte o que ele tomou e onde comprou.
+- **Pré-treinos e emagrecedores:** reforce o cuidado com termogênicos e "secadores" de origem duvidosa, principalmente com quem compete e corre o risco de doping sem saber.
+- **Quem orienta o quê:** o personal pode ensinar o aluno a reconhecer sinais de falsificação, mas não indica suplemento nem dose; a prescrição com dose individual é do nutricionista ou do médico; sintoma depois de consumir é caso de médico.
+- **Quando houver suspeita:** oriente o passo a passo do artigo: parar de usar, guardar embalagem e nota fiscal, falar com o SAC da marca e abrir reclamação na plataforma.
+- **Mande este artigo para o aluno** como material de apoio: o checklist antes de pagar cabe na próxima compra dele.
 
 ## Resumo
 

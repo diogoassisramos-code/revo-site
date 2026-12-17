@@ -1,12 +1,14 @@
 ---
-title: "Colágeno funciona? O que dá para esperar"
-description: "Colágeno funciona? Veja o que a evidência sugere para pele e articulações, por que ele não substitui o whey e como fazer a conta antes de comprar."
+title: "Colágeno funciona? O que responder ao aluno"
+description: "Colágeno funciona? O que a evidência sugere para pele e articulações, por que não substitui o whey e como responder ao aluno ou paciente."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno aparece com o pote de colágeno na mão e pergunta se vale para o joelho, para a pele ou para ganhar massa. O texto abaixo foi escrito para ele ler, com o que a evidência sugere, a conta do custo por grama de proteína e um checklist antes de comprar. No fim, você encontra como usar esse material no acompanhamento.
 
 "Colágeno para a pele, para o joelho, para o cabelo e para ganhar massa." A promessa do rótulo é grande, o pote é bonito e o preço não é pequeno. A pergunta que fica é simples: vale o dinheiro?
 
@@ -92,6 +94,17 @@ Se você e o seu nutricionista decidirem testar, combine antes como vão avaliar
 5. Se não mudou nada, é uma resposta também: o dinheiro pode ir para outra coisa.
 
 Esse tipo de acompanhamento fica bem mais fácil com um profissional. Quem atende pela [Revo](/) coloca o suplemento no protocolo com dose, horário e observações, você marca como tomado no app e o check-in semanal registra fotos, energia e sono. Se quiser saber o que muda quando há acompanhamento a distância, veja [se a consultoria online funciona](/blog/consultoria-online-funciona/).
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** dose e tempo de uso são definidos por você. Antes de incluir colágeno no protocolo, confira se a proteína do dia já está adequada e combine com o paciente como vão avaliar o efeito.
+- **Personal e coach:** você pode explicar de forma geral o que o colágeno faz e o que não faz, mas indicar dose ou produto é com o nutricionista. Se o objetivo do aluno é hipertrofia, reforce que colágeno não substitui as outras fontes de proteína.
+- **Na anamnese:** pergunte se a pessoa já usa colágeno ou outro suplemento, com qual objetivo, e se tem alergia a peixe, doença renal, gestação ou uso de medicamentos.
+- **Dor articular persistente:** joelho, ombro ou lombar que doem há semanas pedem avaliação com médico ou fisioterapeuta, não suplemento. No treino, ajuste exercícios e carga enquanto isso.
+- **No check-in:** se o paciente estiver testando, peça a nota de 0 a 10 para pele ou dor e fotos com a mesma luz e o mesmo ângulo, para comparar com o início.
+- **Mande este artigo para o aluno:** a conta do custo por grama de proteína ajuda a decidir com dados, e não pela promessa do rótulo.
+
+Para receber essas notas e fotos toda semana numa fila organizada, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 
