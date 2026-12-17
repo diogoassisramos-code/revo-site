@@ -12,7 +12,8 @@
     </div>
     <div class="footer-bot">
       <span>© {{ site.time | date: "%Y" }} Revo. Todos os direitos reservados.</span>
-      <div class="legal"><a href="/termos/">Termos de uso</a><a href="/privacidade/">Política de privacidade</a></div>
+      {% include social.html %}
+      <div class="legal"><a href="/termos/">Termos de uso</a><a href="/privacidade/">Política de privacidade</a><button type="button" data-cookies>Preferências de cookies</button></div>
     </div>
   </div>
 </footer>

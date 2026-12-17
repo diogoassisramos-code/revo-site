@@ -18,9 +18,14 @@ image: /assets/og-revo.png
 author:
   name: Equipe Revo
   url: https://revofit.app
+# Perfis oficiais da Revo: entram nos dados estruturados (sameAs da organização) e nos ícones do rodapé.
 social:
   name: Revo
-  links: []   # TODO: adicionar Instagram quando o @ estiver confirmado
+  instagram: https://www.instagram.com/revofit.app/
+  youtube: https://www.youtube.com/@revofitapp
+  links:
+    - https://www.instagram.com/revofit.app/
+    - https://www.youtube.com/@revofitapp
 
 permalink: /blog/:title/
 future: false        # posts com data futura só entram no ar na data (ver workflow publicar-agendados)
