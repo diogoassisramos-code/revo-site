@@ -1,6 +1,6 @@
 {
   "exportFormatVersion": 2,
-  "exportTime": "2026-12-16 14:30:00",
+  "exportTime": "2026-12-16 18:00:00",
   "containerVersion": {
     "path": "accounts/6403355298/containers/285785340/versions/0",
     "accountId": "6403355298",
@@ -122,6 +122,36 @@
                     "type": "TEMPLATE",
                     "key": "parameterValue",
                     "value": "{{DLV - profissao}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "value"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - lead_valor}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "currency"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - lead_moeda}}"
                   }
                 ]
               }
@@ -324,6 +354,237 @@
         "consentSettings": {
           "consentStatus": "NOT_SET"
         }
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "17",
+        "name": "GA4 - lead_form_erro (lead não gravou)",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "form_id"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - form_id}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "modo"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - modo}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "motivo"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - motivo}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "plano_b"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - plano_b}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "lead_form_erro"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797500000000",
+        "firingTriggerId": [
+          "13"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "18",
+        "name": "GA4 - pagina_404",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "url_404"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - url_404}}"
+                  }
+                ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "referrer_404"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - referrer_404}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "pagina_404"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797500000000",
+        "firingTriggerId": [
+          "14"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "tagId": "19",
+        "name": "GA4 - consentimento_cookies",
+        "type": "gaawe",
+        "parameter": [
+          {
+            "type": "BOOLEAN",
+            "key": "sendEcommerceData",
+            "value": "false"
+          },
+          {
+            "type": "LIST",
+            "key": "eventSettingsTable",
+            "list": [
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "consentimento"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - consentimento}}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "eventName",
+            "value": "consentimento_cookies"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "measurementIdOverride",
+            "value": "{{GA4 - ID de medição}}"
+          }
+        ],
+        "fingerprint": "1797500000000",
+        "firingTriggerId": [
+          "15"
+        ],
+        "parentFolderId": "20",
+        "tagFiringOption": "ONCE_PER_EVENT",
+        "monitoringMetadata": {
+          "type": "MAP"
+        },
+        "consentSettings": {
+          "consentStatus": "NOT_SET"
+        }
       }
     ],
     "trigger": [
@@ -404,6 +665,84 @@
         ],
         "fingerprint": "1797000000000",
         "parentFolderId": "20"
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "triggerId": "13",
+        "name": "Evento - lead_form_erro",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "lead_form_erro"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "triggerId": "14",
+        "name": "Evento - pagina_404",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "pagina_404"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "triggerId": "15",
+        "name": "Evento - consentimento_cookies",
+        "type": "CUSTOM_EVENT",
+        "customEventFilter": [
+          {
+            "type": "EQUALS",
+            "parameter": [
+              {
+                "type": "TEMPLATE",
+                "key": "arg0",
+                "value": "{{_event}}"
+              },
+              {
+                "type": "TEMPLATE",
+                "key": "arg1",
+                "value": "consentimento_cookies"
+              }
+            ]
+          }
+        ]
       }
     ],
     "variable": [
@@ -612,6 +951,195 @@
         "fingerprint": "1797000000000",
         "parentFolderId": "20",
         "formatValue": {}
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "9",
+        "name": "DLV - motivo",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "motivo"
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "10",
+        "name": "DLV - plano_b",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "plano_b"
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "11",
+        "name": "DLV - url_404",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "url_404"
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "12",
+        "name": "DLV - referrer_404",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "referrer_404"
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "13",
+        "name": "DLV - lead_valor",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "lead_valor"
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "14",
+        "name": "DLV - lead_moeda",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "lead_moeda"
+          }
+        ]
+      },
+      {
+        "accountId": "6403355298",
+        "containerId": "285785340",
+        "fingerprint": "1797500000000",
+        "parentFolderId": "20",
+        "variableId": "15",
+        "name": "DLV - consentimento",
+        "type": "v",
+        "formatValue": {},
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "consentimento"
+          }
+        ]
       }
     ],
     "folder": [

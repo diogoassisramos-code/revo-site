@@ -38,6 +38,11 @@ feed:
   path: blog/feed.xml
 
 defaults:
+  # Imagem de compartilhamento (og:image, 1200x630) de todas as páginas que não definem "image:" no front matter
+  # (LPs, funcionalidades, blog, categorias, termos). Sem ela o link sai sem imagem no WhatsApp e no LinkedIn.
+  - scope: { path: "" }
+    values:
+      image: /assets/og-revo.png
   - scope: { path: "", type: posts }
     values:
       layout: post
@@ -75,6 +80,13 @@ exclude:
 # (LP, blog, categorias e artigos novos) pelo _includes/gtm-head.html e gtm-body.html.
 # Deixe vazio ("") para desligar.
 gtm_id: "GTM-WFPHQZKJ"
+# Domínios onde o GTM carrega (lista vazia = em qualquer um). Deixa fora do GA4 as cópias do site no Firebase
+# (revofit-site.web.app e revofit-site.firebaseapp.com), o localhost e previews. Domínio novo do site: inclua aqui.
+gtm_dominios: [revofit.app, www.revofit.app]
+
+# Valor estimado de um lead da lista de espera/ebook, em reais (só o número, ex.: 25). Vai como value/currency no
+# generate_lead do GA4, para ver o valor gerado por campanha e o Google Ads otimizar por valor. Vazio = sem valor.
+lead_valor: ""
 
 # Links do app (troque aqui quando o endereço do app estiver definido, ex.: https://app.revofit.app/cadastro)
 cta_url: /#precos

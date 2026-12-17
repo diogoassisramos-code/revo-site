@@ -7,8 +7,8 @@
 {% include gtm-head.html %}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Revo — Plataforma para consultores fitness</title>
-<meta name="description" content="Sua consultoria, do treino ao PIX. Treino, dieta, protocolo, check-in com fotos e cobrança por PIX ou cartão saem do seu dashboard e chegam no app do aluno. Grátis até 5 alunos.">
+<title>Revo: plataforma para consultores fitness</title>
+<meta name="description" content="Sua consultoria, do treino ao PIX: treino, dieta, protocolo, check-in com fotos e cobrança por PIX ou cartão no app do aluno. Grátis até 5 alunos.">
 <link rel="canonical" href="{{ site.url }}/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#04453d">
@@ -21,14 +21,14 @@
 <meta property="og:url" content="{{ site.url }}/">
 <meta property="og:site_name" content="Revo">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Revo — Sua consultoria, do treino ao PIX.">
-<meta property="og:description" content="Plataforma para consultores fitness. Treino, dieta, protocolo, check-in com fotos e cobrança por PIX ou cartão — grátis até 5 alunos.">
+<meta property="og:title" content="Revo: sua consultoria, do treino ao PIX.">
+<meta property="og:description" content="Plataforma para consultores fitness. Treino, dieta, protocolo, check-in com fotos e cobrança por PIX ou cartão, grátis até 5 alunos.">
 <meta property="og:image" content="{{ site.url }}/assets/og-revo.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Revo — Sua consultoria, do treino ao PIX.">
+<meta property="og:image:alt" content="Revo: sua consultoria, do treino ao PIX.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Revo — Sua consultoria, do treino ao PIX.">
+<meta name="twitter:title" content="Revo: sua consultoria, do treino ao PIX.">
 <meta name="twitter:description" content="Plataforma para consultores fitness. Grátis até 5 alunos, sem cartão pra começar.">
 <meta name="twitter:image" content="{{ site.url }}/assets/og-revo.png">
 <script type="application/ld+json">
@@ -38,9 +38,7 @@
 {"@type":"SoftwareApplication","name":"Revo","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","url":"{{ site.url }}/","description":"Plataforma para consultores fitness: treino, dieta, protocolo, check-in com fotos e cobrança recorrente por PIX ou cartão.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL","description":"Grátis até 5 alunos"},"publisher":{"@id":"{{ site.url }}/#org"}}
 ]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+{% include fontes.html %}
 <link rel="stylesheet" href="assets/tabler-subset.css?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
 </head>
@@ -436,7 +434,7 @@
     <div class="footer-bot">
       <span>© 2026 Revo. Todos os direitos reservados.</span>
       <div class="soc"><a href="https://instagram.com/revo.app" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a></div>
-      <div class="legal"><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><span>Aluno? Use o link de convite que seu coach enviou.</span></div>
+      <div class="legal"><a href="/termos/">Termos</a><a href="/privacidade/">Privacidade</a><button type="button" data-cookies>Cookies</button><span>Aluno? Use o link de convite que seu coach enviou.</span></div>
     </div>
   </div>
 </footer>
@@ -469,5 +467,6 @@
 </script>
 {% if site.lancamento.ativo %}{% include lancamento/popup.html %}{% endif %}
 <script src="/assets/site.js?v={{ site.time | date: '%s' }}"></script>
+{% include cookies.html %}
 </body>
 </html>
