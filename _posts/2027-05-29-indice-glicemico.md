@@ -1,12 +1,14 @@
 ---
-title: "Índice glicêmico: importa para quem treina?"
-description: "Índice glicêmico explicado sem mito: o que ele mede, como usar a carga glicêmica e quando a velocidade do carboidrato faz diferença no treino."
+title: "Índice glicêmico: como explicar ao aluno sem mito"
+description: "Índice glicêmico sem mito: o que ele mede, carga glicêmica e quando a velocidade do carboidrato importa no treino, para orientar alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "banana antes do treino pode?" costuma vir junto com uma lista de alimentos proibidos tirada de algum vídeo. O texto abaixo foi escrito para o aluno ler, com o que o índice mede, a conta da carga glicêmica e uma tabela de quando ele importa no treino. No fim, você encontra como usar esse material no acompanhamento.
 
 "Banana antes do treino pode? Ouvi dizer que tem índice glicêmico alto." Essa pergunta aparece em toda academia, quase sempre acompanhada de uma lista de alimentos "proibidos" que alguém viu num vídeo. Melancia, pão francês, arroz branco e batata costumam estar nela.
 
@@ -105,6 +107,17 @@ Mesmo sem nenhuma condição de saúde, um nutricionista ajuda a encaixar o carb
 ## Acompanhamento faz diferença
 
 Saber o que comer antes do treino é mais fácil quando a dieta e o treino conversam. Nutricionistas e personal trainers que usam a [Revo](/) entregam dieta com macros, treino, protocolo e check-in no mesmo app: você vê o treino do dia, a refeição planejada e manda peso, fotos, energia e sono no check-in, e o profissional ajusta com base no que realmente aconteceu. Se você é profissional e está lendo, é assim que fica fácil cruzar o horário do treino com o plano alimentar de cada aluno.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre diabetes, pré-diabetes, resistência à insulina, medicamentos que mexem com a glicemia e episódios de tontura, tremor ou mal-estar durante o treino.
+- **Como explicar ao aluno:** use o exemplo da melancia e do arroz para mostrar que a quantidade de carboidrato no prato costuma importar mais que o índice de cada alimento.
+- **Quem faz o quê:** horário e quantidade de carboidrato ao redor do treino são do nutricionista. O personal pode dar orientações gerais, como um lanche leve perto do treino, e ajustar a sessão.
+- **No check-in:** cruze o horário do treino com a energia relatada. Queda de energia em treinos longos ou em dois treinos no dia é motivo para revisar a reposição com o nutricionista.
+- **Quando encaminhar ao médico:** quem tem condição que afeta a glicemia não deve ajustar a alimentação por tabela de IG. A decisão é com médico e nutricionista.
+- **Material de apoio:** mande este artigo para o aluno antes da consulta. Ele ajuda a desfazer a lista de alimentos proibidos.
+
+Se você é nutricionista e quer cruzar o horário do treino com o plano alimentar de cada aluno, veja a [Revo para nutricionistas](/para/nutricionistas/).
 
 ## Resumo
 

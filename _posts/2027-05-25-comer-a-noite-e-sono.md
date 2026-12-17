@@ -1,12 +1,14 @@
 ---
-title: "Alimentação e sono: o que comer à noite"
-description: "Comer à noite atrapalha o sono? Veja como organizar o jantar e a ceia, o que costuma pesar antes de deitar e opções leves para quem treina à noite."
+title: "Alimentação e sono: como orientar o jantar do aluno"
+description: "Comer à noite atrapalha o sono? O que pesa antes de deitar, jantar, ceia leve e horários de quem treina tarde, para orientar alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "posso comer depois das 20h?" chega junto com culpa por ter jantado tarde, e o sono ruim aparece no check-in sem que ninguém ligue uma coisa à outra. O texto abaixo foi escrito para o aluno ler, com o que costuma pesar à noite, opções de ceia leve e um modelo de horário para quem treina tarde. No fim, você encontra como usar esse material no acompanhamento.
 
 "Posso comer depois das 20h?" Essa pergunta aparece em quase todo grupo de treino, geralmente acompanhada de culpa por ter jantado tarde. A resposta curta: o horário sozinho não decide nada. O que você come, quanto e quanto tempo antes de deitar é que costuma fazer diferença no sono.
 
@@ -94,6 +96,17 @@ Um plano alimentar individual leva em conta seu horário de treino, de trabalho 
 Profissionais que usam a [Revo](/) entregam a dieta pelo app, com cada refeição, os alimentos e os macros, e recebem o check-in semanal em que o aluno informa peso, fotos, energia, sono e dieta. Assim, se o sono piorou numa semana, isso aparece e o plano pode ser ajustado. Se você é nutricionista ou personal, o campo de sono no check-in é um bom ponto de partida para essa conversa.
 
 Se você tem alguma condição de saúde, usa medicamento ou está gestante, converse com o médico e o nutricionista antes de mudar a alimentação.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte horários de treino, trabalho, jantar e sono, consumo de café, chá, mate, energético ou pré-treino no fim da tarde, álcool e se há azia ou refluxo.
+- **No check-in:** use o campo de sono. Se ele piorou, olhe junto o horário e o volume do jantar e a cafeína no fim do dia.
+- **Nutricionista:** distribua as refeições para o paciente não chegar faminto à noite e ajuste jantar e ceia ao objetivo e ao horário de treino.
+- **Personal e coach:** você pode ajudar a organizar o horário do treino e reforçar hábitos de sono. Jantar e ceia com quantidades são do nutricionista, e o pré-treino com cafeína em treino noturno também deve ser conversado com ele.
+- **Quando encaminhar ao médico:** azia ou refluxo frequentes e dificuldade para dormir que persiste mesmo com os cuidados do artigo.
+- **Material de apoio:** mande este artigo para o aluno. Ele tira a culpa do horário e mostra o que vale observar.
+
+Para acompanhar o sono de cada aluno semana a semana, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

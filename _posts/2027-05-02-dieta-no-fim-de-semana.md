@@ -1,12 +1,14 @@
 ---
-title: "Dieta no fim de semana: como não perder a semana"
-description: "Fim de semana e dieta: por que sábado e domingo pesam no resultado, como planejar sem rigidez e um checklist para festa, restaurante e viagem."
+title: "Dieta no fim de semana: o que combinar com o aluno"
+description: "Dieta no fim de semana: por que sábado e domingo pesam no resultado, checklist para festa e viagem e como planejar com o aluno ou paciente sem rigidez."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o check-in de segunda com "o fim de semana foi embora" é um padrão que pode se repetir por meses se ninguém planeja junto. O texto abaixo foi escrito para o aluno ler, com a conta da semana inteira, um checklist de sexta a segunda e situações comuns. No fim, você encontra como usar esse material no acompanhamento.
 
 De segunda a sexta, a rotina ajuda: horário de trabalho, marmita, treino marcado. Aí chega sexta à noite, tem aniversário no sábado, almoço de família no domingo, e a segunda-feira começa com a sensação de que a semana inteira "foi embora". Muita gente vive esse ciclo por meses e conclui que dieta não funciona com ela.
 
@@ -94,6 +96,17 @@ Nesses casos, o nutricionista pode redistribuir as refeições, prever substitui
 ## Acompanhamento ajuda a enxergar o padrão
 
 Sozinho, é difícil perceber que o problema se concentra no fim de semana. Com acompanhamento, o padrão aparece rápido. Nutricionistas e personal trainers que usam a [Revo](/) entregam a dieta pelo app, com refeições, alimentos e substituições por item, e recebem um check-in semanal com peso, fotos, energia, sono e como foi a dieta. Com isso, o profissional enxerga se os fins de semana estão pesando e ajusta o plano com você. E se você é nutricionista ou personal lendo isto, prever substituições para o fim de semana já no plano costuma evitar boa parte dessas conversas.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte como é o fim de semana típico: eventos, horários, bebida alcoólica, viagens. Plano que ignora sábado e domingo costuma falhar justamente neles.
+- **No check-in de segunda:** peça um relato sincero do fim de semana. Se o resultado trava, veja se o padrão se concentra em sábado e domingo.
+- **Nutricionista:** preveja refeições sociais e substituições no plano e use a conta da média semanal do artigo para mostrar ao paciente o efeito do fim de semana.
+- **Personal e coach:** ajustar calorias e refeições é com o nutricionista. Você pode mandar o checklist de sexta-feira, reforçar a volta à rotina sem compensar e manter o treino como planejado.
+- **Quando encaminhar:** ciclo frequente de restringir e exagerar, ou muita ansiedade com comida, pede nutricionista e, em alguns casos, acompanhamento com psicólogo.
+- **Material de apoio:** mande este artigo na sexta, junto com o checklist, para o aluno chegar ao fim de semana com um plano.
+
+Para receber o relato de segunda com peso, fotos e como foi a dieta, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

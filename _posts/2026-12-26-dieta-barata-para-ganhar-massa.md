@@ -1,12 +1,14 @@
 ---
-title: "Dieta barata para ganhar massa: o que comprar"
-description: "Dieta barata para ganhar massa: princípios, lista de compras, como calcular o custo da proteína no mercado e ideias de refeições sem gastar muito."
+title: "Dieta barata para ganhar massa: como orientar seus alunos"
+description: "Dieta barata para ganhar massa: lista de compras, custo da proteína no mercado e ideias de refeições para usar com alunos e pacientes de orçamento curto."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a frase "não tenho dinheiro para dieta de academia" é uma objeção comum de quem quer ganhar massa. O texto abaixo foi escrito para o aluno ler, com uma lista de compras econômica, a conta do custo de 20 g de proteína e ideias de refeições. No fim, você encontra como usar esse material no acompanhamento sem que ele vire cardápio pronto.
 
 Peito de frango, whey, pasta de amendoim importada, aveia de marca, batata-doce todo dia. Quem olha a dieta "de academia" que circula nas redes conclui que ganhar massa custa caro. Não precisa custar.
 
@@ -81,6 +83,17 @@ Manter a dieta por meses é o que traz resultado. Uma dieta barata que você con
 Procure acompanhamento individual se você tem alguma condição de saúde, usa medicamentos, tem histórico de relação difícil com a comida, está há meses sem evoluir ou simplesmente quer um plano feito para a sua rotina e o seu orçamento. Um nutricionista consegue montar um plano com os alimentos que você já compra e trocar itens caros por equivalentes.
 
 Muitos profissionais que usam a [Revo](/) entregam a dieta direto no app do aluno, com refeições, alimentos, macros somados e substituições por item. Na prática, isso facilita trocar o peito de frango pela coxa ou o whey por ovos quando o preço sobe, sem sair do plano. O personal monta o treino no mesmo lugar, e o check-in semanal com peso, fotos, energia e sono mostra se a estratégia está funcionando.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** use a lista de compras como base para montar o plano com o que o paciente encontra no mercado dele. Substituições entre fontes de proteína ajudam a manter o plano quando o preço de um item sobe.
+- **Personal e coach:** montar plano alimentar é atribuição do nutricionista. Você pode reforçar os princípios gerais (comida suficiente, proteína distribuída, treino com progressão) e encaminhar quem precisa de quantidades individuais.
+- **Na anamnese:** pergunte quanto a pessoa gasta no mercado, quem cozinha, onde faz as refeições e se consegue preparar comida em lote. Orçamento é dado de avaliação, não detalhe.
+- **No check-in:** acompanhe peso, medidas, fotos e cargas do treino, e pergunte se as compras estão cabendo no mês. Se a pessoa está pulando refeições por causa do custo, o plano precisa mudar.
+- **Quando encaminhar:** quem tem condição de saúde, usa medicamento, tem histórico de relação difícil com a comida ou está há meses sem evoluir precisa de avaliação individual com nutricionista.
+- **Mande este artigo para o aluno:** a fórmula do custo por 20 g de proteína ajuda ele a comparar os preços do próprio mercado.
+
+Para o paciente consultar o plano e as substituições por item no celular, na hora das compras, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

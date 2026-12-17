@@ -79,6 +79,7 @@ LP do ebook "A consultoria online que fatura todo mês" (`ebook.html`), para an�
 1. Copie `_modelo-artigo.md` para `_posts/AAAA-MM-DD-palavra-chave.md`.
 2. Preencha título, descrição e categoria, e escreva o texto.
 3. Faça commit na `main`. Data de hoje ou passada: no ar em ~1 min. Data futura: entra sozinho no dia (workflow `publicar-agendados`).
+4. **Leitor é o profissional** (personal, nutricionista, coach), não o aluno. Tema de aluno final (ex.: "Whey engorda?") ganha o ângulo profissional sem perder a palavra-chave: título com a palavra-chave no começo e o ângulo depois (ex.: "Whey engorda? O que explicar ao seu aluno"), parágrafo de abertura **Para quem atende alunos e pacientes:**, e a seção `## Como usar com seus alunos e pacientes` antes do `## Resumo` (anamnese, check-in, quem orienta o quê, quando encaminhar). Personal não prescreve dieta nem suplemento; nutricionista não prescreve treino. Modelo: `_posts/2026-12-20-cardapio-para-emagrecer.md`.
 
 SEO automático: título/descrição/Open Graph/dados estruturados (jekyll-seo-tag), `sitemap.xml` e feed em `/blog/feed.xml`.
 

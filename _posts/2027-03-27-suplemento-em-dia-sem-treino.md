@@ -1,12 +1,14 @@
 ---
-title: "Creatina e whey em dia sem treino: precisa tomar?"
-description: "Suplemento em dia sem treino: por que a creatina segue todo dia, quando o whey faz sentido no descanso e uma tabela rápida para decidir."
+title: "Creatina e whey em dia sem treino: o que dizer ao aluno"
+description: "Suplemento em dia sem treino: por que a creatina segue todo dia, quando o whey faz sentido no descanso e como explicar isso aos seus alunos."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "hoje não treinei, preciso tomar a creatina?" é uma das mensagens mais comuns de domingo. O texto abaixo foi escrito para o aluno ler, com o raciocínio para a creatina e para o whey e uma tabela rápida para decidir. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Domingo de manhã, sem treino. Você abre o armário, vê o pote de creatina e o de whey e pensa: "Hoje não treinei, então não preciso". Parece lógico, já que suplemento de academia parece coisa de academia. Mas para a creatina essa lógica está errada, e para o whey ela depende de outra pergunta.
 
@@ -76,6 +78,15 @@ Para quem treina, a faixa de 1,6 a 2,2 g de proteína por kg por dia aparece com
 Se um nutricionista montou o seu protocolo, ele já pensou nos dias de treino e de descanso. Quando a dúvida aparecer, pergunte a ele em vez de decidir sozinho, principalmente se você toma medicamentos ou tem alguma condição de saúde. Quem indica dose e horário de suplemento é o nutricionista ou o médico.
 
 Nutricionistas que usam a [Revo](/) cadastram o protocolo com cada suplemento, a dose, o horário e as observações, como "tomar todos os dias, inclusive sem treino". Você vê o protocolo no app e marca como tomado, o que ajuda a não esquecer a creatina no domingo. No check-in, o profissional acompanha a semana e ajusta o que for preciso.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quais suplementos a pessoa usa, quem indicou, em que dose e se ela toma só nos dias de treino.
+- **Como explicar ao aluno:** a creatina age pelo acúmulo e segue todo dia; o whey depende de a comida do dia fechar ou não a meta de proteína.
+- **No check-in:** pergunte se a creatina foi tomada nos dias de descanso e como ficou a proteína no fim de semana, quando os horários costumam bagunçar.
+- **No protocolo:** quem prescreve pode deixar escrito na observação da creatina que ela é para todos os dias, inclusive sem treino, e o que fazer quando o aluno esquecer.
+- **Quem orienta o quê:** dose e horário de suplemento são definidos pelo nutricionista ou pelo médico; o personal pode explicar a lógica geral e encaminhar dúvidas sobre dose; doença renal, fatores de risco ou uso de medicamento pedem avaliação médica.
+- **Mande este artigo para o aluno** como material de apoio: a tabela rápida resolve a dúvida do domingo sem precisar de mensagem.
 
 ## Resumo
 

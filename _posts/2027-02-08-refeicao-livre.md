@@ -1,12 +1,14 @@
 ---
-title: "Refeição livre: como encaixar sem perder o resultado"
-description: "Refeição livre sem culpa e sem atrapalhar o resultado: a conta da semana, como planejar o dia, o que evitar depois e quando procurar o nutricionista."
+title: "Refeição livre: como combinar com seus pacientes"
+description: "Refeição livre: a conta da semana, como planejar o dia, o que evitar depois e como conversar sobre isso com seus pacientes e alunos."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pergunta "posso comer pizza no sábado?" aparece quase toda semana no acompanhamento. O texto abaixo foi escrito para o aluno ler, com a conta de quanto uma refeição pesa na semana, como planejar o dia e o que evitar depois. No fim, você encontra como usar esse material no acompanhamento.
 
 "Posso comer pizza no sábado ou vou perder a semana toda?" Essa é uma das dúvidas mais comuns de quem está seguindo um plano alimentar. E a resposta curta é: uma refeição não define o resultado. O que define é o padrão das semanas.
 
@@ -92,6 +94,17 @@ Isso não é fraqueza nem falta de força de vontade. É um sinal de que o plano
 ## Acompanhamento ajuda a enxergar a semana, não o dia
 
 Quem tem acompanhamento consegue ver a refeição livre no contexto certo. Nutricionistas e personal trainers que usam a [Revo](/) entregam treino, dieta e check-in pelo app: no check-in semanal você informa peso, fotos, energia, sono e como foi a dieta, e o profissional compara as semanas antes de mudar qualquer coisa. Uma pizza no sábado aparece como o que ela é, um ponto dentro de uma tendência. E se você é profissional, combinar com o paciente como relatar a refeição livre no check-in, sem julgamento, deixa o ajuste muito mais preciso.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** você decide se a refeição livre entra no plano de forma combinada ou se a abordagem é mais flexível. Deixe isso escrito no plano para o paciente não ter que adivinhar.
+- **Personal e coach:** montar dieta é atribuição do nutricionista. Você pode reforçar que uma refeição não define o resultado e não usar cardio extra como compensação no treino.
+- **Na anamnese:** pergunte como costumam ser os fins de semana, se há ciclos de restrição e exagero e se a pessoa tem diabetes ou usa medicamento que pede cuidado com a alimentação.
+- **No check-in:** combine um jeito neutro de relatar a refeição livre e olhe a tendência das semanas antes de mexer no plano. Peso alto no dia seguinte não é conclusão.
+- **Quando encaminhar:** sensação de perda de controle, culpa forte, vontade de compensar ou pensamento em comida boa parte do dia pedem nutricionista e, se for o caso, psicólogo.
+- **Mande este artigo para o paciente:** a conta da pizza mostra a diferença entre uma refeição e um fim de semana inteiro fora do plano.
+
+Para mostrar ao paciente a tendência das semanas, e não o peso de um dia, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Proteína vegana: como bater a meta na dieta sem carne"
-description: "Proteína vegana suficiente para quem treina: fontes, porções aproximadas, como combinar e um exemplo de dia somado sem carne, ovo ou leite."
+title: "Proteína vegana: como ajudar o paciente a bater a meta"
+description: "Proteína vegana: fontes, porções aproximadas, como combinar e um dia somado sem carne, ovo ou leite, para ajudar seus pacientes a bater a meta."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o paciente vegano que treina costuma ter resposta pronta para a pergunta sobre proteína, mas a soma de um dia comum muitas vezes fica abaixo da meta. O texto abaixo foi escrito para ele ler, com uma tabela de fontes, como combinar e um exemplo de dia somado. No fim, você encontra como usar esse material no seu acompanhamento.
 
 "Mas de onde você tira proteína?" Quem é vegano e treina já ouviu essa pergunta tantas vezes que tem resposta pronta. Mesmo assim, ao somar o que comeu num dia comum, muita gente percebe que fica abaixo do que precisa para ganhar ou manter massa muscular. Não por falta de opção, mas porque as fontes vegetais têm menos proteína por porção e exigem mais planejamento.
 
@@ -85,6 +87,17 @@ Gestantes, pessoas com doença renal, intestinal ou que usam medicamento devem m
 ## Por que vale ter um nutricionista
 
 Bater a meta de proteína vegana é uma questão de planejamento, e é exatamente isso que um nutricionista faz: define a meta, escolhe as fontes que cabem na sua rotina e no seu orçamento, monitora vitaminas e minerais e ajusta conforme a evolução. Profissionais que usam a [Revo](/) entregam a dieta pelo app, com proteína, carboidrato e gordura de cada refeição somados, e substituições para trocar tofu por tempeh ou feijão por lentilha. No check-in, você conta como foi a semana e o plano é ajustado antes de você ficar semanas abaixo da meta.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte há quanto tempo a pessoa é vegana, quais fontes concentradas já usa (tofu, tempeh, seitan, soja texturizada), se usa proteína em pó e quando fez os últimos exames.
+- **No registro alimentar:** some uma semana real, não um dia ideal. O exemplo do artigo mostra que até um dia bem planejado pode ficar abaixo da meta.
+- **No plano:** uma fonte concentrada em cada refeição principal e substituições entre fontes vegetais, como tofu por tempeh ou feijão por lentilha, facilitam a adesão.
+- **No check-in:** pergunte sobre desconforto com o volume de leguminosas e sobre a energia nos treinos, já que alimentos vegetais costumam ser volumosos.
+- **Quem orienta o quê:** o nutricionista define a meta de proteína e as fontes; a suplementação de B12 é orientada por médico ou nutricionista, com exames; o personal cuida do treino e encaminha, sem prescrever dieta ou suplemento; gestação, doença renal ou intestinal e uso de medicamento pedem nutricionista e médico.
+- **Mande este artigo para o paciente** como material de apoio: a tabela de fontes ajuda a variar sem perder a meta de vista.
+
+Para o paciente seguir a dieta refeição por refeição no celular, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

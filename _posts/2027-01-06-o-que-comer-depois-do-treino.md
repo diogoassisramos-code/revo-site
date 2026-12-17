@@ -1,12 +1,14 @@
 ---
-title: "O que comer depois do treino"
-description: "O que comer depois do treino: quanto tempo você tem de verdade, a combinação de proteína e carboidrato, ideias por horário e erros comuns."
+title: "O que comer depois do treino: como explicar ao aluno"
+description: "O que comer depois do treino: a janela de 30 minutos, proteína e carboidrato, ideias por horário e erros comuns, para explicar a alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pressa de comer em 30 minutos para "não perder o treino" ainda aparece muito na academia e nas mensagens. O texto abaixo foi escrito para o aluno ler, com o que a visão atual diz sobre a janela, o que costuma entrar na refeição e ideias por horário de treino. No fim, você encontra como usar esse material no acompanhamento, respeitando o que cada profissional pode orientar.
 
 Você termina a última série, guarda os halteres e sai correndo para o vestiário com o shake na mão, porque ouviu que, se não comer em 30 minutos, "perde o treino". Essa pressa é um dos mitos mais repetidos da academia. A refeição depois do treino importa, mas não do jeito que muita gente imagina.
 
@@ -103,6 +105,17 @@ Use para conversar com o seu nutricionista ou para observar sua rotina:
 Procure um nutricionista se você tem um objetivo específico (ganhar massa, reduzir gordura, competir), se tem alguma condição de saúde ou usa medicamento, se sente muito cansaço depois dos treinos ou se tem dificuldade de manter uma rotina de refeições. Ele monta um plano com quantidades, horários e substituições pensados para você.
 
 Ter acompanhamento facilita ver o que funciona. Nutricionistas e personal trainers que usam a [Revo](/) entregam dieta, treino e protocolo direto no app do aluno, e a dieta mostra as calorias e os macros de cada refeição, com substituições por item. No check-in, você registra peso, fotos, energia, sono e como foi a dieta, e o profissional ajusta com base no que aconteceu de verdade. Se você é profissional, o check-in com fotos e o pagamento de cada aluno ficam na mesma ficha.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** encaixe o pós-treino no total do dia do paciente, que é o que mais pesa. O exemplo de organização do texto mostra que o lanche ao sair da academia faz parte do plano, e não é um extra.
+- **Personal e coach:** você pode desfazer o mito da janela e lembrar que proteína e carboidrato fazem parte da recuperação. Quantidades, horários e substituições são com o nutricionista.
+- **Na anamnese:** pergunte o horário do treino, o intervalo entre a última refeição e o treino, o intervalo entre o fim do treino e a próxima refeição e se a pessoa treina em jejum.
+- **No check-in:** observe cansaço depois dos treinos, fome à noite e exageros na refeição seguinte. Esses sinais mostram se a distribuição do dia precisa de ajuste.
+- **Quando encaminhar:** condição de saúde, uso de medicamento, gestação ou cansaço forte depois dos treinos pedem avaliação individual. Dor muscular com inchaço, fraqueza ou urina escura é caso médico.
+- **Mande este artigo para o aluno:** ele para de correr para o vestiário com o shake e entende que a próxima refeição também conta.
+
+Para o paciente ver calorias, macros e substituições de cada refeição no celular, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

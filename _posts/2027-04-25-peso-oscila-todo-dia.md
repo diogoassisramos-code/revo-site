@@ -1,12 +1,14 @@
 ---
-title: "Peso oscila todo dia: como interpretar a balança"
-description: "Peso oscila todo dia? Entenda o que faz a balança subir e descer, como se pesar do jeito certo e como usar a média semanal para ver a tendência real."
+title: "Peso oscila todo dia: como explicar a balança ao aluno"
+description: "Peso oscila todo dia? O que faz a balança variar, como padronizar a pesagem do aluno e a média semanal para ler a tendência no acompanhamento."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a foto da balança com "subiu de novo" chega no meio da semana e, se ninguém explica, vira desânimo ou corte de comida por conta própria. Abaixo está um texto escrito para o aluno ler, com os motivos da oscilação, o jeito certo de se pesar e um modelo de média semanal. No fim, você encontra como usar esse material no acompanhamento.
 
 Segunda: 72,4 kg. Terça: 71,8 kg. Quarta: 72,9 kg. Você fez tudo igual nos três dias e a balança parece ter vontade própria. Na quarta, bate o desânimo.
 
@@ -102,6 +104,17 @@ Também vale lembrar que manter o peso depois de uma fase de emagrecimento envol
 ## Acompanhamento profissional ajuda a ler os números
 
 Sozinho, é difícil não reagir a cada número. Com um nutricionista ou personal acompanhando, a balança vira um dado entre vários. Profissionais que usam a [Revo](/) recebem check-in no dia e horário que combinam com você, com peso, fotos de frente, lado e costas, energia, sono e dieta, e comparam as semanas lado a lado. Assim a decisão de ajustar alguma coisa vem da tendência, e não do susto de uma quarta-feira.
+
+## Como usar com seus alunos e pacientes
+
+- **No início do acompanhamento:** combine o protocolo de pesagem (horário, balança, roupa, frequência) usando o checklist do artigo. Sem padrão, não dá para comparar semanas.
+- **No check-in:** peça as pesagens da semana com a coluna de observações preenchida (aniversário, treino de perna, fase do ciclo) e compare médias, junto com fotos, medidas, carga no treino, energia e sono.
+- **Como explicar ao aluno:** use o exemplo das duas semanas para mostrar que um dia mais alto não muda a tendência quando a média cai.
+- **Quem ajusta o quê:** se a tendência de semanas não vai para onde o aluno quer, ajuste de alimentação é com o nutricionista, e o personal ajusta o treino. Variação rápida sem explicação, inchaço persistente ou perda de peso sem querer vão para o médico.
+- **Relação com a balança:** se o número do dia muda o humor do aluno ou ele compensa comendo menos no dia seguinte, combine pesagens menos frequentes, olhe só a média e converse com o nutricionista.
+- **Material de apoio:** mande este artigo e o modelo de planilha para o aluno logo no começo do acompanhamento.
+
+Para comparar peso, fotos e medidas de cada aluno ao longo das semanas, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

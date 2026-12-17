@@ -1,12 +1,14 @@
 ---
-title: "Dieta para iniciante na academia: por onde começar"
-description: "Dieta para iniciante na academia sem exagero: prioridades, como montar as refeições, lista de compras e plano de 4 semanas com um ajuste por vez."
+title: "Dieta para iniciante na academia: o que dizer ao aluno"
+description: "Dieta para iniciante na academia: prioridades, montagem das refeições e plano de 4 semanas com um ajuste por vez, para orientar alunos e pacientes novos."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno novo chega com conselhos do colega do supino, do vídeo do celular e do cunhado, e com vontade de mudar tudo na primeira semana. Abaixo está um texto escrito para ele ler, com as prioridades do começo, a montagem do prato e um plano de 4 semanas com um ajuste por vez. No fim, você encontra como usar esse material no acompanhamento.
 
 Primeira semana de academia. O colega do supino recomenda cortar arroz, o vídeo do celular manda tomar três suplementos e o cunhado jura que só funciona comendo de 3 em 3 horas. Você sai de lá mais confuso do que entrou e com a sensação de que precisa mudar tudo de uma vez.
 
@@ -101,6 +103,17 @@ No fim da quarta semana, olhe para trás: são quatro hábitos novos, sem dieta 
 Se você quer números certos para o seu objetivo, tem alguma condição de saúde, usa medicamento, já teve uma relação difícil com a comida ou simplesmente não quer ficar adivinhando, um nutricionista é o profissional habilitado para montar sua dieta. Ele considera exames, rotina, preferências e o seu treino.
 
 Isso fica ainda mais simples quando o treino e a dieta estão no mesmo lugar. Personal trainers e nutricionistas que usam a [Revo](/) entregam treino, dieta, protocolo e check-in no mesmo app: você vê o treino do dia com timer de descanso, a dieta com as refeições e as substituições, e manda o check-in com peso, fotos, energia e sono em poucos minutos. O profissional compara as semanas e ajusta antes de você perder o ritmo.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quantas refeições a pessoa faz, se tem proteína no café da manhã, quanto consome de bebida açucarada, que suplementos já usa e se tem alguma condição de saúde, como doença renal.
+- **Personal:** use a tabela de prioridades para alinhar expectativas e o plano de 4 semanas como hábitos gerais. Quantidades, plano alimentar e suplementos são do nutricionista.
+- **Nutricionista:** o plano de 4 semanas pode servir de base para a primeira conversa enquanto você monta o plano individual com exames, rotina e treino do paciente.
+- **No check-in:** acompanhe o ajuste da semana (fez em quantos dias?) antes de passar para o próximo. Um hábito por vez é mais fácil de manter.
+- **Quando encaminhar:** doença renal ou outra condição de saúde, uso de medicamento ou histórico de relação difícil com a comida pedem nutricionista e médico antes de aumentar a proteína ou mudar a alimentação.
+- **Material de apoio:** mande este artigo na primeira semana. O aluno ganha uma lista de prioridades no lugar dos palpites da academia.
+
+Se você é personal e quer o treino e a dieta do nutricionista parceiro na mesma ficha, veja a [Revo para personal trainers](/para/personal-trainers/).
 
 ## Resumo
 

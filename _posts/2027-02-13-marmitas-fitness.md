@@ -1,12 +1,14 @@
 ---
-title: "Marmita fitness: como planejar a semana"
-description: "Marmita fitness sem passar o domingo na cozinha: cardápio base, lista de compras, preparo em duas sessões, montagem e quanto tempo cada uma dura."
+title: "Marmita fitness: modelo de semana para seus pacientes"
+description: "Marmita fitness: cardápio base, lista de compras, preparo em duas sessões e quanto tempo dura, num modelo de semana para pacientes e alunos."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o plano alimentar pode estar bem montado e, mesmo assim, travar na quarta-feira porque a marmita acabou ou ficou repetitiva. O texto abaixo foi escrito para o paciente ler, com a semana em 5 etapas, a fórmula de montagem e os cuidados de conservação. No fim, você encontra como usar esse material no acompanhamento.
 
 Domingo, 15h. Você comprou frango, arroz, brócolis e batata-doce, separou dez potes e começou a cozinhar. Às 19h ainda está na pia, e na quarta-feira já não aguenta mais olhar para a mesma marmita.
 
@@ -96,6 +98,17 @@ Segurança alimentar é a parte que mais gente ignora. Algumas regras práticas:
 ## Plano alimentar feito para você
 
 A marmita é o jeito de levar o plano para a rotina. O plano em si precisa ser individual. Montar dieta é atribuição do nutricionista; o personal cuida do treino, como explica [o que dizem as regras sobre personal e dieta](/blog/personal-pode-passar-dieta/). Nutricionistas que usam a [Revo](/) entregam a dieta pelo app, com cada refeição, os alimentos, as quantidades e as substituições por item, o que facilita trocar o frango pelo peixe sem sair do plano. No check-in semanal você conta como foi a dieta, a energia e o sono, e o profissional ajusta o que não está funcionando na sua semana real. Se você é nutricionista e está lendo, a marmita é um ótimo assunto para o primeiro retorno do paciente.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** as porções da marmita saem do seu plano. Passe ao paciente as quantidades por refeição e o fator de cozimento que você usa, para a lista de compras sair certa já na primeira semana.
+- **Personal e coach:** montar dieta é atribuição do nutricionista. Você pode ajudar com a organização (dias de preparo, potes, conservação) e encaminhar quem ainda não tem plano alimentar.
+- **Na anamnese:** pergunte quantas refeições a pessoa faz fora de casa, quem cozinha, quanto tempo tem no fim de semana e se tem geladeira ou micro-ondas no trabalho.
+- **No check-in:** se a dieta falha sempre no fim da semana, veja se o preparo está concentrado num dia só ou se as combinações estão repetitivas antes de mexer no plano.
+- **Segurança alimentar:** reforce o prazo de geladeira, o congelamento com data e o descongelamento fora da bancada. É a parte que o paciente mais ignora.
+- **Mande este artigo para o paciente:** o checklist do domingo serve de roteiro para a primeira semana de preparo.
+
+Para entregar o plano com quantidades e substituições por item, que viram a base das marmitas, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

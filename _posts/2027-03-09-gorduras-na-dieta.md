@@ -1,12 +1,14 @@
 ---
-title: "Gorduras na dieta: quais priorizar"
-description: "Gorduras boas na dieta: entenda os tipos de gordura, quais alimentos priorizar, como ler o rótulo e por que cortar toda gordura não ajuda o seu treino."
+title: "Gorduras na dieta: o que priorizar com seus pacientes"
+description: "Gorduras boas na dieta: tipos, o que priorizar e moderar, rótulo e trocas simples para orientar seus alunos e pacientes sem cortar demais."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** tem aluno que corta toda gordura para sobrar calorias e aluno que põe manteiga no café porque ouviu que gordura não engorda. O texto abaixo foi escrito para o aluno ler, com os tipos de gordura, uma tabela do que priorizar e trocas simples. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Por muito tempo, gordura foi tratada como inimiga: leite desnatado, peito de frango sem pele, salada sem azeite. Hoje o discurso mudou para o outro extremo, com gente colocando manteiga no café e comendo bacon à vontade porque "gordura não engorda".
 
@@ -92,6 +94,17 @@ Uma alimentação com boas fontes de gordura costuma vir acompanhada de mais ali
 Se você tem colesterol ou triglicerídeos alterados, histórico familiar de doença cardiovascular, diabetes, problemas de vesícula ou usa algum medicamento, a quantidade e o tipo de gordura precisam ser definidos com o médico e o nutricionista. Não ajuste por conta própria com base em conteúdo da internet.
 
 Mesmo sem condição de saúde, ter acompanhamento facilita. O nutricionista monta o plano com as quantidades certas para o seu objetivo e ajusta conforme a evolução. Profissionais que usam a [Revo](/) entregam a dieta no app, com refeições, alimentos, macros (proteína, carboidrato e gordura) e substituições por item, e acompanham sua evolução pelo check-in com peso, fotos, energia, sono e dieta. Se você é nutricionista, é um jeito de entregar o plano com substituições prontas sem depender de PDF.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte como a pessoa usa óleo e azeite no preparo, com que frequência come fritura, embutidos e biscoitos e se tem colesterol ou triglicerídeos alterados.
+- **No registro alimentar:** procure o azeite sem medida na salada e as porções de castanhas e pasta de amendoim. Com cerca de 9 kcal por grama, elas somam rápido.
+- **Para quem treina:** explique que gordura muito baixa por muito tempo deixa a alimentação menos saciante e que refeições muito gordurosas perto do treino podem causar desconforto.
+- **No check-in:** quando a gordura do plano mudar, pergunte sobre saciedade e desconforto antes do treino.
+- **Quem orienta o quê:** a quantidade de gordura do plano é definida pelo nutricionista; o personal pode reforçar as trocas gerais e encaminhar; colesterol ou triglicerídeos alterados, histórico familiar de doença cardiovascular, diabetes, problema de vesícula ou uso de medicamento pedem o médico junto.
+- **Mande este artigo para o aluno** como material de apoio: a tabela de trocas e o passo a passo do rótulo ajudam nas escolhas do mercado.
+
+Para o paciente ver as porções e as substituições de cada refeição no celular, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

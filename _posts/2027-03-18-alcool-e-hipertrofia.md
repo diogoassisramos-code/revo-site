@@ -1,12 +1,14 @@
 ---
-title: "Álcool e hipertrofia: como afeta o resultado"
-description: "Álcool e treino: como a bebida afeta recuperação, sono e ganho de massa, a conta das calorias de cerveja e vinho e cuidados práticos para quem treina."
+title: "Álcool e hipertrofia: como conversar com seus alunos"
+description: "Álcool e hipertrofia: efeitos na recuperação e no sono, a conta das calorias e cuidados práticos para falar de bebida com seus alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** conciliar ganho de massa com a cerveja do fim de semana é dúvida frequente de quem tem vida social, e responder só "não beba" raramente funciona. O texto abaixo foi escrito para o aluno ler, com os efeitos do álcool, a conta das calorias e cuidados práticos. No fim, você encontra como usar esse material no seu acompanhamento.
 
 "Dá para ganhar massa e sair no fim de semana?" É uma das perguntas mais comuns de quem treina e tem vida social. A resposta curta é que álcool e treino não combinam bem, e o efeito depende de quanto, com que frequência e em que momento você bebe.
 
@@ -70,6 +72,17 @@ Procure um médico antes de beber se você usa medicamentos, tem alguma condiç�
 ## Acompanhamento ajuda a ver o efeito real
 
 Cada pessoa responde de um jeito, e o efeito da bebida aparece no detalhe: no sono da noite, na energia do treino seguinte, no peso que oscila. Com acompanhamento, você e o profissional enxergam esse padrão em vez de adivinhar. Nutricionistas e personal trainers que usam a [Revo](/) entregam dieta, treino e protocolo pelo app, e o check-in semanal registra peso, fotos, energia, sono e dieta. Assim dá para ajustar o plano à sua rotina real, incluindo os fins de semana. Para a base da alimentação, veja [como montar a dieta para hipertrofia](/blog/dieta-para-hipertrofia/).
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte com que frequência e quanto a pessoa bebe, em que dias e se costuma beber perto do treino. É informação que o aluno raramente traz sozinho.
+- **No check-in:** cruze sono, energia e desempenho no treino com os fins de semana. O efeito da bebida costuma aparecer no detalhe, não num dia isolado.
+- **No planejamento do treino:** se o aluno costuma beber numa noite fixa, evite colocar o treino mais pesado da semana no dia seguinte.
+- **Como explicar ao aluno:** sem sermão e sem compensação. Pular refeição ou treinar em excesso depois de beber costuma piorar a recuperação.
+- **Quem orienta o quê:** o personal ajusta a semana de treino; o nutricionista encaixa as calorias e as refeições no plano; uso de medicamento, condição de saúde, gestação ou dificuldade de reduzir a bebida pedem ajuda médica e, se for o caso, psicológica.
+- **Mande este artigo para o aluno** como material de apoio: a tabela de situações ajuda a planejar o fim de semana.
+
+Para cruzar sono, energia e dieta com a rotina de cada semana, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

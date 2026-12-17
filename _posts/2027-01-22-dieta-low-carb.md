@@ -1,12 +1,14 @@
 ---
-title: "Low carb: o que é e para quem faz sentido"
-description: "Low carb: o que conta como pouco carboidrato, para quem a estratégia faz sentido, quem deve evitar e como testar sem prejudicar o treino."
+title: "Low carb: o que é e como orientar alunos e pacientes"
+description: "Low carb: faixas de carboidrato, para quem faz sentido, quem deve evitar e como orientar alunos e pacientes que pedem a estratégia."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a pergunta "posso fazer low carb?" chega com frequência para nutricionistas, personais e coaches, quase sempre depois de alguém perder peso rápido na primeira semana. O texto abaixo foi escrito para o aluno ler, com as faixas de carboidrato, um teste rápido e os casos que pedem avaliação antes. No fim, você encontra como usar esse material no acompanhamento.
 
 Cortar o pão, o arroz e a fruta da noite para o dia costuma dar uma sensação boa na primeira semana: a balança desce rápido e a pessoa acredita que achou o segredo. Na terceira semana vem o treino sem força, a vontade enorme de doce e a dúvida se aquilo é sustentável.
 
@@ -108,6 +110,17 @@ Se você e o seu nutricionista decidirem experimentar, alguns cuidados fazem dif
 O maior risco da low carb feita por conta própria não é o carboidrato em si. É exagerar na restrição, comer pouca proteína, treinar mal e desistir com efeito sanfona. Um nutricionista ajusta quantidades à sua rotina e ao seu treino, e o personal adapta a carga quando a energia cai. Se quiser entender como isso funciona a distância, veja [como é uma consultoria nutricional online](/blog/consultoria-nutricional-online/).
 
 Profissionais que usam a [Revo](/) entregam a dieta com os macros de cada refeição somados, o treino do dia com registro de carga e um check-in semanal com peso, fotos, energia e sono. Assim fica fácil ver se a estratégia está funcionando ou se é hora de ajustar. Se você é nutricionista ou personal e está lendo, é assim que dá para acompanhar o aluno de perto sem planilha.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a decisão de reduzir carboidrato, e em quanto, é sua. Use a tabela de faixas para mostrar ao paciente a diferença entre o modelo moderado e a cetogênica antes de definir as quantidades.
+- **Personal e coach:** montar dieta não é sua atribuição. Você pode explicar por que a queda da primeira semana é em grande parte água, ajustar a carga quando a energia cair e encaminhar ao nutricionista quem quer testar.
+- **Na anamnese:** pergunte sobre diabetes e remédios que baixam a glicose, doença nos rins ou no fígado, gestação, medicamentos contínuos e histórico de compulsão. Qualquer um desses itens pede médico e nutricionista antes da mudança.
+- **Treino longo e intenso:** se o aluno corre, pedala ou faz crossfit em alto volume, alinhe com o nutricionista a distribuição do carboidrato perto do treino antes de qualquer corte.
+- **No check-in:** compare peso, medidas, fotos, energia, sono e carga no treino ao longo de semanas, e não a balança da primeira semana.
+- **Mande este artigo para o aluno:** o teste rápido ajuda ele a chegar à consulta sabendo se a estratégia combina com a rotina dele.
+
+Para entregar a dieta com os macros de cada refeição já somados, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

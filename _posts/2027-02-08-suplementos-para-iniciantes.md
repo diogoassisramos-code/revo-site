@@ -1,12 +1,14 @@
 ---
-title: "Suplementos para iniciantes: o que vale e o que não vale"
-description: "Suplementos para iniciantes sem desperdício: o que tem evidência, o que dá para pular, a ordem de prioridade e um checklist antes de comprar."
+title: "Suplementos para iniciantes: o que dizer ao aluno novo"
+description: "Suplementos para iniciantes: o que tem evidência, o que dá para pular e a ordem de prioridade, para orientar alunos e pacientes que estão começando."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno novo costuma chegar com o carrinho cheio antes mesmo de aprender os exercícios, e pergunta o que deve tomar. O texto abaixo foi escrito para ele ler, com a ordem de prioridade, o que pode valer a pena, o que dá para pular e um checklist antes de comprar. No fim, você encontra como usar esse material no acompanhamento.
 
 Primeira semana de academia, e o carrinho da loja online já tem whey, creatina, BCAA, glutamina, termogênico, pré-treino e um multivitamínico. A conta passou de quatro dígitos e você ainda nem decorou o nome dos exercícios.
 
@@ -77,6 +79,17 @@ O último item parece bobo, mas é onde muita gente perde o investimento. Creati
 ## Acompanhamento vale mais que um pote
 
 O melhor investimento de quem está começando é ter alguém habilitado olhando para a sua rotina. Profissionais que usam a [Revo](/) entregam treino, dieta, protocolo e check-in pelo app: o nutricionista registra no seu protocolo cada suplemento com dose, horário e observações, e você marca quando tomou. No check-in semanal você informa peso, fotos, energia, sono e dieta, e o profissional acompanha se aquilo está fazendo diferença. É bem diferente de tomar seis potes por conta própria e torcer.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a indicação de suplemento, a dose e o horário são seus. Olhe primeiro a alimentação e os exames, e só depois decida se whey ou creatina entram no protocolo.
+- **Personal e coach:** você não prescreve suplemento. Pode explicar a ordem de prioridade, reforçar treino, sono e constância, e encaminhar ao nutricionista quem quer montar um protocolo.
+- **Na anamnese:** pergunte o que a pessoa já toma ou comprou, se tem condição de saúde, usa medicamento, está grávida ou amamentando, e se usa ou pretende usar hormônios.
+- **Hormônios e anabolizantes:** não são suplementos. Fale dos riscos de forma clara e encaminhe ao médico qualquer questão hormonal.
+- **No check-in:** pergunte em quantos dias o aluno tomou o que foi prescrito. Creatina tomada três dias por semana não é o que foi estudado.
+- **Mande este artigo para o aluno:** a conta do carrinho enxuto mostra onde o dinheiro rende mais.
+
+Se você é nutricionista e quer entregar o protocolo com dose e horário no app do paciente, veja a [Revo para nutricionistas](/para/nutricionistas/).
 
 ## Resumo
 

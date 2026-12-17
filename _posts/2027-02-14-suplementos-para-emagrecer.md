@@ -1,12 +1,14 @@
 ---
-title: "Suplementos para emagrecer: o que é real"
-description: "Suplemento para emagrecer funciona? Veja o que tem evidência, o que é marketing, os sinais de produto perigoso e quanto custa a promessa no fim do mês."
+title: "Suplementos para emagrecer: o que explicar ao paciente"
+description: "Suplementos para emagrecer: o que tem evidência, o que é marketing e os sinais de produto perigoso, para orientar alunos e pacientes que perguntam."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** quem está em dieta quase sempre pergunta se não existe um pote que ajude, e muitas vezes já chega com três na prateleira. O texto abaixo foi escrito para o aluno ler, separando o que tem fundamento, o que é promessa e o que é perigoso, com a conta de quanto isso custa no fim do mês. No fim, você encontra como usar esse material no acompanhamento.
 
 Três potes na prateleira: um termogênico, uma cápsula "detox" e um chá que promete secar. Juntos, facilmente passam de R$ 250 por mês. A pergunta que vale fazer antes de passar o cartão é simples: o que, disso tudo, muda de verdade o resultado?
 
@@ -78,6 +80,17 @@ Se a resposta da 4 for sim, fale com o médico antes. Se a da 5 for não, vale b
 ## Onde o acompanhamento entra
 
 O que mais faz diferença no emagrecimento é ajuste fino ao longo das semanas: a dieta que cabe na rotina, o treino que evolui e alguém olhando o progresso para corrigir o caminho. Profissionais que usam a [Revo](/) entregam treino, dieta, protocolo de suplementos e check-in pelo app: você vê o treino do dia, a dieta com as refeições, os suplementos com horário para marcar como tomados, e manda peso, fotos, energia e sono no check-in para o profissional comparar as semanas. Se você é profissional e chegou até aqui, é assim que dá para organizar isso para todos os alunos.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** dose e indicação de suplemento são suas. Antes de incluir proteína em pó, fibras ou cafeína, confira se a alimentação e a proteína do dia já estão ajustadas.
+- **Personal e coach:** você não indica suplemento. Pode explicar que nenhum pote emagrece sozinho, cuidar do treino e encaminhar ao nutricionista quem quer usar algum.
+- **Medicamento é com o médico:** remédio para obesidade só com avaliação e prescrição médica. Se o aluno citar algo comprado por indicação de vendedor, oriente parar e procurar o médico.
+- **Na anamnese:** pergunte o que a pessoa já usa ou comprou, onde comprou, se tem condição de saúde, usa medicamento, está grávida ou amamentando.
+- **No check-in:** taquicardia, tremor, insônia forte ou ansiedade depois de um produto novo pedem parar o uso e procurar o médico. Se o paciente começou creatina, avise que o peso pode subir por água no músculo, para ele não abandonar por causa da balança.
+- **Mande este artigo para o aluno:** o checklist de produto perigoso ajuda ele a desconfiar antes de comprar.
+
+Para mostrar ao aluno que o resultado aparece na tendência das semanas, com fotos e medidas, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

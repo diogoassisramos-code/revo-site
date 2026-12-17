@@ -1,12 +1,14 @@
 ---
-title: "Descanso entre séries: quanto tempo para cada objetivo"
-description: "Descanso entre séries: faixas de tempo por tipo de exercício e objetivo, como medir, o que fazer no intervalo e a conta de quanto o descanso pesa no treino."
+title: "Descanso entre séries: guia para quem acompanha alunos"
+description: "Descanso entre séries: faixas por objetivo e exercício, a conta do tempo de treino e sinais de erro, para o personal prescrever e explicar ao aluno."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** o descanso prescrito na ficha nem sempre é o que acontece no salão, entre o celular e a pressa. O texto abaixo foi escrito para o aluno ler, com as faixas por objetivo, a conta de quanto o intervalo pesa no tempo do treino e o que fazer durante ele. No fim, você encontra como usar esse material no acompanhamento.
 
 Você termina uma série de agachamento, pega o celular para ver a hora e, quando percebe, passaram quatro minutos respondendo mensagens. Na série seguinte, outro dia, você está com pressa e volta para a barra depois de 40 segundos, ainda ofegante. As duas situações atrapalham o treino, só que de formas diferentes.
 
@@ -85,6 +87,17 @@ Quem tem hipertensão, doença cardíaca ou outra condição de saúde deve ter 
 ## O descanso no treino acompanhado
 
 Treinar com plano, em vez de improvisar, faz o descanso deixar de ser chute. Com um personal acompanhando, o intervalo de cada exercício vem definido no treino e é ajustado conforme você evolui. Profissionais que usam a [Revo](/) prescrevem treino com séries, repetições, descanso e observações para cada exercício. No app, o treino do dia roda num player guiado com timer de descanso: você marca a série feita, registra a carga e o próximo intervalo começa. Se você é personal e está lendo isto, é uma forma simples de o aluno respeitar o descanso que você prescreveu.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte quanto tempo o aluno tem por sessão, qual é o objetivo principal e se tem hipertensão, doença cardíaca ou outra condição que peça cuidado com intensidade e intervalos.
+- **Na prescrição:** defina o descanso por exercício, maior nos multiarticulares e menor nos isolados, em vez de um intervalo único para o treino todo. Se o tempo é curto, prefira bi-sets planejados a cortar o descanso de tudo.
+- **No check-in:** compare as repetições da primeira e da última série e pergunte se o treino está cabendo no horário. Repetições caindo muito ou treino que nunca termina a tempo indicam descanso fora do ponto.
+- **Como explicar ao aluno:** use a conta do texto para mostrar que o intervalo é a maior parte do tempo do treino. Ela costuma convencer mais do que pedir para largar o celular.
+- **Quando encaminhar:** tontura, falta de ar fora do normal ou dor no peito não são questão de descanso. Interrompa o treino e encaminhe para avaliação médica; quem tem condição cardíaca precisa de liberação antes.
+- **Mande este artigo para o aluno:** ele entende por que o descanso da ficha não é sugestão e passa a usar o timer.
+
+Para o descanso prescrito virar timer no celular do aluno, veja o [treino guiado no app](/app-do-aluno/treino-guiado/).
 
 ## Resumo
 

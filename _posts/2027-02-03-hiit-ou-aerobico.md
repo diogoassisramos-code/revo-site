@@ -1,12 +1,14 @@
 ---
-title: "HIIT ou aeróbico contínuo para emagrecer"
-description: "HIIT ou aeróbico contínuo para emagrecer? Compare tempo, esforço, recuperação e segurança, com exemplos de sessão e uma semana modelo com musculação."
+title: "HIIT ou aeróbico para emagrecer: o que explicar ao aluno"
+description: "HIIT ou aeróbico contínuo para emagrecer: tempo, esforço, recuperação e segurança, com sessões e semana modelo para montar com seus alunos."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** quem quer emagrecer costuma chegar com uma certeza ouvida na academia, de que o HIIT "queima gordura por 24 horas" ou de que só o aeróbico leve funciona. O texto abaixo foi escrito para o aluno ler, com a comparação direta, exemplos de sessão e uma semana modelo com musculação. No fim, você encontra como usar esse material no acompanhamento.
 
 Você tem 30 minutos depois da musculação e duas opções: 20 minutos de tiros na bicicleta, que deixam você sem fôlego, ou 40 minutos de caminhada inclinada na esteira, vendo série no celular. Alguém da academia jura que HIIT "queima gordura por 24 horas". Outro diz que aeróbico leve é o único que "usa gordura como combustível".
 
@@ -99,6 +101,17 @@ A resposta mais honesta costuma ser: os dois, em doses diferentes, com o que voc
 ## Acompanhamento ajuda a dosar
 
 Saber quanto cardio somar sem atrapalhar a musculação depende de olhar a sua evolução semana a semana. É para isso que serve o acompanhamento; veja [o que você ganha com uma consultoria online](/blog/consultoria-online-funciona/). Profissionais que usam a [Revo](/) montam o treino no app, com séries, repetições, descanso e observações, e recebem seu check-in com peso, fotos, energia e sono. Com esses dados, o personal ajusta o cardio e a musculação juntos, e o nutricionista cuida da alimentação. Se você é profissional, o check-in é onde aparece se o cardio está ajudando ou cansando demais o aluno.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte sobre doença cardíaca, pressão alta, diabetes, gestação, dor articular e há quanto tempo a pessoa está parada. Esses casos começam pelo aeróbico moderado, com liberação médica.
+- **Na montagem do treino:** distribua o cardio na semana junto com a musculação e deixe o HIIT longe do treino de pernas, como na semana modelo.
+- **Escolha pela rotina do aluno:** tempo disponível, gosto pessoal e o que ele consegue manter por três meses pesam mais que o tipo de cardio.
+- **No check-in:** se a carga da musculação cair ou o cansaço aumentar, reduza primeiro o cardio intenso.
+- **Alimentação fica com o nutricionista:** o personal ajusta cardio e musculação, mas o plano alimentar é atribuição do nutricionista. Encaminhe quem ainda não tem a alimentação acompanhada.
+- **Mande este artigo para o aluno:** ele entende por que o treino tem os dois tipos de cardio, em doses diferentes.
+
+Para ver na fila de check-ins se o cardio está ajudando ou cansando demais o aluno, veja os [check-ins semanais](/painel-do-consultor/check-ins/).
 
 ## Resumo
 

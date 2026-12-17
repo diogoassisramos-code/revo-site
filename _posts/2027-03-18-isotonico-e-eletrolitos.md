@@ -1,12 +1,14 @@
 ---
-title: "Eletrólitos e isotônico: quando precisa"
-description: "Isotônico e eletrólitos: quando a água basta, quando a bebida esportiva faz sentido, como estimar quanto você sua e os cuidados para quem tem pressão alta."
+title: "Eletrólitos e isotônico: guia para quem acompanha alunos"
+description: "Isotônico e eletrólitos: quando a água basta, quando a bebida faz sentido e como estimar o suor, para orientar a hidratação de alunos e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno que sai da musculação com um isotônico na mão e o corredor que vai fazer a primeira prova longa trazem a mesma dúvida: preciso repor eletrólitos? O texto abaixo foi escrito para o aluno ler, com quando a água basta, quando o isotônico entra e um teste simples para estimar o suor. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Você termina 45 minutos de musculação, passa pela geladeira da academia e pega um isotônico colorido. Parece a escolha de quem treina sério. Na maioria das vezes, porém, aquela garrafa só acrescenta açúcar e sódio que o seu treino não pediu.
 
@@ -85,6 +87,15 @@ Receitas caseiras existem, mas acertar a proporção de sal e açúcar faz difer
 ## Hidratação também se planeja
 
 Se você treina por muito tempo, no calor ou se prepara para provas, hidratação é parte do plano, como a alimentação e a suplementação. Um nutricionista ajusta isso para o seu treino e o seu corpo. Profissionais que usam a [Revo](/) montam o protocolo de cada aluno no app, com suplementos e extras, dose, horário e observações, e o aluno marca o que tomou. Assim a estratégia do dia de treino longo fica escrita e fácil de seguir.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte duração e horário dos treinos, se treina no calor, se faz duas sessões no dia ou se prepara para provas longas, e se tem pressão alta ou doença nos rins ou no coração.
+- **No treino:** com alunos que suam muito, aplique o teste de peso antes e depois de um treino típico e observe sinais como camiseta encharcada e manchas de sal na roupa.
+- **Como explicar ao aluno:** para musculação de até cerca de uma hora em clima ameno, água costuma bastar, e isotônico todo dia sem necessidade só soma açúcar e calorias.
+- **Quem orienta o quê:** o personal pode estimar a perda de suor e reforçar a hidratação com água; o plano com bebida esportiva, eletrólitos ou receita caseira é do nutricionista; pressão alta, doença renal ou cardíaca e câimbra frequente pedem avaliação médica.
+- **Antes de provas longas:** encaminhe para o nutricionista montar o plano de hidratação, já que beber só água em excesso também é um risco.
+- **Mande este artigo para o aluno** como material de apoio: o checklist de sinais ajuda a perceber quem sua mais que a média.
 
 ## Resumo
 

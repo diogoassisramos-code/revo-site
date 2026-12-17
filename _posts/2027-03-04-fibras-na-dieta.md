@@ -1,12 +1,14 @@
 ---
-title: "Fibras na dieta: por que importam"
-description: "Fibras na dieta: o que fazem pelo intestino e pela saciedade, quanto costuma ser recomendado, tabela de fontes e como aumentar sem desconforto."
+title: "Fibras na dieta: o que explicar ao paciente"
+description: "Fibras na dieta: o que fazem pela saciedade e pelo intestino, fontes do dia a dia e como orientar o paciente a aumentar sem desconforto."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** fome duas horas depois do almoço e intestino irregular são queixas frequentes no check-in, e muitas vezes a resposta passa pelas fibras. O texto abaixo foi escrito para o aluno ler, com uma tabela de fontes e um exemplo de dia com a conta. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Você bate a proteína do dia, treina direito, mas sente fome duas horas depois do almoço e o intestino funciona quando quer. Muitas vezes a peça que falta não é mais proteína nem menos carboidrato. São as fibras, que quase ninguém conta e quase todo mundo come de menos.
 
@@ -100,6 +102,17 @@ Esses casos pedem avaliação individual, e o tipo e a quantidade de fibra podem
 ## Plano com fibras que cabe na rotina
 
 Saber que fibra importa é o começo. Transformar isso em refeições que você consegue repetir é o trabalho do nutricionista. Profissionais que usam a [Revo](/) montam a dieta no app com as refeições, os alimentos e os macros de cada item, com substituições para você trocar uma fonte por outra sem sair do plano. No check-in semanal, você conta como está a dieta, a energia e o sono, e o profissional ajusta o que for preciso. Se você é nutricionista e está lendo, as observações por item são um bom lugar para lembrar o paciente de aumentar a água junto com as fibras.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quantas vezes por semana entram feijão, frutas, verduras e grãos integrais e como está o funcionamento do intestino. Quem come pouco disso provavelmente está abaixo da faixa de referência.
+- **Ao aumentar as fibras:** oriente subir aos poucos, uma fonte por vez, junto com mais água. Subir tudo de uma vez costuma trazer gases e estufamento, e o paciente desiste.
+- **No check-in:** pergunte sobre fome entre as refeições, gases, estufamento e ritmo do intestino nas semanas em que as fibras estão subindo.
+- **Perto do treino:** se o aluno relata peso no estômago, o nutricionista pode levar as fontes de fibra para as refeições mais distantes do treino.
+- **Quem orienta o quê:** o personal pode incentivar comida de verdade e encaminhar; quantidades, escolha dos alimentos e suplemento de fibra ficam com o nutricionista; doença intestinal, dor abdominal frequente, sangue nas fezes ou mudança importante no hábito intestinal pedem avaliação médica.
+- **Mande este artigo para o paciente** como material de apoio: a tabela de fontes mostra quanto o feijão do dia a dia já entrega.
+
+Para montar substituições entre fontes de fibra sem sair do plano, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

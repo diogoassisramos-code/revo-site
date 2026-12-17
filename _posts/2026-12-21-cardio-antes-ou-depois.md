@@ -1,12 +1,14 @@
 ---
-title: "Cardio antes ou depois da musculação? Depende do objetivo"
-description: "Cardio antes ou depois da musculação? Veja como decidir pelo seu objetivo, uma tabela por meta, exemplos de semana e quando separar os dois."
+title: "Cardio antes ou depois da musculação? Guia para o personal"
+description: "Cardio antes ou depois da musculação? Como o personal decide a ordem pelo objetivo do aluno, com tabela por meta, exemplos de semana e cuidados."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** a dúvida "faço a esteira antes ou depois?" aparece com frequência no salão e no direct, e cada colega de academia dá uma resposta diferente. O texto abaixo foi escrito para o aluno ler, com a regra geral, uma tabela por objetivo e exemplos de semana. No fim, você encontra como usar esse material para explicar a ordem que está na ficha.
 
 Você chega na academia com uma hora livre e um dilema: esteira primeiro para "aquecer e queimar mais", ou musculação primeiro e esteira no final? Na academia, cada pessoa responde de um jeito, e todas parecem ter certeza.
 
@@ -95,6 +97,17 @@ Repare que, no emagrecimento, a musculação continua lá. Ela ajuda a preservar
 Ordem de treino, volume de cardio e intensidade fazem mais sentido quando alguém olha o seu caso: objetivo, tempo disponível, histórico e resposta ao treino. Um personal ajusta isso ao longo das semanas, em vez de você mudar tudo por tentativa e erro. Veja [o que considerar ao escolher um personal ou consultoria online](/blog/como-escolher-consultoria-online/).
 
 Profissionais que usam a [Revo](/) entregam o treino A, B e C pelo app, com séries, repetições, descanso e observações, incluindo onde entra o cardio no dia. Você segue o player guiado com timer de descanso, marca as séries feitas e registra a carga. No check-in, manda peso, fotos, energia e sono, e o profissional percebe se o cardio está atrapalhando a recuperação antes que isso vire queda de rendimento. Se você é personal e está lendo, a observação do exercício é um bom lugar para deixar claro "cardio só depois do treino de pernas".
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte o objetivo principal, quantos dias e quanto tempo o aluno tem por sessão, se pratica corrida ou outro esporte e se tem condição cardíaca, pressão alta, diabetes ou dor articular. A ordem do treino sai dessas respostas.
+- **Na prescrição:** deixe a ordem escrita na ficha, com duração e intensidade do cardio, em vez de um "cardio livre no final". Separe o aquecimento da sessão de cardio para o aluno não confundir os dois.
+- **No check-in:** observe se as cargas dos exercícios principais caíram, como estão sono e energia e se o aluno chega cansado demais aos dias de pernas. Esses sinais mostram se o cardio está atrapalhando a recuperação.
+- **Limites de cada um:** ordem, volume e intensidade do treino são com o personal. Ajustar a alimentação ao gasto extra é com o nutricionista, e condição cardíaca ou outra doença pede liberação médica antes de aumentar a intensidade.
+- **Quando encaminhar:** dor no peito, falta de ar desproporcional ou tontura durante o exercício pedem parar e procurar atendimento médico antes de seguir.
+- **Mande este artigo para o aluno:** a tabela por objetivo ajuda ele a entender por que a ordem da ficha é aquela, e não a que o colega faz.
+
+Para deixar a ordem e o cardio do dia definidos na ficha de cada aluno, veja a [montagem de treino](/painel-do-consultor/montagem-de-treino/).
 
 ## Resumo
 

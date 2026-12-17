@@ -1,12 +1,14 @@
 ---
-title: "Pode treinar todo dia?"
-description: "Treinar todo dia pode, desde que o músculo, a intensidade e o volume mudem. Veja divisões de exemplo, sinais de excesso e quando descansar de verdade."
+title: "Pode treinar todo dia? O que responder ao aluno"
+description: "Pode treinar todo dia? Como o personal organiza 6 ou 7 dias por semana, com divisões de exemplo, sinais de excesso e quando o aluno precisa descansar."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** o aluno animado que quer treinar sete dias por semana e o que tem medo de "queimar músculo" no fim de semana fazem, no fundo, a mesma pergunta. O texto abaixo foi escrito para o aluno ler, com a lógica da recuperação, divisões de exemplo e os sinais de que ele passou do ponto. No fim, você encontra como usar esse material no acompanhamento.
 
 Você pegou o ritmo, está animado e pensa: se três treinos por semana dão resultado, sete devem dar mais. Ou o contrário: tem medo de que treinar todo dia vá "queimar músculo" e prefere ficar parado no fim de semana mesmo com vontade de se mexer.
 
@@ -97,6 +99,17 @@ Treinar todo dia só vale a pena se o resultado acompanha. Algumas formas simple
 A frequência ideal depende do seu objetivo, da sua rotina e de como você responde ao treino, e isso muda ao longo dos meses. Um personal acompanha esses sinais semana a semana e ajusta antes de você travar ou se machucar. Se está em dúvida se vale a pena ter alguém do lado, veja [se consultoria online funciona](/blog/consultoria-online-funciona/) e o que muda no dia a dia.
 
 Profissionais que usam a [Revo](/) entregam o treino pelo app, com player guiado, timer de descanso e registro de carga em cada série. No [check-in semanal](/blog/checkin-semanal-consultoria/), você envia peso, fotos, energia e sono, e o profissional compara as semanas para decidir se é hora de subir, manter ou aliviar. Se você é personal e está lendo, é assim que dá para enxergar quando o aluno está treinando demais.
+
+## Como usar com seus alunos
+
+- **Na anamnese:** pergunte quantos dias o aluno quer treinar, como estão sono, trabalho e estresse, se está começando ou voltando e se tem lesão, doença cardíaca, pressão alta, diabetes ou usa medicamento contínuo.
+- **Na prescrição:** distribua os grupos musculares para que nenhum leve treino pesado em dias seguidos e deixe claro o que conta como dia leve. Para iniciantes, três ou quatro treinos bem feitos costumam render mais.
+- **No check-in:** acompanhe as cargas dos exercícios principais, energia, sono e dor que não passa de um treino para o outro. Dois ou três sinais do checklist do texto pedem uma semana mais leve.
+- **Limites de cada um:** frequência, volume e intensidade são com o personal. Quem está comendo muito pouco ou perdendo peso rápido precisa do nutricionista, e quem tem condição de saúde precisa de liberação médica antes de aumentar a frequência.
+- **Quando encaminhar:** dor articular, dor que piora com o tempo, tontura, falta de ar fora do normal ou dor no peito são caso médico, não falta de descanso.
+- **Mande este artigo para o aluno:** o exemplo de leitura de cargas e energia mostra por que às vezes você manda treinar menos.
+
+Para ter a carga de cada série registrada sem depender da memória do aluno, veja o [treino guiado no app](/app-do-aluno/treino-guiado/).
 
 ## Resumo
 

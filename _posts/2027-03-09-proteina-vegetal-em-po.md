@@ -1,12 +1,14 @@
 ---
-title: "Proteína vegetal em pó: vale a pena?"
-description: "Proteína vegetal em pó vale a pena? Compare ervilha, arroz, soja e blends, aprenda a ler o rótulo e calcule o custo por grama de proteína antes de comprar."
+title: "Proteína vegetal em pó: quando vale para seus pacientes"
+description: "Proteína vegetal em pó: ervilha, arroz, soja e blends, checklist de rótulo e custo por grama de proteína para orientar seus alunos e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a troca do whey por proteína vegetal é pedido comum de quem é vegano, vegetariano ou sente desconforto com derivados do leite. O texto abaixo foi escrito para o aluno ler, com as diferenças entre as fontes, um checklist de rótulo e a conta do custo. No fim, você encontra como usar esse material no seu acompanhamento.
 
 "Whey me dá estufamento. Vale trocar por proteína vegetal?" Essa é uma das dúvidas mais comuns de quem treina e não se dá bem com derivados do leite, de quem é vegano ou vegetariano e de quem simplesmente quer variar.
 
@@ -88,6 +90,15 @@ O horário exato importa menos do que a quantidade total de proteína do dia. Se
 Indicar suplemento com dose e horário para uma pessoa específica é trabalho do nutricionista (ou do médico, quando há condição de saúde). Se você tem doença renal, alergia, está gestante ou usa medicamento, converse com o médico antes de começar. O artigo [personal pode indicar suplemento?](/blog/personal-pode-indicar-suplemento/) explica o que cabe a cada profissional.
 
 Com acompanhamento, a escolha fica mais fácil, porque o profissional olha sua dieta inteira e decide se o suplemento é necessário. Nutricionistas que usam a [Revo](/) registram suplementos no protocolo do app, com dose, horário e observações, e você marca como tomado. A dieta aparece com proteína, carboidrato e gordura de cada refeição, e o check-in semanal mostra como você está evoluindo.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte se a pessoa evita carne, ovos ou laticínios, se sente desconforto com whey e se tem alergia à soja ou à proteína do leite.
+- **Antes do suplemento:** confira se a proteína do dia já fecha com comida. Se fecha, o pó é opcional.
+- **Na escolha do produto:** ajude o aluno a ler o rótulo (proteína por dose, ingredientes, açúcar e alergênicos) e a comparar produtos pelo custo por grama de proteína.
+- **No check-in:** pergunte sobre tolerância depois da troca. Se houver desconforto, testar outra fonte pode resolver antes de desistir.
+- **Quem orienta o quê:** dose e horário do suplemento são do nutricionista; o personal pode explicar o tema de forma geral e encaminhar; alergia, doença renal, gestação ou uso de medicamento pedem conversa com o médico antes de começar.
+- **Mande este artigo para o aluno** como material de apoio: a tabela de fontes e o checklist evitam a compra por impulso.
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Suplementos para mulheres que treinam: o que vale"
-description: "Suplementos para mulher que treina: o que tem respaldo, o que é marketing, mitos sobre creatina e whey, quando precisa de exame e cuidados na gestação."
+title: "Suplementos para mulheres que treinam: o que dizer à aluna"
+description: "Suplementos para mulheres que treinam: o que tem respaldo, mitos sobre creatina e whey, quando pedir exame e como orientar alunas e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a aluna pergunta se precisa do whey "feminino", se a creatina vai inchar ou se deve tomar ferro porque anda cansada. O texto abaixo foi escrito para ela ler, com o que tem respaldo, os mitos mais comuns, os nutrientes que pedem exame e as fases que pedem cuidado. No fim, você encontra como usar esse material no acompanhamento.
 
 Na prateleira da loja, a seção "feminina" tem embalagem rosa, promessa de "definição" e preço mais alto. Do outro lado, a creatina comum, num pote sem graça. A pergunta que muita mulher faz é se precisa de um suplemento diferente só porque é mulher.
 
@@ -92,6 +94,17 @@ Anabolizantes e outros hormônios usados sem indicação médica não são atalh
 Quem indica suplemento com dose e horário para você é o nutricionista ou o médico. Eles olham seus exames, sua alimentação, seu treino e sua fase de vida. Para entender o que cada profissional pode indicar, veja [os limites da prescrição de suplementos por nutricionista](/blog/nutricionista-prescrever-suplemento/).
 
 Nutricionistas que usam a [Revo](/) montam o protocolo de suplementos no app, com dose, horário e observações de cada item, e você marca como tomado no dia a dia. A dieta fica ao lado, com as refeições e os macros, e no check-in você envia peso, fotos, energia, sono e como foi a semana. Assim o profissional ajusta com base no que você realmente fez. Se você é nutricionista e está lendo, é assim que a sua paciente recebe e acompanha o protocolo.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a indicação de suplemento, a dose e o horário são seus, junto com o médico quando houver exame alterado ou fase específica. Ferro, vitamina D, cálcio e ácido fólico só entram com exame e avaliação.
+- **Personal e coach:** você não prescreve suplemento. Pode desfazer os mitos sobre creatina e whey de forma geral e encaminhar ao nutricionista quem quer usar algum.
+- **Na anamnese:** pergunte sobre gestação, tentativa de engravidar, amamentação, menopausa, anticoncepcional e outros medicamentos, doenças, o que a aluna já toma e se usa ou pensa em usar hormônios.
+- **Sintomas vão para o médico:** cansaço constante, queda de cabelo ou menstruação muito intensa não se resolvem com suplemento escolhido no balcão.
+- **No check-in:** se a aluna começou creatina, avise que o peso pode subir um pouco no início por água dentro do músculo, para ela não abandonar por causa da balança.
+- **Mande este artigo para a aluna:** a parte de mitos responde de uma vez às dúvidas mais comuns sobre creatina e whey.
+
+Para incluir essas perguntas na ficha de toda aluna nova, veja a [anamnese online](/painel-do-consultor/anamnese-e-avaliacao/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Recomposição corporal: perder gordura e ganhar massa"
-description: "Recomposição corporal: para quem funciona, como treinar e comer para perder gordura e ganhar massa ao mesmo tempo e como medir sem olhar só a balança."
+title: "Recomposição corporal: como medir o progresso do aluno"
+description: "Recomposição corporal: para quem funciona, os três pilares e como medir sem olhar só a balança, para acompanhar a evolução de alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno com dois meses de treino e a balança parada costuma pensar em desistir justamente quando o corpo está mudando. O texto abaixo foi escrito para ele ler, com os três pilares da recomposição e como medir o progresso além do peso. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Dois meses de treino, a balança no mesmo número e você quase desistindo. Aí a calça jeans fecha mais fácil, a camiseta fica mais justa no braço e a carga do agachamento subiu. Se isso aconteceu com você, é bem possível que esteja passando por uma recomposição corporal.
 
@@ -94,6 +96,17 @@ A recomposição não é obrigatória. Considere outra abordagem se:
 Recomposição é o tipo de objetivo em que o acompanhamento profissional mais ajuda, porque o progresso é discreto e fácil de perder de vista. O personal ajusta o treino com progressão; o nutricionista acerta a quantidade de comida e de proteína para você. Lembre que montar dieta é atribuição do nutricionista, como explica o texto [personal pode passar dieta?](/blog/personal-pode-passar-dieta/).
 
 Profissionais que usam a [Revo](/) entregam treino, dieta e protocolo pelo app, e o check-in semanal registra peso, fotos de frente, lado e costas, energia, sono e dieta. Assim dá para comparar as semanas lado a lado e enxergar a recomposição mesmo quando a balança não mexe. Se você é profissional e está lendo, esse comparativo semanal é o que segura o aluno no período em que o peso parece parado.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte há quanto tempo a pessoa treina força, se está voltando de uma pausa e como era o treino antes. Esses dados indicam se a recomposição é provável ou se outra fase faz mais sentido.
+- **No check-in semanal:** combine peso médio, cintura, fotos de frente, lado e costas e cargas dos exercícios principais, e avalie de quatro em quatro semanas, não de dia em dia.
+- **Como explicar ao aluno:** mostre o exemplo do artigo, em que a balança quase não mudou, a cintura diminuiu e a força subiu. Isso segura quem olha só o peso.
+- **Quando mudar de estratégia:** para aluno avançado e com pouca gordura, uma fase planejada de ganho tende a funcionar melhor que insistir na recomposição.
+- **Quem orienta o quê:** o personal ajusta o treino de força com progressão; a quantidade de comida e de proteína é definida pelo nutricionista; condição de saúde, gestação ou uso de medicamento pedem médico e nutricionista.
+- **Mande este artigo para o aluno** como material de apoio, principalmente nas semanas em que a balança parece parada.
+
+Para mostrar ao aluno fotos e medidas lado a lado, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

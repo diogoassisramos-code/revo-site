@@ -1,12 +1,14 @@
 ---
-title: "Doce fit com proteína: ideias e cuidados"
-description: "Doce fit com proteína: receitas simples com iogurte, ovos e leite, como ler o rótulo de barrinhas e sobremesas prontas e cuidados com porção e adoçante."
+title: "Doce fit com proteína: como orientar seus pacientes"
+description: "Doce fit com proteína: receitas simples, leitura de rótulo de barrinhas e cuidados com porção e adoçante, para orientar alunos e pacientes sem culpa."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a barrinha "fit" comprada no mercado e a vontade de doce à noite aparecem em quase todo acompanhamento. Abaixo está um texto escrito para o aluno ler, com receitas simples com iogurte, ovos e leite, como ler o rótulo dos prontos e os cuidados com porção. No fim, você encontra como usar esse material no acompanhamento.
 
 A embalagem diz "fit", "zero açúcar" e "20 g de proteína". Você leva três para a semana. Lendo o rótulo em casa, descobre que cada barrinha tem quase as mesmas calorias de um lanche inteiro e que a porção indicada é metade da embalagem.
 
@@ -75,6 +77,17 @@ Se você tem diabetes, alguma condição intestinal ou usa medicamento, converse
 O doce com proteína funciona melhor quando já está previsto no plano, e não como extra que soma no fim do dia. Um nutricionista pode colocar uma sobremesa ou um lanche doce no seu cardápio, com a porção certa e as trocas possíveis.
 
 Profissionais que usam a [Revo](/) entregam a dieta pelo app, com cada refeição, os alimentos e os macros somados, além de substituições e observações por item. Assim, você sabe se aquele creme de iogurte pode entrar no lanche da tarde e em que quantidade. Se você é nutricionista, dá para incluir a receita como observação no próprio alimento.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre vontade de doce e em que horário ela aparece, alergias (ovo, leite, amendoim, castanhas), desconforto com adoçantes, diabetes e condições intestinais.
+- **Nutricionista:** coloque o doce no plano com porção e trocas definidas e use a observação do alimento para deixar a receita à mão do paciente.
+- **Personal e coach:** você pode explicar como ler o rótulo e por que "fit" não quer dizer pouca caloria. Incluir doce no plano, definir a porção e indicar whey é com o nutricionista.
+- **No check-in:** pergunte quantos doces entraram fora do plano. Doce que entra como extra soma no fim do dia, mesmo quando é proteico.
+- **Quando encaminhar:** diabetes, condição intestinal ou uso de medicamento pedem conversa com médico e nutricionista antes de mudar doces e adoçantes.
+- **Material de apoio:** mande este artigo para o aluno. Com a comparação de rótulo, ele escolhe sabendo o que está levando.
+
+Para incluir a receita como observação no alimento do plano, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

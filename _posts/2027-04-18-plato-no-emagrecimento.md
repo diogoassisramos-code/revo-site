@@ -1,12 +1,14 @@
 ---
-title: "Parei de emagrecer: o que fazer no platô"
-description: "Platô no emagrecimento: como saber se é platô de verdade, causas mais comuns, checklist para revisar a rotina e o que não fazer quando o peso trava."
+title: "Parei de emagrecer: o que responder ao aluno no platô"
+description: "Platô no emagrecimento: como separar platô de oscilação, checklist para revisar a semana do aluno e o que não fazer quando o peso trava."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** a mensagem "parei de emagrecer" costuma chegar depois de duas semanas de balança parada, junto com a vontade de cortar mais comida ou dobrar o cardio. Abaixo está um texto escrito para o aluno ler, com a conta da média semanal, as causas mais comuns e um checklist da rotina. No fim, você encontra como usar esse material no acompanhamento antes de mexer no plano.
 
 "Estou fazendo tudo certo e a balança não sai do lugar há duas semanas. O que eu faço?" Essa é uma das dúvidas mais comuns de quem está emagrecendo, e quase sempre vem acompanhada de uma vontade: cortar mais comida, dobrar o cardio, pular refeições.
 
@@ -84,6 +86,17 @@ E se você está tentando emagrecer sozinho, com dieta genérica, os princípios
 ## Acompanhamento que enxerga além da balança
 
 Platô é um momento em que ter acompanhamento faz muita diferença, porque alguém olha os dados com calma e separa oscilação de tendência. Nutricionistas e personal trainers que usam a [Revo](/) recebem o check-in do aluno com peso, fotos de frente, lado e costas, energia, sono e como foi a dieta, e comparam semana a semana antes de ajustar. O aluno vê a dieta com as quantidades e as substituições de cada alimento e o treino do dia no app. Se você é profissional, esse é o momento de usar as fotos e as medidas para mostrar ao aluno o que a balança não mostra.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** registre como a pessoa se pesa (horário, frequência, balança) e, para quem menstrua, em que fase do ciclo está. Sem esse padrão, fica difícil separar platô de oscilação depois.
+- **No check-in:** compare a média semanal de peso com medidas e fotos. Só trate como platô depois de três a quatro semanas de média parada, com a rotina realmente mantida.
+- **Antes de mexer no plano:** passe o checklist do artigo com o aluno. Porções que cresceram, fim de semana diferente e menos movimento no dia costumam aparecer primeiro.
+- **Quem ajusta o quê:** revisar quantidades, distribuição das refeições ou o momento de uma pausa no déficit é com o nutricionista. O personal ajusta treino e movimento do dia e encaminha a parte alimentar.
+- **Quando encaminhar ao médico:** platô com cansaço fora do normal, alteração no ciclo menstrual, inchaço, queda de cabelo ou outros sintomas, e quem usa medicamento.
+- **Material de apoio:** mande este artigo para o aluno. Ele ajuda a olhar a média da semana em vez do número de um dia.
+
+Para mostrar ao aluno o que a balança não mostra, com fotos e medidas lado a lado, veja o [relatório de evolução](/app-do-aluno/evolucao/).
 
 ## Resumo
 

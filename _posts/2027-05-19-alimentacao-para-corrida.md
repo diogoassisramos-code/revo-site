@@ -1,12 +1,14 @@
 ---
-title: "Alimentação para corrida: antes, durante e depois"
-description: "Alimentação para corrida: o que comer antes, quando se alimentar durante, como recuperar depois e uma tabela por duração, do 5 km à meia maratona."
+title: "Alimentação para corrida: como orientar seus corredores"
+description: "Alimentação para corrida: antes, durante e depois, tabela por duração do treino e como orientar alunos e pacientes corredores até o dia da prova."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o corredor que quebra no quilômetro 8 do longão nem sempre tem um problema de condicionamento. Abaixo está um texto escrito para o aluno ler, com o que comer antes, durante e depois, uma tabela por duração e um checklist para testar a estratégia nos treinos. No fim, você encontra como usar esse material no acompanhamento.
 
 Quilômetro 8 de um treino de 12. A perna pesa, a cabeça fica lenta e o ritmo cai sem você querer. Muita gente culpa o condicionamento, mas às vezes o problema começou horas antes: correu em jejum depois de uma noite mal dormida, ou comeu algo pesado demais e passou o treino com o estômago reclamando.
 
@@ -85,6 +87,17 @@ Se você também faz musculação, a ordem dos treinos e a alimentação ao redo
 Procure um nutricionista se você está se preparando para uma prova longa, treina várias vezes por semana, quer mudar o peso enquanto treina, tem desconforto gastrointestinal frequente, tem alguma condição de saúde ou usa medicamento. Ele monta a estratégia de antes, durante e depois para o seu corpo e a sua rotina. A planilha de corrida fica com o profissional de Educação Física, que ajusta volume e intensidade.
 
 Profissionais que usam a [Revo](/) entregam o treino e a dieta pelo mesmo app: você vê o treino do dia, a dieta com refeições, alimentos e substituições, o protocolo com horário de cada item e faz o check-in com peso, energia e sono em poucos minutos. Com isso, o profissional percebe se a energia cai nos dias de longão e ajusta antes da prova. Se você é personal ou nutricionista e atende corredores, é um jeito simples de juntar planilha e alimentação na mesma ficha.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte sobre provas previstas, volume semanal, se costuma correr em jejum, desconforto gastrointestinal, diabetes, pressão baixa, tontura e medicamentos.
+- **Quem faz o quê:** planilha, volume e intensidade são do profissional de Educação Física. A estratégia de alimentação antes, durante e depois, incluindo gel e isotônico, é do nutricionista.
+- **No check-in:** observe a energia nos dias de longão e relatos de desconforto no estômago. Queda de energia que se repete é motivo para revisar a alimentação com o nutricionista.
+- **Antes da prova:** passe o checklist do artigo com o aluno para garantir que tudo foi testado nos treinos. Nada novo no dia da prova.
+- **Quando encaminhar ao médico:** quem tem diabetes, pressão baixa, histórico de tontura ou usa medicamento e quer treinar em jejum.
+- **Material de apoio:** mande este artigo para o aluno. Ele chega à consulta com o nutricionista sabendo o que testar e anotar nos longões.
+
+Se você atende grupos de corrida em assessoria esportiva, veja a [Revo para treinadores](/para/treinadores/).
 
 ## Resumo
 

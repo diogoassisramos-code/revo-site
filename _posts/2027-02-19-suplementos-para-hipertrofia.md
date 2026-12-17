@@ -1,12 +1,14 @@
 ---
-title: "Suplementos para hipertrofia: a lista curta"
-description: "Suplementos para hipertrofia que valem a pena: a lista curta, o que esperar de cada um, o que deixar na prateleira, riscos dos hormônios e checklist."
+title: "Suplementos para hipertrofia: lista curta para seus alunos"
+description: "Suplementos para hipertrofia: a lista curta, o que esperar de cada um, o que deixar na prateleira e os riscos dos hormônios, para orientar seus alunos."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "qual o melhor suplemento para ganhar massa?" é uma das perguntas que mais chegam para quem acompanha aluno de hipertrofia. O texto abaixo foi escrito para o aluno ler, com o que pesa no resultado, a lista curta, o que deixar na prateleira e os riscos dos hormônios. No fim, você encontra como usar esse material no acompanhamento.
 
 "Qual o melhor suplemento para ganhar massa?" A pergunta parece pedir um nome. A resposta honesta é uma ordem: primeiro treino com progressão, proteína suficiente, comida suficiente e sono. Depois disso, uma lista curta de suplementos que podem ajudar. O resto da prateleira é opcional ou desnecessário.
 
@@ -91,6 +93,17 @@ Se as quatro primeiras respostas forem "não", o melhor investimento ainda não 
 ## Acompanhamento faz diferença
 
 O que faz a lista curta funcionar é o resto do plano: treino com progressão, dieta ajustada e alguém olhando sua evolução. Profissionais que usam a [Revo](/) entregam tudo isso pelo app: o treino do dia com registro de carga, a dieta com as refeições e os macros, o protocolo com os suplementos e horários para você marcar como tomados, e o check-in semanal com peso, fotos e sono. Se você é personal ou nutricionista, é assim que dá para acompanhar a evolução de cada aluno sem planilha.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** indicação e dose de suplemento são suas. Confira primeiro a proteína total e a energia do dia; a lista curta só faz diferença quando a base está em ordem.
+- **Personal e coach:** você não prescreve suplemento. Sua parte é o treino com progressão; pode explicar a ordem de prioridade de forma geral e encaminhar ao nutricionista quem quer montar um protocolo.
+- **Na anamnese:** pergunte o que o aluno já toma, se tem pressão alta ou problema cardíaco, se está grávida ou usa medicamento, e se usa ou já usou hormônios.
+- **Hormônios e anabolizantes:** fale dos riscos, sem julgamento, e encaminhe ao médico quem já usou ou está usando.
+- **No check-in:** olhe se a carga está evoluindo, porque sem progressão nenhum suplemento compensa. Se o aluno começou creatina, avise que o peso pode subir um pouco por água no músculo.
+- **Mande este artigo para o aluno:** a tabela do que pesa no ganho de massa mostra por que o pote vem por último.
+
+Se você acompanha alunos de hipertrofia e competição, veja a [Revo para coach de fisiculturismo](/para/coach-de-fisiculturismo/).
 
 ## Resumo
 

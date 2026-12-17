@@ -1,12 +1,14 @@
 ---
-title: "O que comer antes do treino"
-description: "O que comer antes do treino conforme o horário: quanto tempo antes, ideias de refeição e lanche, o que evitar e como ajustar com seu nutricionista."
+title: "O que comer antes do treino: guia para nutri e personal"
+description: "O que comer antes do treino conforme o horário: tabela por tempo até o treino e ideias de lanche para nutricionista e personal usarem com seus alunos."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** perguntas como "treino às 6h, como alguma coisa ou vou em jejum?" chegam com frequência a nutricionistas e personal trainers. O texto abaixo foi escrito para o aluno ler, com uma tabela por tempo até o treino, ideias por situação e um checklist. No fim, você encontra como usar esse material no acompanhamento, com o papel de cada profissional.
 
 "Treino às 6h da manhã. Como alguma coisa ou vou em jejum?" "Saio do trabalho às 18h e treino às 19h, o almoço já ficou longe. E agora?" A dúvida sobre o que comer antes do treino quase nunca é sobre um alimento mágico. É sobre horário, conforto e energia.
 
@@ -101,6 +103,17 @@ Orientação geral resolve a maioria das dúvidas de horário. Mas procure um nu
 - Quer um plano com quantidades e substituições pensadas para você.
 
 Um acompanhamento profissional transforma a dúvida em plano. Personal trainers e nutricionistas que usam a [Revo](/) entregam o treino, a dieta e o protocolo direto no app do aluno, e o check-in periódico registra peso, fotos, energia, sono e como foi a dieta. Assim o profissional enxerga se o pré-treino está funcionando e ajusta com base no que você relatou. Se você é profissional, montar a dieta com macros somados na hora e substituições por item fica na mesma ficha do aluno.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** use a tabela de tempo até o treino como ponto de partida e defina quantidades e escolhas no plano do paciente. O exemplo de organização do texto mostra como redistribuir o dia sem mudar o total.
+- **Personal e coach:** você pode explicar a lógica geral (mais leve quanto mais perto do treino) e ajustar horário e intensidade da sessão. Quantidades e plano alimentar são com o nutricionista.
+- **Na anamnese:** pergunte o horário do treino na maior parte da semana, o intervalo desde a última refeição, o tipo de treino e o que a pessoa tem à mão nesse horário.
+- **No check-in:** pergunte se o aluno chega ao treino com fome, bem ou pesado e se teve tontura, enjoo ou falta de energia. Esses relatos dizem mais do que qualquer regra geral.
+- **Quando encaminhar:** diabetes, problema gastrointestinal, gestação ou tontura e mal-estar frequentes no treino pedem avaliação com nutricionista e médico. Dúvida sobre cafeína em quem tem hipertensão, arritmia ou usa medicamento vai para o médico.
+- **Mande este artigo para o aluno:** o checklist do texto pode ser preenchido por uma ou duas semanas e trazido para a consulta.
+
+Para deixar o pré-treino de cada paciente no plano, com substituições por item, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

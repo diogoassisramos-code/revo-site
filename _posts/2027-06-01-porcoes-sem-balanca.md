@@ -1,12 +1,14 @@
 ---
-title: "Porções sem balança: o método da mão"
-description: "Porções sem balança com o método da mão: palma, punho, mão em concha e polegar, tabela de equivalências, montagem do prato e como ajustar pelo resultado."
+title: "Porções sem balança: o método da mão para seus alunos"
+description: "Porções sem balança com o método da mão: palma, punho, concha e polegar, tabela de equivalências e como ajustar as porções com alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** restaurante por quilo, marmita e almoço de família são os momentos em que o aluno diz que "não deu para seguir a dieta" porque não tinha balança. O texto abaixo foi escrito para o aluno ler, com as quatro medidas da mão, uma tabela de equivalências e um passo a passo de ajuste. No fim, você encontra como usar esse material no acompanhamento.
 
 Restaurante por quilo, marmita do trabalho, almoço na casa da sua mãe. Em nenhum desses lugares você vai tirar uma balança da bolsa, e tudo bem. Pesar comida ajuda muita gente, mas é cansativo, não cabe em toda rotina e, para algumas pessoas, aumenta a ansiedade com a alimentação.
 
@@ -99,6 +101,17 @@ O método é ótimo para o dia a dia, mas tem limites:
 ## Acompanhamento deixa o método mais preciso
 
 O método da mão fica muito mais útil quando alguém olha o seu resultado de fora. Um nutricionista consegue traduzir o seu plano em medidas de mão e ajustar a cada retorno. Nutricionistas que usam a [Revo](/) entregam a dieta no app, com as refeições e as substituições de cada item, e pedem check-in no dia combinado, com peso, fotos, energia, sono e como foi a dieta. Assim o ajuste de "uma concha a mais ou a menos" vem baseado no que aconteceu nas suas semanas, não em palpite.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte onde a pessoa come durante a semana e como se sente pesando comida. Para quem pesar aumenta a ansiedade, o método da mão costuma caber melhor na rotina.
+- **Nutricionista:** traduza o plano do paciente em medidas de mão para as refeições fora de casa. Quem está aprendendo pode usar a balança por algumas semanas para calibrar o olho.
+- **Personal e coach:** você pode ensinar as quatro medidas como referência geral de montagem do prato. As porções de cada aluno e o ajuste delas são do nutricionista.
+- **No check-in:** peça média de peso, fome, energia e treino. Mudanças de porção vêm uma por vez, com 2 semanas de observação entre elas.
+- **Quando encaminhar:** objetivos com margem pequena, como competição ou categoria de peso, e condições de saúde (diabetes, doença renal, gestação, uso de medicamento) pedem nutricionista e médico.
+- **Material de apoio:** mande este artigo para o aluno. A tabela de equivalências funciona como consulta rápida no restaurante.
+
+Para o paciente ver as refeições e as substituições de cada item no celular, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

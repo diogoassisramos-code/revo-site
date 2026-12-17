@@ -1,12 +1,14 @@
 ---
-title: "Comer fora sem sair da dieta: guia de restaurante"
-description: "Comer fora na dieta: estratégias antes de sair, como montar o prato em cada tipo de restaurante, bebidas, sobremesa e como seguir o plano sem culpa."
+title: "Comer fora sem sair da dieta: como orientar seus alunos"
+description: "Comer fora na dieta: como montar o prato em cada tipo de restaurante, bebidas e sobremesa, um guia para passar ao aluno ou paciente que come fora."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "tenho aniversário na pizzaria, o que eu faço?" é a mensagem de sexta à noite de quem acompanha dieta. Abaixo está um texto escrito para o aluno ler, com a regra das três partes do prato, um guia por tipo de restaurante e como voltar à rotina sem compensar. No fim, você encontra como usar esse material no acompanhamento.
 
 Sexta-feira, o grupo do trabalho marca um happy hour. Sábado tem aniversário numa pizzaria. Domingo, almoço de família no restaurante de sempre. Se a sua dieta só funciona em casa, com tudo pesado na balança de cozinha, o fim de semana vira uma escolha entre ficar em casa ou "chutar o balde".
 
@@ -97,6 +99,17 @@ Para entender por que uma refeição não muda o resultado de semanas, vale ler 
 Se comer fora sempre vira ansiedade, culpa ou perda de controle, o problema não é o cardápio do restaurante. Um nutricionista pode montar um plano que já inclua as refeições fora de casa e as substituições que funcionam para a sua rotina. Nutricionistas que usam a [Revo](/) montam a dieta com refeições, alimentos, macros e substituições por item, e você consulta tudo pelo app, inclusive na mesa do restaurante. No check-in, você conta como foi a semana e o profissional ajusta o plano com base no que realmente acontece na sua vida.
 
 Se você é nutricionista e está lendo, incluir uma lista de substituições para refeições fora de casa no plano do paciente evita muita dúvida na sexta à noite.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quantas refeições por semana são fora de casa, em que tipo de lugar e com quem. Isso mostra se o plano precisa prever restaurante desde o início.
+- **Nutricionista:** inclua no plano substituições para as refeições fora de casa que o paciente mais faz. A tabela por tipo de restaurante é um bom ponto de partida.
+- **Personal e coach:** montar plano alimentar é atribuição do nutricionista. Você pode reforçar a regra das três partes do prato, manter o treino planejado sem aumentar para compensar e encaminhar quem precisa de um plano.
+- **No check-in:** pergunte como foram as refeições fora e observe sinais de compensação no dia seguinte, como pular refeição ou treinar dobrado.
+- **Quando encaminhar:** se comer fora sempre vira ansiedade, culpa ou perda de controle, o caso pede acompanhamento com nutricionista. Dúvidas sobre álcool de quem usa medicamento, está gestante ou tem condição de saúde vão para o médico.
+- **Material de apoio:** mande este artigo para o aluno antes de um fim de semana com eventos, para ele chegar ao restaurante com um plano.
+
+Para o paciente consultar as substituições no celular, até na mesa do restaurante, veja a [dieta no app do aluno](/app-do-aluno/dieta-e-refeicoes/).
 
 ## Resumo
 

@@ -1,12 +1,14 @@
 ---
-title: "Você precisa de suplemento? Comece pela dieta"
-description: "Precisa de suplemento? Use o roteiro de 4 perguntas, o registro alimentar de 3 dias e a tabela comida x suplemento para decidir antes de gastar."
+title: "Precisa de suplemento? Roteiro para usar com seus alunos"
+description: "Precisa de suplemento? Roteiro de 4 perguntas, registro alimentar de 3 dias e comida x suplemento para avaliar com seus alunos e pacientes."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** o aluno que começou a treinar há poucas semanas e já chega com o carrinho cheio de whey, creatina, pré-treino e termogênico é cena comum no começo do acompanhamento. O texto abaixo foi escrito para ele ler, com um roteiro de quatro perguntas, um registro alimentar de 3 dias e uma tabela comparando comida e suplemento. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Você começou a treinar há três semanas e já tem no carrinho whey, creatina, pré-treino, multivitamínico, ômega 3 e um termogênico "para ajudar". O total passa de R$ 500. Antes de fechar a compra, uma pergunta simples: o que está faltando na sua alimentação hoje?
 
@@ -108,6 +110,16 @@ Nesses casos, a conversa é com o médico antes de qualquer compra.
 ## O caminho mais curto: avaliação profissional
 
 Quem define se você precisa de suplemento, qual, em que dose e horário é o nutricionista ou o médico. Eles olham a sua alimentação inteira, os exames e o objetivo. Profissionais que usam a [Revo](/) entregam a dieta e o protocolo de suplementos pelo app, com dose, horário e observações, e você marca cada item como tomado. Assim fica claro o que entra, por que entra e se você está seguindo. Se você é nutri lendo isso, é uma forma organizada de mostrar ao paciente que a indicação tem critério.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte quais suplementos a pessoa já usa ou pretende comprar, quem indicou e por quê, e se há doença renal, hepática ou cardíaca, pressão alta, gestação, amamentação ou uso de medicamento contínuo.
+- **Use o registro de 3 dias:** peça antes da primeira consulta ou nas primeiras semanas. Ele mostra lacunas reais, como refeições sem proteína ou fruta ausente.
+- **Como explicar ao aluno:** use a pirâmide do artigo. Treino, comida suficiente e sono vêm antes, e o suplemento entra para cobrir uma lacuna concreta.
+- **Quem orienta o quê:** o personal pode aplicar o roteiro de perguntas e encaminhar, mas não prescreve suplemento; a indicação com dose e horário é do nutricionista ou do médico; os casos de sinal vermelho do artigo vão para o médico antes de qualquer compra.
+- **Mande este artigo para o aluno** como material de apoio antes de ele fechar o carrinho.
+
+Para coletar essas informações antes da primeira consulta, veja a [anamnese online](/painel-do-consultor/anamnese-e-avaliacao/).
 
 ## Resumo
 

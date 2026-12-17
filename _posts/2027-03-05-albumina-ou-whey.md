@@ -1,12 +1,14 @@
 ---
-title: "Albumina ou whey: qual escolher"
-description: "Albumina ou whey: diferenças de origem, digestão, sabor, tolerância e preço, como calcular o custo por grama de proteína e quem se dá melhor com cada uma."
+title: "Albumina ou whey: como ajudar o aluno a escolher"
+description: "Albumina ou whey: diferenças de digestão, tolerância e preço e a conta do custo por grama de proteína para ajudar seus alunos e pacientes a escolher."
 categoria: suplementacao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** "posso trocar o whey pela albumina, que é mais barata?" é uma pergunta que aparece sempre que o orçamento aperta. O texto abaixo foi escrito para o aluno ler, com as diferenças lado a lado e a conta do custo por grama de proteína. No fim, você encontra como usar esse material no seu acompanhamento.
 
 Na prateleira, o pote de albumina custa bem menos que o de whey, e os dois prometem proteína para quem treina. A pergunta natural é: se é tudo proteína, por que pagar mais? A resposta curta é que nem sempre precisa. A longa depende do que você procura, de como o seu intestino reage e de quanto custa, de fato, cada grama de proteína.
 
@@ -95,6 +97,17 @@ Proteína em pó também não engorda nem emagrece por si só: ela soma calorias
 Quanto de proteína você precisa por dia, e se precisa de suplemento, depende do seu peso, do seu objetivo, da sua alimentação e da sua saúde. Quem prescreve isso de forma individual é o nutricionista (ou o médico). O personal pode falar sobre o tema de forma geral, mas não deve indicar dose; veja [o que dizem as regras sobre o personal indicar suplemento](/blog/personal-pode-indicar-suplemento/).
 
 Com acompanhamento, essa decisão fica no plano e não no chute. Profissionais que usam a [Revo](/) colocam a proteína em pó dentro da dieta, com os macros somados na hora, e registram o suplemento no protocolo com dose, horário e observações. No app, você vê o que tomar e marca quando tomou. Se você é nutricionista, a substituição por item ajuda a deixar a opção "albumina ou whey" já prevista no plano.
+
+## Como usar com seus alunos e pacientes
+
+- **Na anamnese:** pergunte se a pessoa já usa proteína em pó, qual, quanto gasta por mês e se tem intolerância à lactose, alergia a ovo ou alergia à proteína do leite.
+- **Antes de falar de suplemento:** veja quanta proteína já vem da comida. Para quem já come o suficiente, a escolha entre albumina e whey pode nem ser necessária.
+- **Faça a conta junto:** use a fórmula do custo por grama com os produtos que o aluno encontra no mercado dele. Às vezes o whey em promoção sai mais barato.
+- **No check-in:** se o aluno começou ou trocou de proteína, pergunte sobre gases, estufamento e se ele está conseguindo usar com regularidade.
+- **Quem orienta o quê:** o nutricionista define se há necessidade de suplemento, qual e em que dose; o personal pode falar do tema de forma geral, sem indicar dose; doença renal ou hepática, gestação e amamentação pedem conversa com o médico antes.
+- **Mande este artigo para o aluno** como material de apoio: a tabela lado a lado responde a maior parte das dúvidas antes da consulta.
+
+Para deixar a opção entre albumina e whey prevista como substituição no plano, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

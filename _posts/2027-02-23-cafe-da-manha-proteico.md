@@ -1,12 +1,14 @@
 ---
-title: "Café da manhã proteico: opções práticas para o dia a dia"
-description: "Café da manhã proteico sem complicação: tabela de alimentos com proteína aproximada, 6 combinações prontas, versões para quem tem pressa e cuidados."
+title: "Café da manhã proteico: combinações para seus pacientes"
+description: "Café da manhã proteico: tabela de alimentos com proteína aproximada, 6 combinações prontas e versões rápidas para usar com alunos e pacientes."
 categoria: nutricao
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos e pacientes:** quando a proteína do dia não fecha, quase sempre o café da manhã é pão com manteiga e café. O texto abaixo foi escrito para o paciente ler, com a proteína aproximada dos itens mais comuns, seis combinações prontas e opções para quem não tem tempo. No fim, você encontra como usar esse material no acompanhamento.
 
 Pão com manteiga e café. É o café da manhã de muita gente, e não tem nada de errado com ele. Só que, para quem treina e quer ganhar massa ou manter a saciedade até o almoço, ele costuma ter pouca proteína. Aí a fome aparece às 10h e o resto do dia fica correndo atrás.
 
@@ -106,6 +108,17 @@ Algumas saídas comuns:
 As combinações acima funcionam como ponto de partida. Mas a quantidade ideal de proteína, de calorias e o horário das refeições dependem do seu objetivo, do seu treino e da sua saúde. Quem define isso de forma individual é o nutricionista. Se você quer entender como funciona esse acompanhamento a distância, veja [como é estruturada uma consultoria nutricional online](/blog/consultoria-nutricional-online/).
 
 Nutricionistas que usam a [Revo](/) montam o plano alimentar com cada refeição, alimento e os macros (kcal, proteína, carboidrato e gordura) somados na hora, com substituições por item. Ou seja, se você não gosta de ovo, a troca já está escrita no plano. Você acompanha a dieta pelo app e responde o check-in com peso, fotos, energia, sono e como foi a semana. Se você é nutricionista ou personal e está lendo isto, é assim que o seu aluno recebe tudo num lugar só.
+
+## Como usar com seus alunos e pacientes
+
+- **Nutricionista:** a quantidade de proteína e de calorias do café da manhã sai do seu plano. Use as seis combinações como base para montar substituições com o que o paciente já tem em casa.
+- **Personal e coach:** você pode mostrar as opções de forma geral e reforçar a proteína distribuída no dia, mas plano alimentar e metas individuais ficam com o nutricionista. Para quem treina cedo, a organização da energia antes e depois do treino também é com ele.
+- **Na anamnese:** pergunte a que horas a pessoa acorda e treina, se sente fome de manhã, quanto tempo tem antes de sair e se tem intolerância à lactose ou alergia a ovo ou leite.
+- **No check-in:** se a fome aparece no meio da manhã ou a proteína do dia não fecha, olhe o café da manhã antes de mexer no resto do plano.
+- **Quando encaminhar:** doença renal, diabetes, gestação ou uso de medicamentos pedem conversa com médico ou nutricionista antes de mudar a quantidade de proteína.
+- **Mande este artigo para o paciente:** o checklist para quem não tem tempo resolve o obstáculo mais comum de quem sai correndo de casa.
+
+Para deixar as trocas escritas no plano, como no caso de quem não gosta de ovo, veja o [plano alimentar no app](/painel-do-consultor/plano-alimentar/).
 
 ## Resumo
 

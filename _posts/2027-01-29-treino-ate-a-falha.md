@@ -1,12 +1,14 @@
 ---
-title: "Treino até a falha: precisa?"
-description: "Treino até a falha é obrigatório para crescer? Veja o que é falha, quando faz sentido, quando evitar e como usar o RIR para treinar perto do limite."
+title: "Treino até a falha: quando usar com seus alunos"
+description: "Treino até a falha: o que é falha, como usar o RIR, quando faz sentido e quando evitar, com modelo de semana para aplicar com seus alunos."
 categoria: treino
 image: /assets/og-revo.png
 capa: false
 cta_titulo: "É personal, nutri ou coach?"
 cta_texto: "Monte treino, dieta e protocolo, receba check-in com fotos e cobre por PIX ou cartão num lugar só. Seu aluno acompanha tudo pelo app. Grátis até 5 alunos."
 ---
+
+**Para quem atende alunos:** o aluno ouve na academia que "se não foi até a falha, não valeu" e chega perguntando se o treino dele está leve demais. O texto abaixo foi escrito para ele ler, com a escala de RIR, quando a falha faz sentido e um modelo de semana. No fim, você encontra como usar esse material no acompanhamento.
 
 Você termina a última série do supino, o braço treme, a barra não sobe mais e alguém do lado comenta: "Se não foi até a falha, não valeu". Na semana seguinte, outra pessoa diz que falha todo dia só machuca. Fica difícil saber em quem acreditar.
 
@@ -103,6 +105,17 @@ Anotar carga, repetições e o RIR de cada série é o jeito mais simples de enx
 ## Acompanhamento ajuda a acertar a intensidade
 
 Saber o RIR certo de cada exercício, para o seu corpo e a sua rotina, é o tipo de ajuste que um personal faz com base no que você registra. Profissionais que usam a [Revo](/) entregam o treino pelo app, e você marca cada série feita, registra a carga e usa o timer de descanso. Com esse histórico, o personal vê se a carga está subindo e ajusta o esforço no próximo bloco. Se você é profissional e está lendo, o mesmo registro serve de base para conversar com o aluno sobre intensidade sem achismo.
+
+## Como usar com seus alunos
+
+- **Na montagem do treino:** escreva o RIR alvo de cada exercício e deixe claro em quais séries a falha é permitida, de preferência em máquinas e isolados.
+- **Na anamnese:** pergunte há quanto tempo a pessoa treina e se tem dor, lesão, pressão alta, gestação ou outra condição de saúde. Nesses casos, séries muito intensas passam antes pelo médico.
+- **Ensine a escala:** use a tabela de RIR nas primeiras semanas e, de vez em quando, um teste de falha numa máquina para o aluno calibrar a percepção de esforço.
+- **No check-in:** compare carga, repetições e RIR registrados. Carga parada há semanas sugere esforço baixo; desempenho caindo, dor articular e sono ruim sugerem excesso.
+- **Quando encaminhar:** dor articular que não some vai para o médico ou fisioterapeuta. Se o cansaço vem junto com alimentação desorganizada, o ajuste da dieta é do nutricionista.
+- **Mande este artigo para o aluno:** ele entende por que o treino continua pesado mesmo sem falhar em toda série.
+
+Para montar o treino com biblioteca de exercícios e modelos prontos, veja a [montagem de treino](/painel-do-consultor/montagem-de-treino/).
 
 ## Resumo
 
