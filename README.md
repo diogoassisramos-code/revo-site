@@ -105,7 +105,9 @@ O GTM está em **todas** as páginas: LP, home do blog, categorias e todos os ar
 
 ## Calendário editorial
 
-Os artigos de 7/11/2026 a 5/6/2027 já estão em `_posts/` com data futura: entram 2 por dia, sozinhos. Cada artigo só linka para artigos com data igual ou anterior à dele, para não gerar link quebrado antes da publicação.
+Os 451 artigos estão no ar. Os 340 que estavam agendados (até 5/6/2027) foram publicados em 17/12/2026, com horários entre 00:00 e 08:56 na ordem do calendário original. Artigo novo com data futura continua entrando sozinho no dia (workflow `publicar-agendados`); nesse caso, só linke artigos com data igual ou anterior à dele, para não gerar link quebrado antes da publicação.
+
+Na home do blog (`blog/index.html`) aparecem o artigo mais recente e uma seção por categoria com os 6 últimos e o link para a página da categoria, que lista todos. O "Continue lendo" de cada artigo mostra os 3 seguintes da mesma categoria, em rodízio.
 
 ## Páginas de funcionalidades e LPs por profissão
 

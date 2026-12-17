@@ -66,13 +66,25 @@ layout: default
     </div>
   </aside>
 
-  {%- assign rel = site.posts | where: "categoria", page.categoria | where_exp: "p", "p.url != page.url" -%}
-  {%- if rel.size == 0 %}{% assign rel = site.posts | where_exp: "p", "p.url != page.url" %}{% endif -%}
-  {%- if rel.size > 0 %}
+  {%- comment -%}
+    "Continue lendo": os 3 artigos seguintes da mesma categoria (em rodízio), não os 3 mais recentes. Assim cada
+    artigo recebe links de outros, em vez de todos apontarem para os mesmos 3.
+  {%- endcomment -%}
+  {%- assign rel_todos = site.posts | where: "categoria", page.categoria -%}
+  {%- if rel_todos.size < 2 %}{% assign rel_todos = site.posts %}{% endif -%}
+  {%- assign rel_n = rel_todos.size -%}
+  {%- assign rel_i = 0 -%}
+  {%- for p in rel_todos %}{% if p.url == page.url %}{% assign rel_i = forloop.index0 %}{% break %}{% endif %}{% endfor -%}
+  {%- assign rel_max = rel_n | minus: 1 -%}{%- if rel_max > 3 %}{% assign rel_max = 3 %}{% endif -%}
+  {%- if rel_max > 0 %}
   <section class="related">
     <h2>Continue lendo</h2>
     <div class="b-grid">
-      {% for p in rel limit: 3 %}{% include card.html post=p %}{% endfor %}
+      {%- for k in (1..rel_max) %}
+      {%- assign rel_j = rel_i | plus: k | modulo: rel_n %}
+      {%- assign rel_p = rel_todos[rel_j] %}
+      {% include card.html post=rel_p %}
+      {%- endfor %}
     </div>
   </section>
   {%- endif %}

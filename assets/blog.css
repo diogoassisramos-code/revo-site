@@ -67,3 +67,7 @@
 .related{margin-top:clamp(72px,9vw,120px)}
 .related>h2{font-size:clamp(26px,2.6vw,34px);letter-spacing:-0.025em;font-weight:400;margin-bottom:28px}
 @media (max-width:640px){.prose{font-size:17px}.b-main{padding-top:104px}}
+/* home do blog: uma seção por categoria (blog/index.html) */
+.b-cat{margin-top:clamp(56px,7vw,96px)}
+.b-cat-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:24px}
+.b-cat-head h2{font-size:clamp(24px,2.4vw,34px);letter-spacing:-0.025em;font-weight:400;line-height:1.1}

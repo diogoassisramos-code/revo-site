@@ -13,10 +13,29 @@ description: Guias práticos para personal trainers, nutricionistas e coaches on
     <a href="/blog/" class="on" aria-current="page">Todos</a>
     {% for c in site.categorias %}<a href="/blog/categoria/{{ c[0] }}/">{{ c[1] }}</a>{% endfor %}
   </nav>
+  {%- comment -%}
+    Destaque (artigo mais recente) + uma seção por categoria com os 6 mais recentes e o link para a página da
+    categoria, que lista todos. Com centenas de artigos, uma lista única deixava a página pesada e sem ordem.
+  {%- endcomment %}
   {% if site.posts.size > 0 %}
+  {%- assign destaque = site.posts.first %}
   <div class="b-grid">
-    {% for p in site.posts %}{% include card.html post=p feat=forloop.first %}{% endfor %}
+    {% include card.html post=destaque feat=true %}
   </div>
+  {%- for c in site.categorias %}
+  {%- assign cp = site.posts | where: "categoria", c[0] | where_exp: "p", "p.url != destaque.url" %}
+  {%- if cp.size > 0 %}
+  <section class="b-cat" aria-labelledby="cat-{{ c[0] }}">
+    <div class="b-cat-head">
+      <h2 id="cat-{{ c[0] }}">{{ c[1] }}</h2>
+      <a class="mlink" href="/blog/categoria/{{ c[0] }}/">Ver todos os {{ cp.size }} artigos <i class="tri"></i></a>
+    </div>
+    <div class="b-grid">
+      {% for p in cp limit: 6 %}{% include card.html post=p %}{% endfor %}
+    </div>
+  </section>
+  {%- endif %}
+  {%- endfor %}
   {% else %}
   <p class="b-empty">Primeiros artigos em breve.</p>
   {% endif %}
